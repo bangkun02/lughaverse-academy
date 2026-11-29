@@ -56,6 +56,13 @@ def main() -> None:
         return
 
     profile = auth.current_profile()
+    if profile is None and st.session_state.get("profile_error"):
+        st.title("Lughaverse Academy")
+        st.error(st.session_state.profile_error)
+        if st.button("Keluar dan coba lagi"):
+            auth.sign_out()
+            st.rerun()
+        return
     if profile is None:
         st.navigation([st.Page(auth_page.render, title="Masuk", url_path="masuk")],
                       position="hidden").run()

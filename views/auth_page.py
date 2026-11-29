@@ -2,12 +2,23 @@
 
 import streamlit as st
 
-from lughaverse import auth, ui
+from lughaverse import auth, db, ui
+
+
+def _show_error(message: str) -> None:
+    st.error(message)
+    detail = st.session_state.pop("auth_error_detail", None)
+    if detail:
+        with st.expander("Detail teknis (untuk admin)"):
+            st.code(detail)
 
 
 def render() -> None:
     _, mid, _ = st.columns([1, 2, 1])
     with mid:
+        problem = db.schema_problem()
+        if problem:
+            st.error(problem)
         ui.arabic("اَللُّغَةُ الْعَرَبِيَّةُ", size="2rem", center=True)
         st.markdown("<h2 style='text-align:center;margin-top:0'>Lughaverse Academy</h2>",
                     unsafe_allow_html=True)
@@ -22,7 +33,7 @@ def render() -> None:
                 if st.form_submit_button("Masuk", type="primary", width="stretch"):
                     error = auth.sign_in(email, password)
                     if error:
-                        st.error(error)
+                        _show_error(error)
                     else:
                         st.rerun()
 
@@ -35,7 +46,7 @@ def render() -> None:
                 if st.form_submit_button("Daftar", type="primary", width="stretch"):
                     error = auth.sign_up(email, password, name, as_teacher=False)
                     if error:
-                        st.error(error)
+                        _show_error(error)
                     else:
                         st.rerun()
 
@@ -56,6 +67,6 @@ def render() -> None:
                         error = auth.sign_up(email, password, name, as_teacher=True,
                                              school_name=school, note=note)
                         if error:
-                            st.error(error)
+                            _show_error(error)
                         else:
                             st.rerun()
