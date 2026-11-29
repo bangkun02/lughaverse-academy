@@ -1,0 +1,2101 @@
+id,world,jenis,arab,indonesia,kategori,batch,sumber
+E01-SRC-001,1,kosakata,التَّعَارُفُ,perkenalan,tematik_source,SOURCE_WORD,word
+E01-SRC-002,1,kosakata,التَّحِيَّةُ,sapaan,tematik_source,SOURCE_WORD,word
+E01-SRC-003,1,kosakata,السَّلَامُ,salam,tematik_source,SOURCE_WORD,word
+E01-SRC-004,1,kosakata,صَبَاحُ الْخَيْرِ,selamat pagi,tematik_source,SOURCE_WORD,word
+E01-SRC-005,1,kosakata,صَبَاحُ النُّورِ,selamat pagi (jawaban),tematik_source,SOURCE_WORD,word
+E01-SRC-006,1,kosakata,مَسَاءُ الْخَيْرِ,selamat sore/malam,tematik_source,SOURCE_WORD,word
+E01-SRC-007,1,kosakata,مَسَاءُ النُّورِ,jawaban sapaan sore/malam,tematik_source,SOURCE_WORD,word
+E01-SRC-008,1,kosakata,أَهْلًا وَسَهْلًا,selamat datang,tematik_source,SOURCE_WORD,word
+E01-SRC-009,1,kosakata,أَهْلًا بِكَ,selamat datang kepadamu (laki-laki),tematik_source,SOURCE_WORD,word
+E01-SRC-010,1,kosakata,أَهْلًا بِكِ,selamat datang kepadamu (perempuan),tematik_source,SOURCE_WORD,word
+E01-SRC-011,1,kosakata,إِلَى اللِّقَاءِ,sampai berjumpa,tematik_source,SOURCE_WORD,word
+E01-SRC-012,1,kosakata,مَعَ السَّلَامَةِ,selamat jalan,tematik_source,SOURCE_WORD,word
+E01-SRC-013,1,kosakata,الِاسْمُ,nama,tematik_source,SOURCE_WORD,word
+E01-SRC-014,1,kosakata,اِسْمِي,namaku,tematik_source,SOURCE_WORD,word
+E01-SRC-015,1,kosakata,اِسْمُكَ,namamu (laki-laki),tematik_source,SOURCE_WORD,word
+E01-SRC-016,1,kosakata,اِسْمُكِ,namamu (perempuan),tematik_source,SOURCE_WORD,word
+E01-SRC-017,1,kosakata,اِسْمُهُ,namanya (laki-laki),tematik_source,SOURCE_WORD,word
+E01-SRC-018,1,kosakata,اِسْمُهَا,namanya (perempuan),tematik_source,SOURCE_WORD,word
+E01-SRC-019,1,kosakata,الصَّدِيقُ,teman laki-laki,tematik_source,SOURCE_WORD,word
+E01-SRC-020,1,kosakata,الصَّدِيقَةُ,teman perempuan,tematik_source,SOURCE_WORD,word
+E01-SRC-021,1,kosakata,الطَّالِبُ,siswa laki-laki,tematik_source,SOURCE_WORD,word
+E01-SRC-022,1,kosakata,الطَّالِبَةُ,siswa perempuan,tematik_source,SOURCE_WORD,word
+E01-SRC-023,1,kosakata,الْمُدَرِّسُ,guru laki-laki,tematik_source,SOURCE_WORD,word
+E01-SRC-024,1,kosakata,الْمُدَرِّسَةُ,guru perempuan,tematik_source,SOURCE_WORD,word
+E01-SRC-025,1,kosakata,الْمَدْرَسَةُ,sekolah,tematik_source,SOURCE_WORD,word
+E01-SRC-026,1,kosakata,الْفَصْلُ,kelas/ruang kelas,tematik_source,SOURCE_WORD,word
+E01-SRC-027,1,kosakata,الْمَدِينَةُ,kota,tematik_source,SOURCE_WORD,word
+E01-SRC-028,1,kosakata,الْقَرْيَةُ,desa,tematik_source,SOURCE_WORD,word
+E01-SRC-029,1,kosakata,الْبَلَدُ,negeri/daerah,tematik_source,SOURCE_WORD,word
+E01-SRC-030,1,kosakata,أَنَا,saya,tematik_source,SOURCE_WORD,word
+E01-SRC-031,1,kosakata,أَنْتَ,kamu (laki-laki),tematik_source,SOURCE_WORD,word
+E01-SRC-032,1,kosakata,أَنْتِ,kamu (perempuan),tematik_source,SOURCE_WORD,word
+E01-SRC-033,1,kosakata,هُوَ,dia (laki-laki),tematik_source,SOURCE_WORD,word
+E01-SRC-034,1,kosakata,هِيَ,dia (perempuan),tematik_source,SOURCE_WORD,word
+E01-SRC-035,1,kosakata,نَحْنُ,kami/kita,tematik_source,SOURCE_WORD,word
+E01-SRC-036,1,kosakata,مَا,apa,tematik_source,SOURCE_WORD,word
+E01-SRC-037,1,kosakata,مَنْ,siapa,tematik_source,SOURCE_WORD,word
+E01-SRC-038,1,kosakata,مِنْ أَيْنَ,dari mana,tematik_source,SOURCE_WORD,word
+E01-SRC-039,1,kosakata,أَيْنَ,di mana,tematik_source,SOURCE_WORD,word
+E01-SRC-040,1,kosakata,كَيْفَ,bagaimana,tematik_source,SOURCE_WORD,word
+E01-SRC-041,1,kosakata,هَلْ,apakah,tematik_source,SOURCE_WORD,word
+E01-SRC-042,1,kosakata,مَتَى,kapan,tematik_source,SOURCE_WORD,word
+E01-SRC-043,1,kosakata,كَمْ,berapa,tematik_source,SOURCE_WORD,word
+E01-SRC-044,1,kosakata,جَدِيدٌ,baru (maskulin),tematik_source,SOURCE_WORD,word
+E01-SRC-045,1,kosakata,جَدِيدَةٌ,baru (feminin),tematik_source,SOURCE_WORD,word
+E01-SRC-046,1,kosakata,زَمِيلٌ,rekan laki-laki,tematik_source,SOURCE_WORD,word
+E01-SRC-047,1,kosakata,زَمِيلَةٌ,rekan perempuan,tematik_source,SOURCE_WORD,word
+E01-SRC-048,1,kosakata,أَتَعَلَّمُ,saya belajar,tematik_source,SOURCE_WORD,word
+E01-SRC-049,1,kosakata,أَسْكُنُ,saya tinggal,tematik_source,SOURCE_WORD,word
+E01-SRC-050,1,kosakata,أُقَدِّمُ,saya memperkenalkan/menyajikan,tematik_source,SOURCE_WORD,word
+E02-SRC-001,2,kosakata,الْأُسْرَةُ,keluarga,tematik_source,SOURCE_WORD,word
+E02-SRC-002,2,kosakata,الْعَائِلَةُ,keluarga,tematik_source,SOURCE_WORD,word
+E02-SRC-003,2,kosakata,الْأَبُ,ayah,tematik_source,SOURCE_WORD,word
+E02-SRC-004,2,kosakata,الْأُمُّ,ibu,tematik_source,SOURCE_WORD,word
+E02-SRC-005,2,kosakata,الْوَالِدُ,ayah/orang tua laki-laki,tematik_source,SOURCE_WORD,word
+E02-SRC-006,2,kosakata,الْوَالِدَةُ,ibu/orang tua perempuan,tematik_source,SOURCE_WORD,word
+E02-SRC-007,2,kosakata,الِابْنُ,anak laki-laki,tematik_source,SOURCE_WORD,word
+E02-SRC-008,2,kosakata,الِابْنَةُ,anak perempuan,tematik_source,SOURCE_WORD,word
+E02-SRC-009,2,kosakata,الْأَخُ,saudara laki-laki,tematik_source,SOURCE_WORD,word
+E02-SRC-010,2,kosakata,الْأُخْتُ,saudara perempuan,tematik_source,SOURCE_WORD,word
+E02-SRC-011,2,kosakata,الْجَدُّ,kakek,tematik_source,SOURCE_WORD,word
+E02-SRC-012,2,kosakata,الْجَدَّةُ,nenek,tematik_source,SOURCE_WORD,word
+E02-SRC-013,2,kosakata,الْعَمُّ,paman dari pihak ayah,tematik_source,SOURCE_WORD,word
+E02-SRC-014,2,kosakata,الْعَمَّةُ,bibi dari pihak ayah,tematik_source,SOURCE_WORD,word
+E02-SRC-015,2,kosakata,الْخَالُ,paman dari pihak ibu,tematik_source,SOURCE_WORD,word
+E02-SRC-016,2,kosakata,الْخَالَةُ,bibi dari pihak ibu,tematik_source,SOURCE_WORD,word
+E02-SRC-017,2,kosakata,الْحَفِيدُ,cucu laki-laki,tematik_source,SOURCE_WORD,word
+E02-SRC-018,2,kosakata,الْحَفِيدَةُ,cucu perempuan,tematik_source,SOURCE_WORD,word
+E02-SRC-019,2,kosakata,الزَّوْجُ,suami,tematik_source,SOURCE_WORD,word
+E02-SRC-020,2,kosakata,الزَّوْجَةُ,istri,tematik_source,SOURCE_WORD,word
+E02-SRC-021,2,kosakata,الطِّفْلُ,anak kecil laki-laki,tematik_source,SOURCE_WORD,word
+E02-SRC-022,2,kosakata,الطِّفْلَةُ,anak kecil perempuan,tematik_source,SOURCE_WORD,word
+E02-SRC-023,2,kosakata,الْبَيْتُ,rumah,tematik_source,SOURCE_WORD,word
+E02-SRC-024,2,kosakata,الْغُرْفَةُ,kamar,tematik_source,SOURCE_WORD,word
+E02-SRC-025,2,kosakata,غُرْفَةُ الْجُلُوسِ,ruang keluarga,tematik_source,SOURCE_WORD,word
+E02-SRC-026,2,kosakata,الْمَطْبَخُ,dapur,tematik_source,SOURCE_WORD,word
+E02-SRC-027,2,kosakata,الْحَدِيقَةُ,taman,tematik_source,SOURCE_WORD,word
+E02-SRC-028,2,kosakata,الصُّورَةُ,foto/gambar,tematik_source,SOURCE_WORD,word
+E02-SRC-029,2,kosakata,شَجَرَةُ الْأُسْرَةِ,pohon keluarga,tematik_source,SOURCE_WORD,word
+E02-SRC-030,2,kosakata,كَبِيرٌ,besar/tua (maskulin),tematik_source,SOURCE_WORD,word
+E02-SRC-031,2,kosakata,كَبِيرَةٌ,besar/tua (feminin),tematik_source,SOURCE_WORD,word
+E02-SRC-032,2,kosakata,صَغِيرٌ,kecil/muda (maskulin),tematik_source,SOURCE_WORD,word
+E02-SRC-033,2,kosakata,صَغِيرَةٌ,kecil/muda (feminin),tematik_source,SOURCE_WORD,word
+E02-SRC-034,2,kosakata,طَوِيلٌ,tinggi/panjang (maskulin),tematik_source,SOURCE_WORD,word
+E02-SRC-035,2,kosakata,طَوِيلَةٌ,tinggi/panjang (feminin),tematik_source,SOURCE_WORD,word
+E02-SRC-036,2,kosakata,قَرِيبٌ,dekat,tematik_source,SOURCE_WORD,word
+E02-SRC-037,2,kosakata,بَعِيدٌ,jauh,tematik_source,SOURCE_WORD,word
+E02-SRC-038,2,kosakata,يَعْمَلُ,bekerja (dia laki-laki),tematik_source,SOURCE_WORD,word
+E02-SRC-039,2,kosakata,تَعْمَلُ,bekerja (dia perempuan),tematik_source,SOURCE_WORD,word
+E02-SRC-040,2,kosakata,يَسْكُنُ,tinggal (dia laki-laki),tematik_source,SOURCE_WORD,word
+E02-SRC-041,2,kosakata,تَسْكُنُ,tinggal (dia perempuan),tematik_source,SOURCE_WORD,word
+E02-SRC-042,2,kosakata,فِي,di/dalam,tematik_source,SOURCE_WORD,word
+E02-SRC-043,2,kosakata,إِلَى,ke,tematik_source,SOURCE_WORD,word
+E02-SRC-044,2,kosakata,مِنْ,dari,tematik_source,SOURCE_WORD,word
+E02-SRC-045,2,kosakata,عَلَى,di atas,tematik_source,SOURCE_WORD,word
+E02-SRC-046,2,kosakata,عَنْ,tentang/dari,tematik_source,SOURCE_WORD,word
+E02-SRC-047,2,kosakata,بِـ,dengan,tematik_source,SOURCE_WORD,word
+E02-SRC-048,2,kosakata,لِـ,milik/untuk,tematik_source,SOURCE_WORD,word
+E02-SRC-049,2,kosakata,مَعَ,bersama,tematik_source,SOURCE_WORD,word
+E02-SRC-050,2,kosakata,أَمَامَ,di depan,tematik_source,SOURCE_WORD,word
+E03-SRC-001,3,kosakata,الْمَدْرَسَةُ,sekolah,tematik_source,SOURCE_WORD,word
+E03-SRC-002,3,kosakata,الْمَدْرَسَةُ الثَّانَوِيَّةُ,sekolah menengah atas,tematik_source,SOURCE_WORD,word
+E03-SRC-003,3,kosakata,الْفَصْلُ,kelas/ruang kelas,tematik_source,SOURCE_WORD,word
+E03-SRC-004,3,kosakata,الْفُصُولُ,ruang-ruang kelas,tematik_source,SOURCE_WORD,word
+E03-SRC-005,3,kosakata,الْمَكْتَبَةُ,perpustakaan,tematik_source,SOURCE_WORD,word
+E03-SRC-006,3,kosakata,الْمَعْمَلُ,laboratorium,tematik_source,SOURCE_WORD,word
+E03-SRC-007,3,kosakata,الْمَلْعَبُ,lapangan,tematik_source,SOURCE_WORD,word
+E03-SRC-008,3,kosakata,الْمَسْجِدُ,masjid,tematik_source,SOURCE_WORD,word
+E03-SRC-009,3,kosakata,الْمَقْصَفُ,kantin,tematik_source,SOURCE_WORD,word
+E03-SRC-010,3,kosakata,الْإِدَارَةُ,administrasi,tematik_source,SOURCE_WORD,word
+E03-SRC-011,3,kosakata,الْمَمَرُّ,koridor,tematik_source,SOURCE_WORD,word
+E03-SRC-012,3,kosakata,السَّاحَةُ,halaman,tematik_source,SOURCE_WORD,word
+E03-SRC-013,3,kosakata,الْحَدِيقَةُ,taman,tematik_source,SOURCE_WORD,word
+E03-SRC-014,3,kosakata,الْبَابُ,pintu,tematik_source,SOURCE_WORD,word
+E03-SRC-015,3,kosakata,النَّافِذَةُ,jendela,tematik_source,SOURCE_WORD,word
+E03-SRC-016,3,kosakata,الْمَكْتَبُ,meja/kantor,tematik_source,SOURCE_WORD,word
+E03-SRC-017,3,kosakata,الطَّاوِلَةُ,meja,tematik_source,SOURCE_WORD,word
+E03-SRC-018,3,kosakata,الْكُرْسِيُّ,kursi,tematik_source,SOURCE_WORD,word
+E03-SRC-019,3,kosakata,السَّبُّورَةُ,papan tulis,tematik_source,SOURCE_WORD,word
+E03-SRC-020,3,kosakata,الْقَلَمُ,pena,tematik_source,SOURCE_WORD,word
+E03-SRC-021,3,kosakata,الْكِتَابُ,buku,tematik_source,SOURCE_WORD,word
+E03-SRC-022,3,kosakata,الْكُتُبُ,buku-buku,tematik_source,SOURCE_WORD,word
+E03-SRC-023,3,kosakata,الدَّفْتَرُ,buku tulis,tematik_source,SOURCE_WORD,word
+E03-SRC-024,3,kosakata,الْحَقِيبَةُ,tas,tematik_source,SOURCE_WORD,word
+E03-SRC-025,3,kosakata,الْمُدَرِّسُ,guru laki-laki,tematik_source,SOURCE_WORD,word
+E03-SRC-026,3,kosakata,الْمُدَرِّسَةُ,guru perempuan,tematik_source,SOURCE_WORD,word
+E03-SRC-027,3,kosakata,الطَّالِبُ,siswa laki-laki,tematik_source,SOURCE_WORD,word
+E03-SRC-028,3,kosakata,الطَّالِبَةُ,siswa perempuan,tematik_source,SOURCE_WORD,word
+E03-SRC-029,3,kosakata,الْمَدِيرُ,kepala sekolah laki-laki,tematik_source,SOURCE_WORD,word
+E03-SRC-030,3,kosakata,الْمَدِيرَةُ,kepala sekolah perempuan,tematik_source,SOURCE_WORD,word
+E03-SRC-031,3,kosakata,الْمُفْرَدُ,tunggal,tematik_source,SOURCE_WORD,word
+E03-SRC-032,3,kosakata,الْمُثَنَّى,dual/dua,tematik_source,SOURCE_WORD,word
+E03-SRC-033,3,kosakata,الْجَمْعُ,jamak,tematik_source,SOURCE_WORD,word
+E03-SRC-034,3,kosakata,فَوْقَ,di atas,tematik_source,SOURCE_WORD,word
+E03-SRC-035,3,kosakata,تَحْتَ,di bawah,tematik_source,SOURCE_WORD,word
+E03-SRC-036,3,kosakata,أَمَامَ,di depan,tematik_source,SOURCE_WORD,word
+E03-SRC-037,3,kosakata,خَلْفَ,di belakang,tematik_source,SOURCE_WORD,word
+E03-SRC-038,3,kosakata,بَيْنَ,di antara,tematik_source,SOURCE_WORD,word
+E03-SRC-039,3,kosakata,بِجَانِبِ,di samping,tematik_source,SOURCE_WORD,word
+E03-SRC-040,3,kosakata,يَمِينَ,di sebelah kanan,tematik_source,SOURCE_WORD,word
+E03-SRC-041,3,kosakata,يَسَارَ,di sebelah kiri,tematik_source,SOURCE_WORD,word
+E03-SRC-042,3,kosakata,قُرْبَ,dekat,tematik_source,SOURCE_WORD,word
+E03-SRC-043,3,kosakata,بَعْدَ,setelah,tematik_source,SOURCE_WORD,word
+E03-SRC-044,3,kosakata,قَبْلَ,sebelum,tematik_source,SOURCE_WORD,word
+E03-SRC-045,3,kosakata,وَ,dan,tematik_source,SOURCE_WORD,word
+E03-SRC-046,3,kosakata,فَـ,lalu (berurutan cepat),tematik_source,SOURCE_WORD,word
+E03-SRC-047,3,kosakata,ثُمَّ,kemudian,tematik_source,SOURCE_WORD,word
+E03-SRC-048,3,kosakata,أَوْ,atau,tematik_source,SOURCE_WORD,word
+E03-SRC-049,3,kosakata,وَاسِعٌ,luas,tematik_source,SOURCE_WORD,word
+E03-SRC-050,3,kosakata,نَظِيفٌ,bersih,tematik_source,SOURCE_WORD,word
+E03-SRC-051,3,kosakata,مُنَظَّمٌ,teratur,tematik_source,SOURCE_WORD,word
+E04-SRC-001,4,kosakata,الْهِوَايَةُ,hobi,tematik_source,SOURCE_WORD,word
+E04-SRC-002,4,kosakata,الْهِوَايَاتُ,hobi-hobi,tematik_source,SOURCE_WORD,word
+E04-SRC-003,4,kosakata,الْقِرَاءَةُ,membaca,tematik_source,SOURCE_WORD,word
+E04-SRC-004,4,kosakata,الْكِتَابَةُ,menulis,tematik_source,SOURCE_WORD,word
+E04-SRC-005,4,kosakata,الرَّسْمُ,menggambar,tematik_source,SOURCE_WORD,word
+E04-SRC-006,4,kosakata,الْخَطُّ الْعَرَبِيُّ,kaligrafi Arab,tematik_source,SOURCE_WORD,word
+E04-SRC-007,4,kosakata,السِّبَاحَةُ,berenang,tematik_source,SOURCE_WORD,word
+E04-SRC-008,4,kosakata,كُرَةُ الْقَدَمِ,sepak bola,tematik_source,SOURCE_WORD,word
+E04-SRC-009,4,kosakata,كُرَةُ السَّلَّةِ,bola basket,tematik_source,SOURCE_WORD,word
+E04-SRC-010,4,kosakata,كُرَةُ الطَّائِرَةِ,bola voli,tematik_source,SOURCE_WORD,word
+E04-SRC-011,4,kosakata,تِنِسُ الطَّاوِلَةِ,tenis meja,tematik_source,SOURCE_WORD,word
+E04-SRC-012,4,kosakata,رُكُوبُ الدَّرَّاجَةِ,bersepeda,tematik_source,SOURCE_WORD,word
+E04-SRC-013,4,kosakata,التَّصْوِيرُ,fotografi,tematik_source,SOURCE_WORD,word
+E04-SRC-014,4,kosakata,الزِّرَاعَةُ,berkebun,tematik_source,SOURCE_WORD,word
+E04-SRC-015,4,kosakata,الطَّهْيُ,memasak,tematik_source,SOURCE_WORD,word
+E04-SRC-016,4,kosakata,الْمَشْيُ,berjalan kaki,tematik_source,SOURCE_WORD,word
+E04-SRC-017,4,kosakata,الرَّكْضُ,berlari,tematik_source,SOURCE_WORD,word
+E04-SRC-018,4,kosakata,الرِّيَاضَةُ,olahraga,tematik_source,SOURCE_WORD,word
+E04-SRC-019,4,kosakata,الْمَلْعَبُ,lapangan,tematik_source,SOURCE_WORD,word
+E04-SRC-020,4,kosakata,الْمَسْبَحُ,kolam renang,tematik_source,SOURCE_WORD,word
+E04-SRC-021,4,kosakata,الْفَرَاغُ,waktu luang,tematik_source,SOURCE_WORD,word
+E04-SRC-022,4,kosakata,الْوَقْتُ,waktu,tematik_source,SOURCE_WORD,word
+E04-SRC-023,4,kosakata,الْمُسَابَقَةُ,lomba,tematik_source,SOURCE_WORD,word
+E04-SRC-024,4,kosakata,الْفَرِيقُ,tim,tematik_source,SOURCE_WORD,word
+E04-SRC-025,4,kosakata,الْجَمْعِيَّةُ,komunitas/klub,tematik_source,SOURCE_WORD,word
+E04-SRC-026,4,kosakata,الْمَوْهِبَةُ,bakat,tematik_source,SOURCE_WORD,word
+E04-SRC-027,4,kosakata,الْفَائِدَةُ,manfaat,tematik_source,SOURCE_WORD,word
+E04-SRC-028,4,kosakata,أُحِبُّ,saya menyukai,tematik_source,SOURCE_WORD,word
+E04-SRC-029,4,kosakata,أُفَضِّلُ,saya lebih menyukai,tematik_source,SOURCE_WORD,word
+E04-SRC-030,4,kosakata,أُمَارِسُ,saya melakukan/menekuni,tematik_source,SOURCE_WORD,word
+E04-SRC-031,4,kosakata,أَقْرَأُ,saya membaca,tematik_source,SOURCE_WORD,word
+E04-SRC-032,4,kosakata,قَرَأْتُ,saya telah membaca,tematik_source,SOURCE_WORD,word
+E04-SRC-033,4,kosakata,اِقْرَأْ,bacalah (lk.),tematik_source,SOURCE_WORD,word
+E04-SRC-034,4,kosakata,أَكْتُبُ,saya menulis,tematik_source,SOURCE_WORD,word
+E04-SRC-035,4,kosakata,كَتَبْتُ,saya telah menulis,tematik_source,SOURCE_WORD,word
+E04-SRC-036,4,kosakata,اُكْتُبْ,tulislah (lk.),tematik_source,SOURCE_WORD,word
+E04-SRC-037,4,kosakata,أَلْعَبُ,saya bermain,tematik_source,SOURCE_WORD,word
+E04-SRC-038,4,kosakata,لَعِبْتُ,saya telah bermain,tematik_source,SOURCE_WORD,word
+E04-SRC-039,4,kosakata,اِلْعَبْ,bermainlah (lk.),tematik_source,SOURCE_WORD,word
+E04-SRC-040,4,kosakata,يَوْمِيًّا,setiap hari,tematik_source,SOURCE_WORD,word
+E04-SRC-041,4,kosakata,أُسْبُوعِيًّا,setiap minggu,tematik_source,SOURCE_WORD,word
+E04-SRC-042,4,kosakata,أَحْيَانًا,kadang-kadang,tematik_source,SOURCE_WORD,word
+E04-SRC-043,4,kosakata,دَائِمًا,selalu,tematik_source,SOURCE_WORD,word
+E04-SRC-044,4,kosakata,أَمْسِ,kemarin,tematik_source,SOURCE_WORD,word
+E04-SRC-045,4,kosakata,الْيَوْمَ,hari ini,tematik_source,SOURCE_WORD,word
+E04-SRC-046,4,kosakata,غَدًا,besok,tematik_source,SOURCE_WORD,word
+E04-SRC-047,4,kosakata,مَعَ,bersama,tematik_source,SOURCE_WORD,word
+E04-SRC-048,4,kosakata,فِي,di/dalam,tematik_source,SOURCE_WORD,word
+E05-SRC-001,5,kosakata,الْمِهْنَةُ,profesi,tematik_source,SOURCE_WORD,word
+E05-SRC-002,5,kosakata,الْمِهَنُ,profesi-profesi,tematik_source,SOURCE_WORD,word
+E05-SRC-003,5,kosakata,الْعَمَلُ,pekerjaan,tematik_source,SOURCE_WORD,word
+E05-SRC-004,5,kosakata,الْعَامِلُ,pekerja laki-laki,tematik_source,SOURCE_WORD,word
+E05-SRC-005,5,kosakata,الْعَامِلَةُ,pekerja perempuan,tematik_source,SOURCE_WORD,word
+E05-SRC-006,5,kosakata,الْمُدَرِّسُ,guru laki-laki,tematik_source,SOURCE_WORD,word
+E05-SRC-007,5,kosakata,الْمُدَرِّسَةُ,guru perempuan,tematik_source,SOURCE_WORD,word
+E05-SRC-008,5,kosakata,الْمُحَاضِرُ,dosen laki-laki,tematik_source,SOURCE_WORD,word
+E05-SRC-009,5,kosakata,الْمُحَاضِرَةُ,dosen perempuan,tematik_source,SOURCE_WORD,word
+E05-SRC-010,5,kosakata,الطَّبِيبُ,dokter laki-laki,tematik_source,SOURCE_WORD,word
+E05-SRC-011,5,kosakata,الطَّبِيبَةُ,dokter perempuan,tematik_source,SOURCE_WORD,word
+E05-SRC-012,5,kosakata,الْمُمَرِّضُ,perawat laki-laki,tematik_source,SOURCE_WORD,word
+E05-SRC-013,5,kosakata,الْمُمَرِّضَةُ,perawat perempuan,tematik_source,SOURCE_WORD,word
+E05-SRC-014,5,kosakata,الصَّيْدَلَانِيُّ,apoteker laki-laki,tematik_source,SOURCE_WORD,word
+E05-SRC-015,5,kosakata,الصَّيْدَلَانِيَّةُ,apoteker perempuan,tematik_source,SOURCE_WORD,word
+E05-SRC-016,5,kosakata,الْمُهَنْدِسُ,insinyur laki-laki,tematik_source,SOURCE_WORD,word
+E05-SRC-017,5,kosakata,الْمُهَنْدِسَةُ,insinyur perempuan,tematik_source,SOURCE_WORD,word
+E05-SRC-018,5,kosakata,الْفَلَّاحُ,petani laki-laki,tematik_source,SOURCE_WORD,word
+E05-SRC-019,5,kosakata,الْفَلَّاحَةُ,petani perempuan,tematik_source,SOURCE_WORD,word
+E05-SRC-020,5,kosakata,التَّاجِرُ,pedagang laki-laki,tematik_source,SOURCE_WORD,word
+E05-SRC-021,5,kosakata,التَّاجِرَةُ,pedagang perempuan,tematik_source,SOURCE_WORD,word
+E05-SRC-022,5,kosakata,السَّائِقُ,pengemudi laki-laki,tematik_source,SOURCE_WORD,word
+E05-SRC-023,5,kosakata,السَّائِقَةُ,pengemudi perempuan,tematik_source,SOURCE_WORD,word
+E05-SRC-024,5,kosakata,الْخَيَّاطُ,penjahit laki-laki,tematik_source,SOURCE_WORD,word
+E05-SRC-025,5,kosakata,الْخَيَّاطَةُ,penjahit perempuan,tematik_source,SOURCE_WORD,word
+E05-SRC-026,5,kosakata,الرَّسَّامُ,pelukis laki-laki,tematik_source,SOURCE_WORD,word
+E05-SRC-027,5,kosakata,الرَّسَّامَةُ,pelukis perempuan,tematik_source,SOURCE_WORD,word
+E05-SRC-028,5,kosakata,الْمُصَوِّرُ,fotografer laki-laki,tematik_source,SOURCE_WORD,word
+E05-SRC-029,5,kosakata,الْمُصَوِّرَةُ,fotografer perempuan,tematik_source,SOURCE_WORD,word
+E05-SRC-030,5,kosakata,الْمُبَرْمِجُ,programer laki-laki,tematik_source,SOURCE_WORD,word
+E05-SRC-031,5,kosakata,الْمُبَرْمِجَةُ,programer perempuan,tematik_source,SOURCE_WORD,word
+E05-SRC-032,5,kosakata,الْمُدِيرُ,direktur/kepala laki-laki,tematik_source,SOURCE_WORD,word
+E05-SRC-033,5,kosakata,الْمُدِيرَةُ,direktur/kepala perempuan,tematik_source,SOURCE_WORD,word
+E05-SRC-034,5,kosakata,الْمُوَظَّفُ,pegawai laki-laki,tematik_source,SOURCE_WORD,word
+E05-SRC-035,5,kosakata,الْمُوَظَّفَةُ,pegawai perempuan,tematik_source,SOURCE_WORD,word
+E05-SRC-036,5,kosakata,الْمُسْتَشْفَى,rumah sakit,tematik_source,SOURCE_WORD,word
+E05-SRC-037,5,kosakata,الصَّيْدَلِيَّةُ,apotek,tematik_source,SOURCE_WORD,word
+E05-SRC-038,5,kosakata,الْمَدْرَسَةُ,sekolah,tematik_source,SOURCE_WORD,word
+E05-SRC-039,5,kosakata,الْجَامِعَةُ,universitas,tematik_source,SOURCE_WORD,word
+E05-SRC-040,5,kosakata,الْمَزْرَعَةُ,ladang,tematik_source,SOURCE_WORD,word
+E05-SRC-041,5,kosakata,الْمَتْجَرُ,toko,tematik_source,SOURCE_WORD,word
+E05-SRC-042,5,kosakata,الْوَرْشَةُ,bengkel,tematik_source,SOURCE_WORD,word
+E05-SRC-043,5,kosakata,الْعِيَادَةُ,klinik,tematik_source,SOURCE_WORD,word
+E05-SRC-044,5,kosakata,يُدَرِّسُ,mengajar (dia laki-laki),tematik_source,SOURCE_WORD,word
+E05-SRC-045,5,kosakata,يُعَالِجُ,mengobati (dia laki-laki),tematik_source,SOURCE_WORD,word
+E05-SRC-046,5,kosakata,يَزْرَعُ,menanam (dia laki-laki),tematik_source,SOURCE_WORD,word
+E05-SRC-047,5,kosakata,يَبِيعُ,menjual (dia laki-laki),tematik_source,SOURCE_WORD,word
+E05-SRC-048,5,kosakata,يَصْنَعُ,membuat (dia laki-laki),tematik_source,SOURCE_WORD,word
+E05-SRC-049,5,kosakata,يُسَاعِدُ,membantu (dia laki-laki),tematik_source,SOURCE_WORD,word
+E05-SRC-050,5,kosakata,مُهِمٌّ,penting,tematik_source,SOURCE_WORD,word
+E05-SRC-051,5,kosakata,مُفِيدٌ,bermanfaat,tematik_source,SOURCE_WORD,word
+E05-SRC-052,5,kosakata,أَمِينٌ,jujur/dapat dipercaya,tematik_source,SOURCE_WORD,word
+E06-SRC-001,6,kosakata,الْحَيَاةُ الْيَوْمِيَّةُ,kehidupan sehari-hari,tematik_source,SOURCE_WORD,word
+E06-SRC-002,6,kosakata,الْيَوْمُ,hari,tematik_source,SOURCE_WORD,word
+E06-SRC-003,6,kosakata,الْأُسْبُوعُ,pekan,tematik_source,SOURCE_WORD,word
+E06-SRC-004,6,kosakata,الصَّبَاحُ,pagi,tematik_source,SOURCE_WORD,word
+E06-SRC-005,6,kosakata,الظُّهْرُ,tengah hari,tematik_source,SOURCE_WORD,word
+E06-SRC-006,6,kosakata,الْمَسَاءُ,sore/malam,tematik_source,SOURCE_WORD,word
+E06-SRC-007,6,kosakata,اللَّيْلُ,malam,tematik_source,SOURCE_WORD,word
+E06-SRC-008,6,kosakata,السَّاعَةُ,jam/waktu,tematik_source,SOURCE_WORD,word
+E06-SRC-009,6,kosakata,الدَّقِيقَةُ,menit,tematik_source,SOURCE_WORD,word
+E06-SRC-010,6,kosakata,الْوَقْتُ,waktu,tematik_source,SOURCE_WORD,word
+E06-SRC-011,6,kosakata,الْجَدْوَلُ,jadwal,tematik_source,SOURCE_WORD,word
+E06-SRC-012,6,kosakata,النَّشَاطُ,aktivitas,tematik_source,SOURCE_WORD,word
+E06-SRC-013,6,kosakata,الْأَعْمَالُ الْيَوْمِيَّةُ,kegiatan harian,tematik_source,SOURCE_WORD,word
+E06-SRC-014,6,kosakata,أَسْتَيْقِظُ,saya bangun tidur,tematik_source,SOURCE_WORD,word
+E06-SRC-015,6,kosakata,أَغْسِلُ,saya mencuci,tematik_source,SOURCE_WORD,word
+E06-SRC-016,6,kosakata,أَسْتَحِمُّ,saya mandi,tematik_source,SOURCE_WORD,word
+E06-SRC-017,6,kosakata,أَتَوَضَّأُ,saya berwudu,tematik_source,SOURCE_WORD,word
+E06-SRC-018,6,kosakata,أُصَلِّي,saya salat,tematik_source,SOURCE_WORD,word
+E06-SRC-019,6,kosakata,أَتَنَاوَلُ الْفُطُورَ,saya sarapan,tematik_source,SOURCE_WORD,word
+E06-SRC-020,6,kosakata,أَذْهَبُ,saya pergi,tematik_source,SOURCE_WORD,word
+E06-SRC-021,6,kosakata,أَتَعَلَّمُ,saya belajar,tematik_source,SOURCE_WORD,word
+E06-SRC-022,6,kosakata,أَدْرُسُ,saya belajar,tematik_source,SOURCE_WORD,word
+E06-SRC-023,6,kosakata,أَقْرَأُ,saya membaca,tematik_source,SOURCE_WORD,word
+E06-SRC-024,6,kosakata,أَكْتُبُ,saya menulis,tematik_source,SOURCE_WORD,word
+E06-SRC-025,6,kosakata,أَلْعَبُ,saya bermain,tematik_source,SOURCE_WORD,word
+E06-SRC-026,6,kosakata,أُسَاعِدُ,saya membantu,tematik_source,SOURCE_WORD,word
+E06-SRC-027,6,kosakata,أَرْجِعُ,saya pulang,tematik_source,SOURCE_WORD,word
+E06-SRC-028,6,kosakata,أَتَنَاوَلُ الْعَشَاءَ,saya makan malam,tematik_source,SOURCE_WORD,word
+E06-SRC-029,6,kosakata,أَنَامُ,saya tidur,tematik_source,SOURCE_WORD,word
+E06-SRC-030,6,kosakata,مُبَكِّرًا,lebih awal,tematik_source,SOURCE_WORD,word
+E06-SRC-031,6,kosakata,مُتَأَخِّرًا,terlambat,tematik_source,SOURCE_WORD,word
+E06-SRC-032,6,kosakata,أَوَّلًا,pertama-tama,tematik_source,SOURCE_WORD,word
+E06-SRC-033,6,kosakata,ثَانِيًا,kedua,tematik_source,SOURCE_WORD,word
+E06-SRC-034,6,kosakata,ثُمَّ,kemudian,tematik_source,SOURCE_WORD,word
+E06-SRC-035,6,kosakata,بَعْدَ ذَلِكَ,setelah itu,tematik_source,SOURCE_WORD,word
+E06-SRC-036,6,kosakata,أَخِيرًا,terakhir,tematik_source,SOURCE_WORD,word
+E06-SRC-037,6,kosakata,وَاحِدٌ,satu (maskulin),tematik_source,SOURCE_WORD,word
+E06-SRC-038,6,kosakata,وَاحِدَةٌ,satu (feminin),tematik_source,SOURCE_WORD,word
+E06-SRC-039,6,kosakata,اِثْنَانِ,dua (maskulin),tematik_source,SOURCE_WORD,word
+E06-SRC-040,6,kosakata,اِثْنَتَانِ,dua (feminin),tematik_source,SOURCE_WORD,word
+E06-SRC-041,6,kosakata,ثَلَاثَةٌ,tiga (untuk nomina maskulin),tematik_source,SOURCE_WORD,word
+E06-SRC-042,6,kosakata,ثَلَاثٌ,tiga (untuk nomina feminin),tematik_source,SOURCE_WORD,word
+E06-SRC-043,6,kosakata,عَشَرَةٌ,sepuluh (untuk nomina maskulin),tematik_source,SOURCE_WORD,word
+E06-SRC-044,6,kosakata,عَشْرٌ,sepuluh (untuk nomina feminin),tematik_source,SOURCE_WORD,word
+E06-SRC-045,6,kosakata,عِشْرُونَ,dua puluh,tematik_source,SOURCE_WORD,word
+E06-SRC-046,6,kosakata,نِصْفٌ,setengah,tematik_source,SOURCE_WORD,word
+E06-SRC-047,6,kosakata,رُبْعٌ,seperempat,tematik_source,SOURCE_WORD,word
+E06-SRC-048,6,kosakata,فُطُورٌ,sarapan,tematik_source,SOURCE_WORD,word
+E06-SRC-049,6,kosakata,غَدَاءٌ,makan siang,tematik_source,SOURCE_WORD,word
+E06-SRC-050,6,kosakata,عَشَاءٌ,makan malam,tematik_source,SOURCE_WORD,word
+E01-NEW-001,1,kosakata,مَرْحَبًا,halo/selamat datang,sapaan,B1,usulan
+E01-NEW-002,1,kosakata,تَشَرَّفْنَا,senang berkenalan,sapaan,B1,usulan
+E01-NEW-003,1,kosakata,لَقَبٌ,nama panggilan/julukan,identitas,B1,usulan
+E01-NEW-004,1,kosakata,كُنْيَةٌ,nama panggilan dengan kuniah,identitas,B1,usulan
+E01-NEW-005,1,kosakata,بِطَاقَةٌ,kartu,identitas,B1,usulan
+E01-NEW-006,1,kosakata,هُوِيَّةٌ,identitas,identitas,B1,usulan
+E01-NEW-007,1,kosakata,شَخْصِيَّةٌ,kepribadian,identitas,B1,usulan
+E01-NEW-008,1,kosakata,مَعْلُومَةٌ,informasi,identitas,B1,usulan
+E01-NEW-009,1,kosakata,سُؤَالٌ,pertanyaan,komunikasi,B1,usulan
+E01-NEW-010,1,kosakata,جَوَابٌ,jawaban,komunikasi,B1,usulan
+E01-NEW-011,1,kosakata,حِوَارٌ,dialog,komunikasi,B1,usulan
+E01-NEW-012,1,kosakata,مُحَادَثَةٌ,percakapan,komunikasi,B1,usulan
+E01-NEW-013,1,kosakata,لِقَاءٌ,pertemuan,komunikasi,B1,usulan
+E01-NEW-014,1,kosakata,تَعَاوُنٌ,kerja sama,nilai,B1,usulan
+E01-NEW-015,1,kosakata,اِحْتِرَامٌ,rasa hormat,nilai,B1,usulan
+E01-NEW-016,1,kosakata,اِخْتِلَافٌ,perbedaan,nilai,B1,usulan
+E01-NEW-017,1,kosakata,فَتًى,remaja laki-laki,orang,B1,usulan
+E01-NEW-018,1,kosakata,فَتَاةٌ,remaja perempuan,orang,B1,usulan
+E01-NEW-019,1,kosakata,زَائِرٌ,pengunjung laki-laki,orang,B1,usulan
+E01-NEW-020,1,kosakata,زَائِرَةٌ,pengunjung perempuan,orang,B1,usulan
+E01-NEW-021,1,kosakata,مُسْتَجِدٌّ,orang baru/pendatang baru,orang,B1,usulan
+E01-NEW-022,1,kosakata,مُتَحَدِّثٌ,pembicara laki-laki,orang,B1,usulan
+E01-NEW-023,1,kosakata,مُسْتَمِعٌ,pendengar laki-laki,orang,B1,usulan
+E01-NEW-024,1,kosakata,لُغَةٌ,bahasa,bahasa,B1,usulan
+E01-NEW-025,1,kosakata,الْعَرَبِيَّةُ,bahasa Arab,bahasa,B1,usulan
+E01-NEW-026,1,kosakata,الْإِنْدُونِيسِيَّةُ,bahasa Indonesia,bahasa,B1,usulan
+E01-NEW-027,1,kosakata,عِبَارَةٌ,ungkapan,bahasa,B1,usulan
+E01-NEW-028,1,kosakata,نُطْقٌ,pelafalan,bahasa,B1,usulan
+E01-NEW-029,1,kosakata,صَوْتٌ,suara,bahasa,B1,usulan
+E01-NEW-030,1,kosakata,حَرْفٌ,huruf,bahasa,B1,usulan
+E01-NEW-031,1,kosakata,كَلِمَةٌ,kata,bahasa,B1,usulan
+E01-NEW-032,1,kosakata,جُمْلَةٌ,kalimat,bahasa,B1,usulan
+E01-NEW-033,1,kosakata,مَعْنًى,makna,bahasa,B1,usulan
+E01-NEW-034,1,kosakata,نَصٌّ,teks,bahasa,B1,usulan
+E01-NEW-035,1,kosakata,قِصَّةٌ,cerita,bahasa,B1,usulan
+E01-NEW-036,1,kosakata,يَسْأَلُ,ia bertanya (laki-laki),tindakan,B1,usulan
+E01-NEW-037,1,kosakata,يُجِيبُ,ia menjawab (laki-laki),tindakan,B1,usulan
+E01-NEW-038,1,kosakata,يَتَحَدَّثُ,ia berbicara (laki-laki),tindakan,B1,usulan
+E01-NEW-039,1,kosakata,يَسْتَمِعُ,ia mendengarkan (laki-laki),tindakan,B1,usulan
+E01-NEW-040,1,kosakata,يَتَعَرَّفُ,ia berkenalan (laki-laki),tindakan,B1,usulan
+E01-NEW-041,1,kosakata,يُرَحِّبُ,ia menyambut (laki-laki),tindakan,B1,usulan
+E01-NEW-042,1,kosakata,يُسَلِّمُ,ia memberi salam (laki-laki),tindakan,B1,usulan
+E01-NEW-043,1,kosakata,يَشْكُرُ,ia berterima kasih (laki-laki),tindakan,B1,usulan
+E01-NEW-044,1,kosakata,يَبْتَسِمُ,ia tersenyum (laki-laki),tindakan,B1,usulan
+E01-NEW-045,1,kosakata,يَبْدَأُ,ia memulai (laki-laki),tindakan,B1,usulan
+E01-NEW-046,1,kosakata,يَصِلُ,ia tiba (laki-laki),tindakan,B1,usulan
+E01-NEW-047,1,kosakata,يَذْكُرُ,ia menyebutkan (laki-laki),tindakan,B1,usulan
+E01-NEW-048,1,kosakata,يُعَرِّفُ,ia memperkenalkan (laki-laki),tindakan,B1,usulan
+E01-NEW-049,1,kosakata,مَقْعَدٌ,tempat duduk,lingkungan,B1,usulan
+E01-NEW-050,1,kosakata,بَوَّابَةٌ,gerbang,lingkungan,B1,usulan
+E02-NEW-001,2,kosakata,الْأَقَارِبُ,kerabat,kekerabatan,B1,usulan
+E02-NEW-002,2,kosakata,الْوَالِدَانِ,kedua orang tua,kekerabatan,B1,usulan
+E02-NEW-003,2,kosakata,الْأَبْنَاءُ,anak-anak laki-laki/keturunan,kekerabatan,B1,usulan
+E02-NEW-004,2,kosakata,الْبَنَاتُ,anak-anak perempuan,kekerabatan,B1,usulan
+E02-NEW-005,2,kosakata,الْإِخْوَةُ,saudara-saudara laki-laki,kekerabatan,B1,usulan
+E02-NEW-006,2,kosakata,الْأَخَوَاتُ,saudara-saudara perempuan,kekerabatan,B1,usulan
+E02-NEW-007,2,kosakata,الْأَحْفَادُ,cucu-cucu,kekerabatan,B1,usulan
+E02-NEW-008,2,kosakata,الْقَرَابَةُ,hubungan kekerabatan,kekerabatan,B1,usulan
+E02-NEW-009,2,kosakata,الْعَلَاقَةُ,hubungan,kekerabatan,B1,usulan
+E02-NEW-010,2,kosakata,الزِّيَارَةُ,kunjungan,kegiatan,B1,usulan
+E02-NEW-011,2,kosakata,الضَّيْفُ,tamu laki-laki,orang,B1,usulan
+E02-NEW-012,2,kosakata,الضَّيْفَةُ,tamu perempuan,orang,B1,usulan
+E02-NEW-013,2,kosakata,الْجَارُ,tetangga laki-laki,orang,B1,usulan
+E02-NEW-014,2,kosakata,الْجَارَةُ,tetangga perempuan,orang,B1,usulan
+E02-NEW-015,2,kosakata,الْمَنْزِلُ,rumah/tempat tinggal,rumah,B1,usulan
+E02-NEW-016,2,kosakata,الْمَسْكَنُ,tempat tinggal,rumah,B1,usulan
+E02-NEW-017,2,kosakata,غُرْفَةُ النَّوْمِ,kamar tidur,ruangan,B1,usulan
+E02-NEW-018,2,kosakata,غُرْفَةُ الطَّعَامِ,ruang makan,ruangan,B1,usulan
+E02-NEW-019,2,kosakata,دَوْرَةُ الْمِيَاهِ,kamar mandi/toilet,ruangan,B1,usulan
+E02-NEW-020,2,kosakata,الشُّرْفَةُ,balkon,ruangan,B1,usulan
+E02-NEW-021,2,kosakata,السَّقْفُ,atap/langit-langit,rumah,B1,usulan
+E02-NEW-022,2,kosakata,الْجِدَارُ,dinding,rumah,B1,usulan
+E02-NEW-023,2,kosakata,الْأَرْضِيَّةُ,lantai,rumah,B1,usulan
+E02-NEW-024,2,kosakata,السُّلَّمُ,tangga,rumah,B1,usulan
+E02-NEW-025,2,kosakata,الطَّابِقُ,lantai bangunan,rumah,B1,usulan
+E02-NEW-026,2,kosakata,الْفِنَاءُ,halaman dalam rumah,rumah,B1,usulan
+E02-NEW-027,2,kosakata,الْأَثَاثُ,perabot rumah,perabot,B1,usulan
+E02-NEW-028,2,kosakata,السَّرِيرُ,tempat tidur,perabot,B1,usulan
+E02-NEW-029,2,kosakata,الْخِزَانَةُ,lemari,perabot,B1,usulan
+E02-NEW-030,2,kosakata,الْأَرِيكَةُ,sofa,perabot,B1,usulan
+E02-NEW-031,2,kosakata,الْمِرْآةُ,cermin,perabot,B1,usulan
+E02-NEW-032,2,kosakata,الْمِصْبَاحُ,lampu,perabot,B1,usulan
+E02-NEW-033,2,kosakata,الْمِكْنَسَةُ,sapu,perabot,B1,usulan
+E02-NEW-034,2,kosakata,الطَّعَامُ,makanan,kegiatan,B1,usulan
+E02-NEW-035,2,kosakata,الْوَجْبَةُ,hidangan/porsi makan,kegiatan,B1,usulan
+E02-NEW-036,2,kosakata,الْمَائِدَةُ,meja makan,perabot,B1,usulan
+E02-NEW-037,2,kosakata,الْمَحَبَّةُ,kasih sayang,nilai,B1,usulan
+E02-NEW-038,2,kosakata,الْمَوَدَّةُ,keakraban/kasih,nilai,B1,usulan
+E02-NEW-039,2,kosakata,الْمَسْؤُولِيَّةُ,tanggung jawab,nilai,B1,usulan
+E02-NEW-040,2,kosakata,الْمُسَاعَدَةُ,bantuan,nilai,B1,usulan
+E02-NEW-041,2,kosakata,يُرَتِّبُ,ia merapikan (laki-laki),kegiatan,B1,usulan
+E02-NEW-042,2,kosakata,يُنَظِّفُ,ia membersihkan (laki-laki),kegiatan,B1,usulan
+E02-NEW-043,2,kosakata,يَطْبُخُ,ia memasak (laki-laki),kegiatan,B1,usulan
+E02-NEW-044,2,kosakata,يَزُورُ,ia mengunjungi (laki-laki),kegiatan,B1,usulan
+E02-NEW-045,2,kosakata,يَجْلِسُ,ia duduk (laki-laki),kegiatan,B1,usulan
+E02-NEW-046,2,kosakata,يَجْتَمِعُ,ia berkumpul (laki-laki),kegiatan,B1,usulan
+E02-NEW-047,2,kosakata,يَتَعَاوَنُ,ia bekerja sama (laki-laki),kegiatan,B1,usulan
+E02-NEW-048,2,kosakata,يَحْتَرِمُ,ia menghormati (laki-laki),nilai,B1,usulan
+E02-NEW-049,2,kosakata,يَسْقِي,ia menyirami (laki-laki),kegiatan,B1,usulan
+E02-NEW-050,2,kosakata,يَرْعَى,ia merawat/menjaga (laki-laki),kegiatan,B1,usulan
+E03-NEW-001,3,kosakata,مَبْنًى,bangunan,fasilitas,B1,usulan
+E03-NEW-002,3,kosakata,قَاعَةٌ,aula/ruang besar,fasilitas,B1,usulan
+E03-NEW-003,3,kosakata,قَاعَةُ الِاجْتِمَاعَاتِ,ruang rapat,fasilitas,B1,usulan
+E03-NEW-004,3,kosakata,الْمُخْتَبَرُ,laboratorium,fasilitas,B1,usulan
+E03-NEW-005,3,kosakata,مُخْتَبَرُ الْحَاسُوبِ,laboratorium komputer,fasilitas,B1,usulan
+E03-NEW-006,3,kosakata,غُرْفَةُ الْمُعَلِّمِينَ,ruang guru,fasilitas,B1,usulan
+E03-NEW-007,3,kosakata,غُرْفَةُ الصِّحَّةِ,ruang kesehatan,fasilitas,B1,usulan
+E03-NEW-008,3,kosakata,مَكْتَبُ الْمُدِيرِ,ruang kepala sekolah,fasilitas,B1,usulan
+E03-NEW-009,3,kosakata,الْمَدْخَلُ,pintu masuk,fasilitas,B1,usulan
+E03-NEW-010,3,kosakata,الْمَخْرَجُ,pintu keluar,fasilitas,B1,usulan
+E03-NEW-011,3,kosakata,الْبَوَّابَةُ,gerbang,fasilitas,B1,usulan
+E03-NEW-012,3,kosakata,الدَّرَجُ,tangga,fasilitas,B1,usulan
+E03-NEW-013,3,kosakata,الطَّابِقُ الْأَوَّلُ,lantai pertama,fasilitas,B1,usulan
+E03-NEW-014,3,kosakata,اللَّافِتَةُ,papan petunjuk,fasilitas,B1,usulan
+E03-NEW-015,3,kosakata,الْخَرِيطَةُ,peta,navigasi,B1,usulan
+E03-NEW-016,3,kosakata,الِاتِّجَاهُ,arah,navigasi,B1,usulan
+E03-NEW-017,3,kosakata,الْمَوْقِعُ,letak/lokasi,navigasi,B1,usulan
+E03-NEW-018,3,kosakata,الْمَسَافَةُ,jarak,navigasi,B1,usulan
+E03-NEW-019,3,kosakata,مُقَابِلَ,berhadapan dengan,navigasi,B1,usulan
+E03-NEW-020,3,kosakata,بِمُحَاذَاةِ,sejajar dengan,navigasi,B1,usulan
+E03-NEW-021,3,kosakata,الدَّرْسُ,pelajaran,kegiatan,B1,usulan
+E03-NEW-022,3,kosakata,الْحِصَّةُ,jam pelajaran,kegiatan,B1,usulan
+E03-NEW-023,3,kosakata,الْوَاجِبُ,tugas,kegiatan,B1,usulan
+E03-NEW-024,3,kosakata,الِامْتِحَانُ,ujian,kegiatan,B1,usulan
+E03-NEW-025,3,kosakata,الِاخْتِبَارُ,tes,kegiatan,B1,usulan
+E03-NEW-026,3,kosakata,الْبَحْثُ,penelitian/pencarian,kegiatan,B1,usulan
+E03-NEW-027,3,kosakata,الْمَشْرُوعُ,proyek,kegiatan,B1,usulan
+E03-NEW-028,3,kosakata,الْمَجْمُوعَةُ,kelompok,kegiatan,B1,usulan
+E03-NEW-029,3,kosakata,الْفَرِيقُ الدِّرَاسِيُّ,kelompok belajar,kegiatan,B1,usulan
+E03-NEW-030,3,kosakata,الْجَدْوَلُ الدِّرَاسِيُّ,jadwal pelajaran,kegiatan,B1,usulan
+E03-NEW-031,3,kosakata,الْمَادَّةُ الدِّرَاسِيَّةُ,mata pelajaran,kegiatan,B1,usulan
+E03-NEW-032,3,kosakata,الْمُعَلِّمُ,pengajar/guru laki-laki,orang,B1,usulan
+E03-NEW-033,3,kosakata,الْمُعَلِّمَةُ,pengajar/guru perempuan,orang,B1,usulan
+E03-NEW-034,3,kosakata,الْمُرْشِدُ,pembimbing laki-laki,orang,B1,usulan
+E03-NEW-035,3,kosakata,الْمُرْشِدَةُ,pembimbing perempuan,orang,B1,usulan
+E03-NEW-036,3,kosakata,الْمَسْطَرَةُ,penggaris,perlengkapan,B1,usulan
+E03-NEW-037,3,kosakata,الْمِمْحَاةُ,penghapus,perlengkapan,B1,usulan
+E03-NEW-038,3,kosakata,الْمِبْرَاةُ,peraut pensil,perlengkapan,B1,usulan
+E03-NEW-039,3,kosakata,الْوَرَقَةُ,lembar kertas,perlengkapan,B1,usulan
+E03-NEW-040,3,kosakata,الْمِلَفُّ,map/berkas,perlengkapan,B1,usulan
+E03-NEW-041,3,kosakata,جِهَازُ الْحَاسُوبِ,perangkat komputer,perlengkapan,B1,usulan
+E03-NEW-042,3,kosakata,الشَّاشَةُ,layar,perlengkapan,B1,usulan
+E03-NEW-043,3,kosakata,اللَّوْحَةُ,papan/panel,perlengkapan,B1,usulan
+E03-NEW-044,3,kosakata,يَشْرَحُ,ia menjelaskan (laki-laki),kegiatan,B1,usulan
+E03-NEW-045,3,kosakata,يُرَاجِعُ,ia mengulas (laki-laki),kegiatan,B1,usulan
+E03-NEW-046,3,kosakata,يُجِيبُ عَنِ السُّؤَالِ,ia menjawab pertanyaan,kegiatan,B1,usulan
+E03-NEW-047,3,kosakata,يُشَارِكُ,ia berpartisipasi (laki-laki),kegiatan,B1,usulan
+E03-NEW-048,3,kosakata,يَنْجَحُ,ia berhasil/lulus (laki-laki),kegiatan,B1,usulan
+E03-NEW-049,3,kosakata,يَرْسُمُ,ia menggambar (laki-laki),kegiatan,B1,usulan
+E03-NEW-050,3,kosakata,يَفْتَحُ,ia membuka (laki-laki),kegiatan,B1,usulan
+E04-NEW-001,4,kosakata,الْمُطَالَعَةُ,membaca/menelaah,literasi,B1,usulan
+E04-NEW-002,4,kosakata,الْقِصَصُ,cerita-cerita,literasi,B1,usulan
+E04-NEW-003,4,kosakata,الرِّوَايَةُ,novel,literasi,B1,usulan
+E04-NEW-004,4,kosakata,الشِّعْرُ,puisi,seni,B1,usulan
+E04-NEW-005,4,kosakata,الْإِنْشَادُ,melantunkan nasyid,seni,B1,usulan
+E04-NEW-006,4,kosakata,الْعَزْفُ,memainkan alat musik,seni,B1,usulan
+E04-NEW-007,4,kosakata,الْمُوسِيقَى,musik,seni,B1,usulan
+E04-NEW-008,4,kosakata,الْمَسْرَحُ,teater,seni,B1,usulan
+E04-NEW-009,4,kosakata,التَّمْثِيلُ,akting/peran,seni,B1,usulan
+E04-NEW-010,4,kosakata,الْحِرَفُ الْيَدَوِيَّةُ,kerajinan tangan,seni,B1,usulan
+E04-NEW-011,4,kosakata,النَّحْتُ,seni memahat,seni,B1,usulan
+E04-NEW-012,4,kosakata,الْحِيَاكَةُ,merajut/menenun,seni,B1,usulan
+E04-NEW-013,4,kosakata,التَّصْمِيمُ,desain,seni,B1,usulan
+E04-NEW-014,4,kosakata,الْمُونْتَاجُ,penyuntingan video,digital,B1,usulan
+E04-NEW-015,4,kosakata,الْفِيدْيُو,video,digital,B1,usulan
+E04-NEW-016,4,kosakata,الْمُدَوَّنَةُ,blog,digital,B1,usulan
+E04-NEW-017,4,kosakata,الْبَرْمَجَةُ,pemrograman,digital,B1,usulan
+E04-NEW-018,4,kosakata,الْأَلْعَابُ التَّعْلِيمِيَّةُ,permainan edukatif,digital,B1,usulan
+E04-NEW-019,4,kosakata,الْحَاسُوبُ,komputer,digital,B1,usulan
+E04-NEW-020,4,kosakata,الشَّطْرَنْجُ,catur,permainan,B1,usulan
+E04-NEW-021,4,kosakata,تَنْسُ الْمَيْدَانِ,tenis lapangan,olahraga,B1,usulan
+E04-NEW-022,4,kosakata,الْجَرْيُ,lari,olahraga,B1,usulan
+E04-NEW-023,4,kosakata,الْقَفْزُ,melompat,olahraga,B1,usulan
+E04-NEW-024,4,kosakata,التَّمْرِينُ,latihan,olahraga,B1,usulan
+E04-NEW-025,4,kosakata,الْإِحْمَاءُ,pemanasan olahraga,olahraga,B1,usulan
+E04-NEW-026,4,kosakata,الْبَطُولَةُ,kejuaraan,olahraga,B1,usulan
+E04-NEW-027,4,kosakata,الْمَهَارَةُ,keterampilan,kompetensi,B1,usulan
+E04-NEW-028,4,kosakata,الْإِبْدَاعُ,kreativitas,kompetensi,B1,usulan
+E04-NEW-029,4,kosakata,الْخِبْرَةُ,pengalaman/keahlian,kompetensi,B1,usulan
+E04-NEW-030,4,kosakata,الْمُمَارَسَةُ,praktik,kompetensi,B1,usulan
+E04-NEW-031,4,kosakata,النَّشَاطُ الْمُفِيدُ,kegiatan bermanfaat,kompetensi,B1,usulan
+E04-NEW-032,4,kosakata,الِاسْتِرَاحَةُ,istirahat,waktu,B1,usulan
+E04-NEW-033,4,kosakata,الْعُطْلَةُ,liburan,waktu,B1,usulan
+E04-NEW-034,4,kosakata,نِهَايَةُ الْأُسْبُوعِ,akhir pekan,waktu,B1,usulan
+E04-NEW-035,4,kosakata,الْفُرْصَةُ,kesempatan,waktu,B1,usulan
+E04-NEW-036,4,kosakata,يُفَضِّلُ,ia lebih menyukai (laki-laki),tindakan,B1,usulan
+E04-NEW-037,4,kosakata,يَتَدَرَّبُ,ia berlatih (laki-laki),tindakan,B1,usulan
+E04-NEW-038,4,kosakata,يَرْسُمُ صُورَةً,ia menggambar sebuah gambar,tindakan,B1,usulan
+E04-NEW-039,4,kosakata,يُصَوِّرُ,ia memotret/merekam (laki-laki),tindakan,B1,usulan
+E04-NEW-040,4,kosakata,يُشَاهِدُ,ia menonton (laki-laki),tindakan,B1,usulan
+E04-NEW-041,4,kosakata,يَشْتَرِكُ,ia ikut serta (laki-laki),tindakan,B1,usulan
+E04-NEW-042,4,kosakata,يَسْتَمْتِعُ,ia menikmati (laki-laki),tindakan,B1,usulan
+E04-NEW-043,4,kosakata,يَفُوزُ,ia menang (laki-laki),tindakan,B1,usulan
+E04-NEW-044,4,kosakata,يُشَجِّعُ,ia menyemangati (laki-laki),tindakan,B1,usulan
+E04-NEW-045,4,kosakata,يَبْحَثُ,ia mencari/meneliti (laki-laki),tindakan,B1,usulan
+E04-NEW-046,4,kosakata,يَتَجَوَّلُ,ia berjalan-jalan (laki-laki),tindakan,B1,usulan
+E04-NEW-047,4,kosakata,يَجْمَعُ,ia mengumpulkan (laki-laki),tindakan,B1,usulan
+E04-NEW-048,4,kosakata,يُصَمِّمُ,ia mendesain (laki-laki),tindakan,B1,usulan
+E04-NEW-049,4,kosakata,يَتَعَلَّمُ,ia belajar (laki-laki),tindakan,B1,usulan
+E04-NEW-050,4,kosakata,يُطَوِّرُ,ia mengembangkan (laki-laki),tindakan,B1,usulan
+E05-NEW-001,5,kosakata,الْحِرْفَةُ,mata pencaharian/kerajinan,profesi,B1,usulan
+E05-NEW-002,5,kosakata,الْوَظِيفَةُ,jabatan/pekerjaan,profesi,B1,usulan
+E05-NEW-003,5,kosakata,الْمَسَارُ الْمِهْنِيُّ,jalur karier,profesi,B1,usulan
+E05-NEW-004,5,kosakata,الْمُحَاسِبُ,akuntan laki-laki,profesi,B1,usulan
+E05-NEW-005,5,kosakata,الْمُحَاسِبَةُ,akuntan perempuan,profesi,B1,usulan
+E05-NEW-006,5,kosakata,الْمُحَامِي,pengacara laki-laki,profesi,B1,usulan
+E05-NEW-007,5,kosakata,الْمُحَامِيَةُ,pengacara perempuan,profesi,B1,usulan
+E05-NEW-008,5,kosakata,الصَّحَفِيُّ,wartawan laki-laki,profesi,B1,usulan
+E05-NEW-009,5,kosakata,الصَّحَفِيَّةُ,wartawan perempuan,profesi,B1,usulan
+E05-NEW-010,5,kosakata,الْمُتَرْجِمُ,penerjemah laki-laki,profesi,B1,usulan
+E05-NEW-011,5,kosakata,الْمُتَرْجِمَةُ,penerjemah perempuan,profesi,B1,usulan
+E05-NEW-012,5,kosakata,الْمُصَمِّمُ,desainer laki-laki,profesi,B1,usulan
+E05-NEW-013,5,kosakata,الْمُصَمِّمَةُ,desainer perempuan,profesi,B1,usulan
+E05-NEW-014,5,kosakata,الطَّبَّاخُ,juru masak laki-laki,profesi,B1,usulan
+E05-NEW-015,5,kosakata,الطَّبَّاخَةُ,juru masak perempuan,profesi,B1,usulan
+E05-NEW-016,5,kosakata,رَجُلُ الْإِطْفَاءِ,petugas pemadam kebakaran laki-laki,profesi,B1,usulan
+E05-NEW-017,5,kosakata,رَائِدُ الْأَعْمَالِ,wirausahawan laki-laki,profesi,B1,usulan
+E05-NEW-018,5,kosakata,رَائِدَةُ الْأَعْمَالِ,wirausahawan perempuan,profesi,B1,usulan
+E05-NEW-019,5,kosakata,الْمُرْشِدُ السِّيَاحِيُّ,pemandu wisata laki-laki,profesi,B1,usulan
+E05-NEW-020,5,kosakata,الْمُرْشِدَةُ السِّيَاحِيَّةُ,pemandu wisata perempuan,profesi,B1,usulan
+E05-NEW-021,5,kosakata,الْفَنَّانُ,seniman laki-laki,profesi,B1,usulan
+E05-NEW-022,5,kosakata,الْفَنَّانَةُ,seniman perempuan,profesi,B1,usulan
+E05-NEW-023,5,kosakata,الْعَالِمُ,ilmuwan laki-laki,profesi,B1,usulan
+E05-NEW-024,5,kosakata,الْعَالِمَةُ,ilmuwan perempuan,profesi,B1,usulan
+E05-NEW-025,5,kosakata,الْمُسَاعِدُ,asisten laki-laki,profesi,B1,usulan
+E05-NEW-026,5,kosakata,الْمُسَاعِدَةُ,asisten perempuan,profesi,B1,usulan
+E05-NEW-027,5,kosakata,الْمُؤَسَّسَةُ,lembaga,tempat,B1,usulan
+E05-NEW-028,5,kosakata,الشَّرِكَةُ,perusahaan,tempat,B1,usulan
+E05-NEW-029,5,kosakata,الْمَصْنَعُ,pabrik,tempat,B1,usulan
+E05-NEW-030,5,kosakata,الْمَكْتَبُ الْهَنْدَسِيُّ,kantor teknik,tempat,B1,usulan
+E05-NEW-031,5,kosakata,الْمَخْبَزُ,toko roti,tempat,B1,usulan
+E05-NEW-032,5,kosakata,الْمَطْعَمُ,restoran,tempat,B1,usulan
+E05-NEW-033,5,kosakata,الْمَرْكَزُ الصِّحِّيُّ,pusat kesehatan,tempat,B1,usulan
+E05-NEW-034,5,kosakata,مَرْكَزُ الْإِطْفَاءِ,pos pemadam kebakaran,tempat,B1,usulan
+E05-NEW-035,5,kosakata,الْمُعَدَّاتُ,peralatan,alat,B1,usulan
+E05-NEW-036,5,kosakata,الْأَدَاةُ,alat,alat,B1,usulan
+E05-NEW-037,5,kosakata,الْمِطْرَقَةُ,palu,alat,B1,usulan
+E05-NEW-038,5,kosakata,الْمِقَصُّ,gunting,alat,B1,usulan
+E05-NEW-039,5,kosakata,الْمِفْتَاحُ,kunci,alat,B1,usulan
+E05-NEW-040,5,kosakata,الْحَاسُوبُ الْمَحْمُولُ,komputer jinjing/laptop,alat,B1,usulan
+E05-NEW-041,5,kosakata,الْمُقَابَلَةُ,wawancara,komunikasi,B1,usulan
+E05-NEW-042,5,kosakata,الْمَهَمَّةُ,tugas,komunikasi,B1,usulan
+E05-NEW-043,5,kosakata,الْمَسْؤُولِيَّةُ الْمِهْنِيَّةُ,tanggung jawab profesi,nilai,B1,usulan
+E05-NEW-044,5,kosakata,الْأَمَانَةُ,kejujuran/amanah,nilai,B1,usulan
+E05-NEW-045,5,kosakata,يَسْأَلُ عَنِ الْمِهْنَةِ,ia menanyakan profesi,komunikasi,B1,usulan
+E05-NEW-046,5,kosakata,يُوَضِّحُ,ia menjelaskan (laki-laki),tindakan,B1,usulan
+E05-NEW-047,5,kosakata,يُخَطِّطُ,ia merencanakan (laki-laki),tindakan,B1,usulan
+E05-NEW-048,5,kosakata,يُصْلِحُ,ia memperbaiki (laki-laki),tindakan,B1,usulan
+E05-NEW-049,5,kosakata,يَخْدِمُ,ia melayani (laki-laki),tindakan,B1,usulan
+E05-NEW-050,5,kosakata,يُطَوِّرُ,ia mengembangkan (laki-laki),tindakan,B1,usulan
+E06-NEW-001,6,kosakata,الْفَجْرُ,waktu fajar,waktu,B1,usulan
+E06-NEW-002,6,kosakata,الْعَصْرُ,waktu asar/sore,waktu,B1,usulan
+E06-NEW-003,6,kosakata,الْمَغْرِبُ,waktu magrib,waktu,B1,usulan
+E06-NEW-004,6,kosakata,مُنْتَصَفُ اللَّيْلِ,tengah malam,waktu,B1,usulan
+E06-NEW-005,6,kosakata,بَعْدَ الظُّهْرِ,sesudah tengah hari,waktu,B1,usulan
+E06-NEW-006,6,kosakata,السَّاعَةُ الْوَاحِدَةُ,pukul satu,waktu,B1,usulan
+E06-NEW-007,6,kosakata,السَّاعَةُ الثَّانِيَةُ,pukul dua,waktu,B1,usulan
+E06-NEW-008,6,kosakata,السَّاعَةُ الثَّالِثَةُ,pukul tiga,waktu,B1,usulan
+E06-NEW-009,6,kosakata,السَّاعَةُ الرَّابِعَةُ,pukul empat,waktu,B1,usulan
+E06-NEW-010,6,kosakata,السَّاعَةُ الْخَامِسَةُ,pukul lima,waktu,B1,usulan
+E06-NEW-011,6,kosakata,السَّاعَةُ السَّادِسَةُ,pukul enam,waktu,B1,usulan
+E06-NEW-012,6,kosakata,السَّاعَةُ السَّابِعَةُ,pukul tujuh,waktu,B1,usulan
+E06-NEW-013,6,kosakata,السَّاعَةُ الثَّامِنَةُ,pukul delapan,waktu,B1,usulan
+E06-NEW-014,6,kosakata,السَّاعَةُ التَّاسِعَةُ,pukul sembilan,waktu,B1,usulan
+E06-NEW-015,6,kosakata,السَّاعَةُ الْعَاشِرَةُ,pukul sepuluh,waktu,B1,usulan
+E06-NEW-016,6,kosakata,السَّاعَةُ الْحَادِيَةَ عَشْرَةَ,pukul sebelas,waktu,B1,usulan
+E06-NEW-017,6,kosakata,السَّاعَةُ الثَّانِيَةَ عَشْرَةَ,pukul dua belas,waktu,B1,usulan
+E06-NEW-018,6,kosakata,دَقَائِقُ,menit-menit,waktu,B1,usulan
+E06-NEW-019,6,kosakata,ثُلْثٌ,sepertiga,bilangan,B1,usulan
+E06-NEW-020,6,kosakata,خَمْسُ دَقَائِقَ,lima menit,bilangan,B1,usulan
+E06-NEW-021,6,kosakata,عَشْرُ دَقَائِقَ,sepuluh menit,bilangan,B1,usulan
+E06-NEW-022,6,kosakata,خَمْسَ عَشْرَةَ دَقِيقَةً,lima belas menit,bilangan,B1,usulan
+E06-NEW-023,6,kosakata,نِصْفُ سَاعَةٍ,setengah jam,bilangan,B1,usulan
+E06-NEW-024,6,kosakata,يَوْمُ السَّبْتِ,hari Sabtu,hari,B1,usulan
+E06-NEW-025,6,kosakata,يَوْمُ الْأَحَدِ,hari Minggu,hari,B1,usulan
+E06-NEW-026,6,kosakata,يَوْمُ الِاثْنَيْنِ,hari Senin,hari,B1,usulan
+E06-NEW-027,6,kosakata,يَوْمُ الثُّلَاثَاءِ,hari Selasa,hari,B1,usulan
+E06-NEW-028,6,kosakata,يَوْمُ الْأَرْبِعَاءِ,hari Rabu,hari,B1,usulan
+E06-NEW-029,6,kosakata,يَوْمُ الْخَمِيسِ,hari Kamis,hari,B1,usulan
+E06-NEW-030,6,kosakata,يَوْمُ الْجُمُعَةِ,hari Jumat,hari,B1,usulan
+E06-NEW-031,6,kosakata,الْعَادَةُ,kebiasaan,rutinitas,B1,usulan
+E06-NEW-032,6,kosakata,الرُّوتِينُ الْيَوْمِيُّ,rutinitas harian,rutinitas,B1,usulan
+E06-NEW-033,6,kosakata,النَّظَافَةُ,kebersihan,rutinitas,B1,usulan
+E06-NEW-034,6,kosakata,الِاسْتِرَاحَةُ,istirahat,rutinitas,B1,usulan
+E06-NEW-035,6,kosakata,الْمُذَاكَرَةُ,belajar/mengulang pelajaran,rutinitas,B1,usulan
+E06-NEW-036,6,kosakata,الْإِفْطَارُ,sarapan/berbuka sesuai konteks,makan,B1,usulan
+E06-NEW-037,6,kosakata,الْغَدَاءُ,makan siang,makan,B1,usulan
+E06-NEW-038,6,kosakata,الْعَشَاءُ,makan malam,makan,B1,usulan
+E06-NEW-039,6,kosakata,غَسْلُ الْيَدَيْنِ,mencuci kedua tangan,rutinitas,B1,usulan
+E06-NEW-040,6,kosakata,تَنْظِيفُ الْغُرْفَةِ,membersihkan kamar,rutinitas,B1,usulan
+E06-NEW-041,6,kosakata,تَرْتِيبُ الْحَقِيبَةِ,menata tas,rutinitas,B1,usulan
+E06-NEW-042,6,kosakata,يَلْبَسُ,ia memakai (laki-laki),tindakan,B1,usulan
+E06-NEW-043,6,kosakata,يُجَهِّزُ,ia menyiapkan (laki-laki),tindakan,B1,usulan
+E06-NEW-044,6,kosakata,يَخْرُجُ,ia keluar (laki-laki),tindakan,B1,usulan
+E06-NEW-045,6,kosakata,يَدْخُلُ,ia masuk (laki-laki),tindakan,B1,usulan
+E06-NEW-046,6,kosakata,يَسْتَرِيحُ,ia beristirahat (laki-laki),tindakan,B1,usulan
+E06-NEW-047,6,kosakata,يَسْتَذْكِرُ,ia mengulang pelajaran (laki-laki),tindakan,B1,usulan
+E06-NEW-048,6,kosakata,يُشَارِكُ,ia berpartisipasi (laki-laki),tindakan,B1,usulan
+E06-NEW-049,6,kosakata,يُنَظِّمُ,ia mengatur (laki-laki),tindakan,B1,usulan
+E06-NEW-050,6,kosakata,يُكْمِلُ,ia menyelesaikan (laki-laki),tindakan,B1,usulan
+E01-NEW2-001,1,kosakata,تَعَارُفٌ جَدِيدٌ,perkenalan baru,situasi komunikasi,B2,usulan
+E01-NEW2-002,1,kosakata,صَدَاقَةٌ,persahabatan,hubungan sosial,B2,usulan
+E01-NEW2-003,1,kosakata,زَمِيلُ الْفَصْلِ,teman sekelas laki-laki,hubungan sosial,B2,usulan
+E01-NEW2-004,1,kosakata,زَمِيلَةُ الْفَصْلِ,teman sekelas perempuan,hubungan sosial,B2,usulan
+E01-NEW2-005,1,kosakata,الزُّمَلَاءُ,para rekan,hubungan sosial,B2,usulan
+E01-NEW2-006,1,kosakata,الْمُسَافِرُ,musafir laki-laki,tokoh,B2,usulan
+E01-NEW2-007,1,kosakata,الْمُسَافِرَةُ,musafir perempuan,tokoh,B2,usulan
+E01-NEW2-008,1,kosakata,الْمُضِيفُ,tuan rumah laki-laki,tokoh,B2,usulan
+E01-NEW2-009,1,kosakata,الْمُضِيفَةُ,tuan rumah perempuan,tokoh,B2,usulan
+E01-NEW2-010,1,kosakata,الْقَادِمُ,pendatang laki-laki,tokoh,B2,usulan
+E01-NEW2-011,1,kosakata,الْقَادِمَةُ,pendatang perempuan,tokoh,B2,usulan
+E01-NEW2-012,1,kosakata,الْمُرَافِقُ,pendamping laki-laki,tokoh,B2,usulan
+E01-NEW2-013,1,kosakata,الْمُرَافِقَةُ,pendamping perempuan,tokoh,B2,usulan
+E01-NEW2-014,1,kosakata,الرِّحْلَةُ,perjalanan,latar cerita,B2,usulan
+E01-NEW2-015,1,kosakata,الْوُصُولُ,kedatangan,latar cerita,B2,usulan
+E01-NEW2-016,1,kosakata,الْمُغَادَرَةُ,keberangkatan,latar cerita,B2,usulan
+E01-NEW2-017,1,kosakata,الْمُقَابَلَةُ الْأُولَى,pertemuan pertama,latar cerita,B2,usulan
+E01-NEW2-018,1,kosakata,الْمَكَانُ,tempat,latar cerita,B2,usulan
+E01-NEW2-019,1,kosakata,الطَّرِيقُ,jalan,latar cerita,B2,usulan
+E01-NEW2-020,1,kosakata,الْعُنْوَانُ,alamat/judul,identitas aman,B2,usulan
+E01-NEW2-021,1,kosakata,الْبِلَادُ,negeri-negeri,identitas aman,B2,usulan
+E01-NEW2-022,1,kosakata,الْمِنْطَقَةُ,wilayah,identitas aman,B2,usulan
+E01-NEW2-023,1,kosakata,الْجِنْسِيَّةُ,kewarganegaraan,identitas aman,B2,usulan
+E01-NEW2-024,1,kosakata,الِاسْمُ الْأَوَّلُ,nama depan,identitas aman,B2,usulan
+E01-NEW2-025,1,kosakata,الِاسْمُ الْأَخِيرُ,nama belakang,identitas aman,B2,usulan
+E01-NEW2-026,1,kosakata,الِاسْمُ الْكَامِلُ,nama lengkap,identitas aman,B2,usulan
+E01-NEW2-027,1,kosakata,الْعُمْرُ,usia,identitas aman,B2,usulan
+E01-NEW2-028,1,kosakata,الْمَرْحَلَةُ الدِّرَاسِيَّةُ,jenjang pendidikan,identitas aman,B2,usulan
+E01-NEW2-029,1,kosakata,الْمُسْتَوَى,tingkatan,pendidikan,B2,usulan
+E01-NEW2-030,1,kosakata,الْهَدَفُ,tujuan,pendidikan,B2,usulan
+E01-NEW2-031,1,kosakata,بِإِذْنِكَ,dengan izinmu (laki-laki),kesantunan,B2,usulan
+E01-NEW2-032,1,kosakata,بِإِذْنِكِ,dengan izinmu (perempuan),kesantunan,B2,usulan
+E01-NEW2-033,1,kosakata,لَوْ سَمَحْتَ,permisi/tolong (kepada laki-laki),kesantunan,B2,usulan
+E01-NEW2-034,1,kosakata,لَوْ سَمَحْتِ,permisi/tolong (kepada perempuan),kesantunan,B2,usulan
+E01-NEW2-035,1,kosakata,تَفَضَّلْ,silakan (kepada laki-laki),kesantunan,B2,usulan
+E01-NEW2-036,1,kosakata,تَفَضَّلِي,silakan (kepada perempuan),kesantunan,B2,usulan
+E01-NEW2-037,1,kosakata,عُذْرًا,maaf/permisi,kesantunan,B2,usulan
+E01-NEW2-038,1,kosakata,لَا بَأْسَ,tidak apa-apa,kesantunan,B2,usulan
+E01-NEW2-039,1,kosakata,بِكُلِّ سُرُورٍ,dengan senang hati,kesantunan,B2,usulan
+E01-NEW2-040,1,kosakata,أَنَا سَعِيدٌ,saya senang (laki-laki),respons,B2,usulan
+E01-NEW2-041,1,kosakata,أَنَا سَعِيدَةٌ,saya senang (perempuan),respons,B2,usulan
+E01-NEW2-042,1,kosakata,هَلْ يُمْكِنُكَ؟,apakah kamu bisa? (laki-laki),permintaan,B2,usulan
+E01-NEW2-043,1,kosakata,هَلْ يُمْكِنُكِ؟,apakah kamu bisa? (perempuan),permintaan,B2,usulan
+E01-NEW2-044,1,kosakata,أَعِدْ مِنْ فَضْلِكَ,"ulangi, tolong (kepada laki-laki)",permintaan,B2,usulan
+E01-NEW2-045,1,kosakata,أَعِيدِي مِنْ فَضْلِكِ,"ulangi, tolong (kepada perempuan)",permintaan,B2,usulan
+E01-NEW2-046,1,kosakata,لَا أَفْهَمُ,saya tidak paham,klarifikasi,B2,usulan
+E01-NEW2-047,1,kosakata,فَهِمْتُ,saya sudah paham,klarifikasi,B2,usulan
+E01-NEW2-048,1,kosakata,مَا مَعْنَى هَذَا؟,apa arti ini?,klarifikasi,B2,usulan
+E01-NEW2-049,1,kosakata,مَنْ صَاحِبُ هَذَا الْكِتَابِ؟,milik siapa buku ini?,klarifikasi,B2,usulan
+E01-NEW2-050,1,kosakata,هَلْ نَلْتَقِي غَدًا؟,apakah kita bertemu besok?,penutup,B2,usulan
+E02-NEW2-001,2,kosakata,الْجَدُّ لِأُمٍّ,kakek dari pihak ibu,kekerabatan,B2,usulan
+E02-NEW2-002,2,kosakata,الْجَدُّ لِأَبٍ,kakek dari pihak ayah,kekerabatan,B2,usulan
+E02-NEW2-003,2,kosakata,الْجَدَّةُ لِأُمٍّ,nenek dari pihak ibu,kekerabatan,B2,usulan
+E02-NEW2-004,2,kosakata,الْجَدَّةُ لِأَبٍ,nenek dari pihak ayah,kekerabatan,B2,usulan
+E02-NEW2-005,2,kosakata,اِبْنُ الْعَمِّ,sepupu laki-laki dari paman pihak ayah,kekerabatan,B2,usulan
+E02-NEW2-006,2,kosakata,بِنْتُ الْعَمِّ,sepupu perempuan dari paman pihak ayah,kekerabatan,B2,usulan
+E02-NEW2-007,2,kosakata,اِبْنُ الْخَالِ,sepupu laki-laki dari paman pihak ibu,kekerabatan,B2,usulan
+E02-NEW2-008,2,kosakata,بِنْتُ الْخَالِ,sepupu perempuan dari paman pihak ibu,kekerabatan,B2,usulan
+E02-NEW2-009,2,kosakata,اِبْنُ الْعَمَّةِ,sepupu laki-laki dari bibi pihak ayah,kekerabatan,B2,usulan
+E02-NEW2-010,2,kosakata,بِنْتُ الْعَمَّةِ,sepupu perempuan dari bibi pihak ayah,kekerabatan,B2,usulan
+E02-NEW2-011,2,kosakata,اِبْنُ الْخَالَةِ,sepupu laki-laki dari bibi pihak ibu,kekerabatan,B2,usulan
+E02-NEW2-012,2,kosakata,بِنْتُ الْخَالَةِ,sepupu perempuan dari bibi pihak ibu,kekerabatan,B2,usulan
+E02-NEW2-013,2,kosakata,الْأَكْبَرُ,yang lebih tua (laki-laki),relasi,B2,usulan
+E02-NEW2-014,2,kosakata,الْكُبْرَى,yang lebih tua (perempuan),relasi,B2,usulan
+E02-NEW2-015,2,kosakata,الْأَصْغَرُ,yang lebih muda (laki-laki),relasi,B2,usulan
+E02-NEW2-016,2,kosakata,الصُّغْرَى,yang lebih muda (perempuan),relasi,B2,usulan
+E02-NEW2-017,2,kosakata,التَّوْأَمُ,anak kembar,relasi,B2,usulan
+E02-NEW2-018,2,kosakata,الْعَزَبُ,yang belum menikah (laki-laki),relasi,B2,usulan
+E02-NEW2-019,2,kosakata,الْمُتَزَوِّجُ,yang sudah menikah (laki-laki),relasi,B2,usulan
+E02-NEW2-020,2,kosakata,الْمُتَزَوِّجَةُ,yang sudah menikah (perempuan),relasi,B2,usulan
+E02-NEW2-021,2,kosakata,الِاجْتِمَاعُ الْعَائِلِيُّ,pertemuan keluarga,kegiatan,B2,usulan
+E02-NEW2-022,2,kosakata,زِيَارَةُ الْأَقَارِبِ,mengunjungi kerabat,kegiatan,B2,usulan
+E02-NEW2-023,2,kosakata,الْحِوَارُ الْأُسَرِيُّ,percakapan keluarga,kegiatan,B2,usulan
+E02-NEW2-024,2,kosakata,الْحَدِيثُ مَعَ الْوَالِدَيْنِ,berbicara dengan kedua orang tua,kegiatan,B2,usulan
+E02-NEW2-025,2,kosakata,تَقْدِيمُ الْمُسَاعَدَةِ,memberikan bantuan,kegiatan,B2,usulan
+E02-NEW2-026,2,kosakata,مُسَاعَدَةُ الْأُمِّ,membantu ibu,kegiatan,B2,usulan
+E02-NEW2-027,2,kosakata,مُسَاعَدَةُ الْأَبِ,membantu ayah,kegiatan,B2,usulan
+E02-NEW2-028,2,kosakata,إِعْدَادُ الطَّعَامِ,menyiapkan makanan,kegiatan,B2,usulan
+E02-NEW2-029,2,kosakata,تَنْظِيفُ الْبَيْتِ,membersihkan rumah,kegiatan,B2,usulan
+E02-NEW2-030,2,kosakata,رِيَّ النَّبَاتَاتِ,menyiram tanaman,kegiatan,B2,usulan
+E02-NEW2-031,2,kosakata,غَسْلُ الْأَطْبَاقِ,mencuci piring,kegiatan,B2,usulan
+E02-NEW2-032,2,kosakata,طَيُّ الْمَلَابِسِ,melipat pakaian,kegiatan,B2,usulan
+E02-NEW2-033,2,kosakata,كَنْسُ الْأَرْضِ,menyapu lantai,kegiatan,B2,usulan
+E02-NEW2-034,2,kosakata,فَتْحُ النَّافِذَةِ,membuka jendela,kegiatan,B2,usulan
+E02-NEW2-035,2,kosakata,إِغْلَاقُ الْبَابِ,menutup pintu,kegiatan,B2,usulan
+E02-NEW2-036,2,kosakata,الْمِقْشَطَةُ,serokan/sodok,peralatan rumah,B2,usulan
+E02-NEW2-037,2,kosakata,الدَّلْوُ,ember,peralatan rumah,B2,usulan
+E02-NEW2-038,2,kosakata,الصَّحْنُ,piring,peralatan rumah,B2,usulan
+E02-NEW2-039,2,kosakata,الْمِلْعَقَةُ,sendok,peralatan rumah,B2,usulan
+E02-NEW2-040,2,kosakata,الشَّوْكَةُ,garpu,peralatan rumah,B2,usulan
+E02-NEW2-041,2,kosakata,الْكَأْسُ,gelas,peralatan rumah,B2,usulan
+E02-NEW2-042,2,kosakata,الْإِبْرِيقُ,teko,peralatan rumah,B2,usulan
+E02-NEW2-043,2,kosakata,الثَّلَّاجَةُ,lemari es,peralatan rumah,B2,usulan
+E02-NEW2-044,2,kosakata,الْفُرْنُ,oven,peralatan rumah,B2,usulan
+E02-NEW2-045,2,kosakata,الْغَسَّالَةُ,mesin cuci,peralatan rumah,B2,usulan
+E02-NEW2-046,2,kosakata,الْوِسَادَةُ,bantal,peralatan rumah,B2,usulan
+E02-NEW2-047,2,kosakata,الْبِطَّانِيَّةُ,selimut,peralatan rumah,B2,usulan
+E02-NEW2-048,2,kosakata,الْبَابُ الْخَلْفِيُّ,pintu belakang,rumah,B2,usulan
+E02-NEW2-049,2,kosakata,الْغُرْفَةُ الْمُشْتَرَكَةُ,ruangan bersama,rumah,B2,usulan
+E02-NEW2-050,2,kosakata,الْبَيْتُ الْمُرِيحُ,rumah yang nyaman,rumah,B2,usulan
+E03-NEW2-001,3,kosakata,الْمَكْتَبَةُ الرَّقْمِيَّةُ,perpustakaan digital,fasilitas,B2,usulan
+E03-NEW2-002,3,kosakata,الْمَكْتَبَةُ الْمَدْرَسِيَّةُ,perpustakaan sekolah,fasilitas,B2,usulan
+E03-NEW2-003,3,kosakata,الْمَعْمَلُ الْعِلْمِيُّ,laboratorium sains,fasilitas,B2,usulan
+E03-NEW2-004,3,kosakata,الْمُصَلَّى,musala,fasilitas,B2,usulan
+E03-NEW2-005,3,kosakata,الْقَاعَةُ الرِّيَاضِيَّةُ,gedung olahraga,fasilitas,B2,usulan
+E03-NEW2-006,3,kosakata,الْمَسْرَحُ الْمَدْرَسِيُّ,panggung sekolah,fasilitas,B2,usulan
+E03-NEW2-007,3,kosakata,الْحَدِيقَةُ الْمَدْرَسِيَّةُ,taman sekolah,fasilitas,B2,usulan
+E03-NEW2-008,3,kosakata,مَوْقِفُ الدَّرَّاجَاتِ,parkir sepeda,fasilitas,B2,usulan
+E03-NEW2-009,3,kosakata,مَوْقِفُ السَّيَّارَاتِ,parkir mobil,fasilitas,B2,usulan
+E03-NEW2-010,3,kosakata,مَكْتَبُ الْإِرْشَادِ,ruang bimbingan,fasilitas,B2,usulan
+E03-NEW2-011,3,kosakata,مَكْتَبُ الْإِدَارَةِ,kantor administrasi,fasilitas,B2,usulan
+E03-NEW2-012,3,kosakata,الْمَخْزَنُ,gudang,fasilitas,B2,usulan
+E03-NEW2-013,3,kosakata,مِرْفَقٌ,fasilitas,fasilitas,B2,usulan
+E03-NEW2-014,3,kosakata,الْمَرْفَقُ الْعَامُّ,fasilitas umum,fasilitas,B2,usulan
+E03-NEW2-015,3,kosakata,اللَّوْحَةُ الْإِعْلَانِيَّةُ,papan pengumuman,fasilitas,B2,usulan
+E03-NEW2-016,3,kosakata,الْمَمَرُّ الرَّئِيسِيُّ,koridor utama,navigasi,B2,usulan
+E03-NEW2-017,3,kosakata,الْمَمَرُّ الْجَانِبِيُّ,koridor samping,navigasi,B2,usulan
+E03-NEW2-018,3,kosakata,نِهَايَةُ الْمَمَرِّ,ujung koridor,navigasi,B2,usulan
+E03-NEW2-019,3,kosakata,بِالْقُرْبِ مِنْ,di dekat,navigasi,B2,usulan
+E03-NEW2-020,3,kosakata,بِالْبُعْدِ عَنْ,jauh dari,navigasi,B2,usulan
+E03-NEW2-021,3,kosakata,إِلَى الْيَمِينِ,ke kanan,navigasi,B2,usulan
+E03-NEW2-022,3,kosakata,إِلَى الْيَسَارِ,ke kiri,navigasi,B2,usulan
+E03-NEW2-023,3,kosakata,فِي الْوَسَطِ,di tengah,navigasi,B2,usulan
+E03-NEW2-024,3,kosakata,فِي الزَّاوِيَةِ,di sudut,navigasi,B2,usulan
+E03-NEW2-025,3,kosakata,بِجِوَارِ,di sebelah/dekat,navigasi,B2,usulan
+E03-NEW2-026,3,kosakata,الطَّابِقُ الثَّانِي,lantai kedua,navigasi,B2,usulan
+E03-NEW2-027,3,kosakata,الطَّابِقُ الثَّالِثُ,lantai ketiga,navigasi,B2,usulan
+E03-NEW2-028,3,kosakata,الْبَابُ الْأَمَامِيُّ,pintu depan,navigasi,B2,usulan
+E03-NEW2-029,3,kosakata,الْمِصْعَدُ,lift,navigasi,B2,usulan
+E03-NEW2-030,3,kosakata,الدَّرَجُ الْخَلْفِيُّ,tangga belakang,navigasi,B2,usulan
+E03-NEW2-031,3,kosakata,الِاسْتِفْسَارُ,permintaan keterangan,komunikasi,B2,usulan
+E03-NEW2-032,3,kosakata,طَلَبُ الْمُسَاعَدَةِ,permintaan bantuan,komunikasi,B2,usulan
+E03-NEW2-033,3,kosakata,إِعْطَاءُ التَّوْجِيهَاتِ,memberikan petunjuk,komunikasi,B2,usulan
+E03-NEW2-034,3,kosakata,قِرَاءَةُ الْخَرِيطَةِ,membaca peta,komunikasi,B2,usulan
+E03-NEW2-035,3,kosakata,وَصْفُ الْمَوْقِعِ,mendeskripsikan lokasi,komunikasi,B2,usulan
+E03-NEW2-036,3,kosakata,الْمِهْرَجَانُ الْمَدْرَسِيُّ,festival sekolah,kegiatan,B2,usulan
+E03-NEW2-037,3,kosakata,الْجَمْعِيَّةُ الطُّلَّابِيَّةُ,organisasi siswa,kegiatan,B2,usulan
+E03-NEW2-038,3,kosakata,النَّشَاطُ اللَّاصَفِّيُّ,kegiatan ekstrakurikuler,kegiatan,B2,usulan
+E03-NEW2-039,3,kosakata,الْمُسَابَقَةُ الْمَدْرَسِيَّةُ,kompetisi sekolah,kegiatan,B2,usulan
+E03-NEW2-040,3,kosakata,الِاجْتِمَاعُ الصَّبَاحِيُّ,pertemuan pagi,kegiatan,B2,usulan
+E03-NEW2-041,3,kosakata,الْحِصَّةُ الْأُولَى,jam pelajaran pertama,kegiatan,B2,usulan
+E03-NEW2-042,3,kosakata,الْحِصَّةُ الثَّانِيَةُ,jam pelajaran kedua,kegiatan,B2,usulan
+E03-NEW2-043,3,kosakata,الْحِصَّةُ الْأَخِيرَةُ,jam pelajaran terakhir,kegiatan,B2,usulan
+E03-NEW2-044,3,kosakata,الْجَرَسُ,bel,perlengkapan,B2,usulan
+E03-NEW2-045,3,kosakata,مِمْسَحَةُ السَّبُّورَةِ,penghapus papan tulis,perlengkapan,B2,usulan
+E03-NEW2-046,3,kosakata,الطَّبَاشِيرُ,kapur tulis,perlengkapan,B2,usulan
+E03-NEW2-047,3,kosakata,الْقَلَمُ الرَّصَاصُ,pensil,perlengkapan,B2,usulan
+E03-NEW2-048,3,kosakata,قَلَمُ الْحِبْرِ,pena tinta,perlengkapan,B2,usulan
+E03-NEW2-049,3,kosakata,الْمِقْلَمَةُ,tempat pensil,perlengkapan,B2,usulan
+E03-NEW2-050,3,kosakata,وَرَقُ الْمُلَاحَظَاتِ,kertas catatan,perlengkapan,B2,usulan
+E04-NEW2-001,4,kosakata,صِنَاعَةُ الْحُلِيِّ,membuat perhiasan,kerajinan,B2,usulan
+E04-NEW2-002,4,kosakata,التَّطْرِيزُ,menyulam,kerajinan,B2,usulan
+E04-NEW2-003,4,kosakata,صُنْعُ الْفَخَّارِ,membuat tembikar,kerajinan,B2,usulan
+E04-NEW2-004,4,kosakata,صُنْعُ الْمُجَسَّمَاتِ,membuat model tiga dimensi,kerajinan,B2,usulan
+E04-NEW2-005,4,kosakata,صُنْعُ الطَّائِرَاتِ الْوَرَقِيَّةِ,membuat layang-layang,kerajinan,B2,usulan
+E04-NEW2-006,4,kosakata,جَمْعُ الطَّوَابِعِ,mengoleksi perangko,koleksi,B2,usulan
+E04-NEW2-007,4,kosakata,جَمْعُ الْعُمْلَاتِ,mengoleksi uang logam,koleksi,B2,usulan
+E04-NEW2-008,4,kosakata,تَرْتِيبُ الْكُتُبِ,menata buku-buku,koleksi,B2,usulan
+E04-NEW2-009,4,kosakata,تَزْيِينُ الْغُرْفَةِ,mendekorasi ruangan,kreasi,B2,usulan
+E04-NEW2-010,4,kosakata,رَسْمُ الْمَنْظَرِ الطَّبِيعِيِّ,menggambar pemandangan,seni,B2,usulan
+E04-NEW2-011,4,kosakata,رَسْمُ الشَّخْصِيَّاتِ,menggambar karakter,seni,B2,usulan
+E04-NEW2-012,4,kosakata,التَّلْوِينُ,mewarnai,seni,B2,usulan
+E04-NEW2-013,4,kosakata,النَّقْشُ,mengukir motif,seni,B2,usulan
+E04-NEW2-014,4,kosakata,الْخَطُّ النَّسْخِيُّ,kaligrafi Naskhi,seni,B2,usulan
+E04-NEW2-015,4,kosakata,الْخَطُّ الرُّقْعِيُّ,kaligrafi Riq'ah,seni,B2,usulan
+E04-NEW2-016,4,kosakata,الْخَطُّ الدِّيوَانِيُّ,kaligrafi Diwani,seni,B2,usulan
+E04-NEW2-017,4,kosakata,الْإِنْشَادُ الْجَمَاعِيُّ,bernyanyi nasyid bersama,seni,B2,usulan
+E04-NEW2-018,4,kosakata,التَّصْوِيرُ الْفَوْتُوغْرَافِيُّ,fotografi,digital,B2,usulan
+E04-NEW2-019,4,kosakata,تَصْوِيرُ الطَّبِيعَةِ,memotret alam,digital,B2,usulan
+E04-NEW2-020,4,kosakata,تَحْرِيرُ الصُّوَرِ,mengedit foto,digital,B2,usulan
+E04-NEW2-021,4,kosakata,تَحْرِيرُ الْفِيدْيُو,mengedit video,digital,B2,usulan
+E04-NEW2-022,4,kosakata,تَصْمِيمُ الْمُلْصَقَاتِ,mendesain poster,digital,B2,usulan
+E04-NEW2-023,4,kosakata,رَسْمُ الرُّسُومِ الْمُتَحَرِّكَةِ,membuat animasi,digital,B2,usulan
+E04-NEW2-024,4,kosakata,صُنْعُ الْأَلْعَابِ,membuat game,digital,B2,usulan
+E04-NEW2-025,4,kosakata,الْمُسَابَقَاتُ الْإِلِكْتُرُونِيَّةُ,kompetisi daring,digital,B2,usulan
+E04-NEW2-026,4,kosakata,الْمَشْيُ السَّرِيعُ,jalan cepat,olahraga,B2,usulan
+E04-NEW2-027,4,kosakata,الْجَرْيُ الصَّبَاحِيُّ,lari pagi,olahraga,B2,usulan
+E04-NEW2-028,4,kosakata,رُكُوبُ الْخَيْلِ,berkuda,olahraga,B2,usulan
+E04-NEW2-029,4,kosakata,رَمْيُ السِّهَامِ,memanah,olahraga,B2,usulan
+E04-NEW2-030,4,kosakata,الْكَرَاتِيهِ,karate,olahraga,B2,usulan
+E04-NEW2-031,4,kosakata,التَّايْكْوَانْدُو,taekwondo,olahraga,B2,usulan
+E04-NEW2-032,4,kosakata,الْيُوغَا,yoga,olahraga,B2,usulan
+E04-NEW2-033,4,kosakata,التَّخْيِيمُ,berkemah,petualangan,B2,usulan
+E04-NEW2-034,4,kosakata,التَّسَلُّقُ,memanjat/mendaki,petualangan,B2,usulan
+E04-NEW2-035,4,kosakata,الْمُشَاهَدَةُ,menonton,rekreasi,B2,usulan
+E04-NEW2-036,4,kosakata,الْبَثُّ الْمُبَاشِرُ,siaran langsung,digital,B2,usulan
+E04-NEW2-037,4,kosakata,نَشْرُ الْمَقَاطِعِ,mengunggah klip,digital,B2,usulan
+E04-NEW2-038,4,kosakata,الِانْضِمَامُ إِلَى النَّادِي,bergabung dengan klub,komunitas,B2,usulan
+E04-NEW2-039,4,kosakata,مُشَارَكَةُ الْأَصْدِقَاءِ,berpartisipasi bersama teman,komunitas,B2,usulan
+E04-NEW2-040,4,kosakata,الْمُسَابَقَةُ الْوُدِّيَّةُ,pertandingan persahabatan,kompetisi,B2,usulan
+E04-NEW2-041,4,kosakata,الْهَدِيَّةُ التَّذْكَارِيَّةُ,cendera mata,kegiatan,B2,usulan
+E04-NEW2-042,4,kosakata,الْأَدَوَاتُ الرِّيَاضِيَّةُ,peralatan olahraga,alat,B2,usulan
+E04-NEW2-043,4,kosakata,الْأَدَوَاتُ الْفَنِّيَّةُ,peralatan seni,alat,B2,usulan
+E04-NEW2-044,4,kosakata,الْفُرْشَاةُ,kuas,alat,B2,usulan
+E04-NEW2-045,4,kosakata,الْأَلْوَانُ,warna-warna,alat,B2,usulan
+E04-NEW2-046,4,kosakata,الْعُودُ,alat musik oud,alat,B2,usulan
+E04-NEW2-047,4,kosakata,الْمَكْتَبَةُ الشَّخْصِيَّةُ,perpustakaan pribadi,tempat,B2,usulan
+E04-NEW2-048,4,kosakata,الْمُدَوَّنَةُ الشَّخْصِيَّةُ,blog pribadi,digital,B2,usulan
+E04-NEW2-049,4,kosakata,مَرَّةً فِي الْأُسْبُوعِ,sekali seminggu,frekuensi,B2,usulan
+E04-NEW2-050,4,kosakata,مَرَّتَيْنِ فِي الْأُسْبُوعِ,dua kali seminggu,frekuensi,B2,usulan
+E05-NEW2-001,5,kosakata,الطَّيَّارُ,pilot laki-laki,profesi,B2,usulan
+E05-NEW2-002,5,kosakata,الطَّيَّارَةُ,pilot perempuan,profesi,B2,usulan
+E05-NEW2-003,5,kosakata,الْمُزَارِعُ,petani laki-laki,profesi,B2,usulan
+E05-NEW2-004,5,kosakata,الْمُزَارِعَةُ,petani perempuan,profesi,B2,usulan
+E05-NEW2-005,5,kosakata,الْبَحَّارُ,pelaut laki-laki,profesi,B2,usulan
+E05-NEW2-006,5,kosakata,الْبَحَّارَةُ,pelaut perempuan,profesi,B2,usulan
+E05-NEW2-007,5,kosakata,الْمُدَقِّقُ,auditor laki-laki,profesi,B2,usulan
+E05-NEW2-008,5,kosakata,الْمُدَقِّقَةُ,auditor perempuan,profesi,B2,usulan
+E05-NEW2-009,5,kosakata,الْمُسْعِفُ,paramedis laki-laki,profesi,B2,usulan
+E05-NEW2-010,5,kosakata,الْمُسْعِفَةُ,paramedis perempuan,profesi,B2,usulan
+E05-NEW2-011,5,kosakata,الْمُهَنْدِسُ الْمِعْمَارِيُّ,arsitek laki-laki,profesi,B2,usulan
+E05-NEW2-012,5,kosakata,الْمُهَنْدِسَةُ الْمِعْمَارِيَّةُ,arsitek perempuan,profesi,B2,usulan
+E05-NEW2-013,5,kosakata,الْبَاحِثُ,peneliti laki-laki,profesi,B2,usulan
+E05-NEW2-014,5,kosakata,الْبَاحِثَةُ,peneliti perempuan,profesi,B2,usulan
+E05-NEW2-015,5,kosakata,الْبَائِعُ,penjual laki-laki,profesi,B2,usulan
+E05-NEW2-016,5,kosakata,الْبَائِعَةُ,penjual perempuan,profesi,B2,usulan
+E05-NEW2-017,5,kosakata,سَائِقُ الْحَافِلَةِ,sopir bus laki-laki,profesi,B2,usulan
+E05-NEW2-018,5,kosakata,سَائِقَةُ الْحَافِلَةِ,sopir bus perempuan,profesi,B2,usulan
+E05-NEW2-019,5,kosakata,الْمُحَرِّرُ,penyunting laki-laki,profesi,B2,usulan
+E05-NEW2-020,5,kosakata,الْمُحَرِّرَةُ,penyunting perempuan,profesi,B2,usulan
+E05-NEW2-021,5,kosakata,الْمُدِيرُ الْمَالِيُّ,manajer keuangan laki-laki,profesi,B2,usulan
+E05-NEW2-022,5,kosakata,الْمُدِيرَةُ الْمَالِيَّةُ,manajer keuangan perempuan,profesi,B2,usulan
+E05-NEW2-023,5,kosakata,الْمُبْدِعُ,pekerja kreatif laki-laki,profesi,B2,usulan
+E05-NEW2-024,5,kosakata,الْمُبْدِعَةُ,pekerja kreatif perempuan,profesi,B2,usulan
+E05-NEW2-025,5,kosakata,الْمُسَاعِدُ الطِّبِّيُّ,asisten medis laki-laki,profesi,B2,usulan
+E05-NEW2-026,5,kosakata,الْمُسَاعِدَةُ الطِّبِّيَّةُ,asisten medis perempuan,profesi,B2,usulan
+E05-NEW2-027,5,kosakata,النَّجَّارُ,tukang kayu laki-laki,profesi,B2,usulan
+E05-NEW2-028,5,kosakata,الْحَدَّادُ,pandai besi laki-laki,profesi,B2,usulan
+E05-NEW2-029,5,kosakata,الْحَلَّاقُ,tukang cukur laki-laki,profesi,B2,usulan
+E05-NEW2-030,5,kosakata,الْحَلَّاقَةُ,tukang cukur perempuan,profesi,B2,usulan
+E05-NEW2-031,5,kosakata,بَرِيدٌ إِلِكْتُرُونِيٌّ,surat elektronik,alat kerja,B2,usulan
+E05-NEW2-032,5,kosakata,مَوْقِعٌ إِلِكْتُرُونِيٌّ,situs web,alat kerja,B2,usulan
+E05-NEW2-033,5,kosakata,قَاعَةُ الْعَمَلِ,ruang kerja,tempat kerja,B2,usulan
+E05-NEW2-034,5,kosakata,قَاعَةُ الِاجْتِمَاعِ,ruang pertemuan,tempat kerja,B2,usulan
+E05-NEW2-035,5,kosakata,مَقَرُّ الشَّرِكَةِ,kantor pusat perusahaan,tempat kerja,B2,usulan
+E05-NEW2-036,5,kosakata,مَشْرُوعٌ صَغِيرٌ,usaha kecil,kewirausahaan,B2,usulan
+E05-NEW2-037,5,kosakata,خِدْمَةُ الْعُمَلَاءِ,layanan pelanggan,kewirausahaan,B2,usulan
+E05-NEW2-038,5,kosakata,إِدَارَةُ الْأَعْمَالِ,manajemen bisnis,kewirausahaan,B2,usulan
+E05-NEW2-039,5,kosakata,مَهَارَاتُ التَّوَاصُلِ,keterampilan komunikasi,keterampilan kerja,B2,usulan
+E05-NEW2-040,5,kosakata,الْعَمَلُ الْجَمَاعِيُّ,kerja tim,keterampilan kerja,B2,usulan
+E05-NEW2-041,5,kosakata,التَّعَاوُنُ الْمِهْنِيُّ,kerja sama profesional,keterampilan kerja,B2,usulan
+E05-NEW2-042,5,kosakata,الْمِهْنَةُ الْمُسْتَقْبَلِيَّةُ,profesi masa depan,komunikasi,B2,usulan
+E05-NEW2-043,5,kosakata,مَا مِهْنَتُكَ؟,apa profesimu? (laki-laki),komunikasi,B2,usulan
+E05-NEW2-044,5,kosakata,مَا مِهْنَتُكِ؟,apa profesimu? (perempuan),komunikasi,B2,usulan
+E05-NEW2-045,5,kosakata,أَيْنَ تَعْمَلُ؟,di mana kamu bekerja? (laki-laki),komunikasi,B2,usulan
+E05-NEW2-046,5,kosakata,أَيْنَ تَعْمَلِينَ؟,di mana kamu bekerja? (perempuan),komunikasi,B2,usulan
+E05-NEW2-047,5,kosakata,مَاذَا يَفْعَلُ الطَّبِيبُ؟,apa yang dilakukan dokter?,komunikasi,B2,usulan
+E05-NEW2-048,5,kosakata,مَاذَا يَفْعَلُ الْمُعَلِّمُ؟,apa yang dilakukan guru?,komunikasi,B2,usulan
+E05-NEW2-049,5,kosakata,الْمَقَابَلَةُ الْمِهْنِيَّةُ,wawancara profesi,komunikasi,B2,usulan
+E05-NEW2-050,5,kosakata,الْحَدِيثُ عَنِ الْمِهْنَةِ,membicarakan profesi,komunikasi,B2,usulan
+E06-NEW2-001,6,kosakata,الصَّبَاحُ الْبَاكِرُ,pagi-pagi sekali,waktu,B2,usulan
+E06-NEW2-002,6,kosakata,اللَّيْلُ الْمُتَأَخِّرُ,larut malam,waktu,B2,usulan
+E06-NEW2-003,6,kosakata,الْوَقْتُ الْمُتَاحُ,waktu yang tersedia,waktu,B2,usulan
+E06-NEW2-004,6,kosakata,الْفَتْرَةُ الصَّبَاحِيَّةُ,periode pagi,waktu,B2,usulan
+E06-NEW2-005,6,kosakata,الْفَتْرَةُ الْمَسَائِيَّةُ,periode sore/malam,waktu,B2,usulan
+E06-NEW2-006,6,kosakata,فِي أَوَّلِ النَّهَارِ,di awal hari,waktu,B2,usulan
+E06-NEW2-007,6,kosakata,فِي آخِرِ النَّهَارِ,di akhir hari,waktu,B2,usulan
+E06-NEW2-008,6,kosakata,قَبْلَ طُلُوعِ الشَّمْسِ,sebelum matahari terbit,waktu,B2,usulan
+E06-NEW2-009,6,kosakata,بَعْدَ غُرُوبِ الشَّمْسِ,setelah matahari terbenam,waktu,B2,usulan
+E06-NEW2-010,6,kosakata,الْيَوْمُ التَّالِي,hari berikutnya,waktu,B2,usulan
+E06-NEW2-011,6,kosakata,الْيَوْمُ السَّابِقُ,hari sebelumnya,waktu,B2,usulan
+E06-NEW2-012,6,kosakata,الْيَوْمُ الْمُزْدَحِمُ,hari yang sibuk,waktu,B2,usulan
+E06-NEW2-013,6,kosakata,الْجَدْوَلُ الْيَوْمِيُّ,jadwal harian,rutinitas,B2,usulan
+E06-NEW2-014,6,kosakata,خُطَّةُ الْيَوْمِ,rencana hari ini,rutinitas,B2,usulan
+E06-NEW2-015,6,kosakata,الْوَاجِبُ الْمَنْزِلِيُّ,pekerjaan rumah sekolah,rutinitas,B2,usulan
+E06-NEW2-016,6,kosakata,وَقْتُ الدِّرَاسَةِ,waktu belajar,rutinitas,B2,usulan
+E06-NEW2-017,6,kosakata,وَقْتُ الِاسْتِرَاحَةِ,waktu istirahat,rutinitas,B2,usulan
+E06-NEW2-018,6,kosakata,وَقْتُ النَّوْمِ,waktu tidur,rutinitas,B2,usulan
+E06-NEW2-019,6,kosakata,وَقْتُ الطَّعَامِ,waktu makan,rutinitas,B2,usulan
+E06-NEW2-020,6,kosakata,وَقْتُ الصَّلَاةِ,waktu salat,rutinitas,B2,usulan
+E06-NEW2-021,6,kosakata,النَّوْمُ الْمُبَكِّرُ,tidur lebih awal,rutinitas,B2,usulan
+E06-NEW2-022,6,kosakata,الِاسْتِيقَاظُ الْمُبَكِّرُ,bangun lebih awal,rutinitas,B2,usulan
+E06-NEW2-023,6,kosakata,مُرَاجَعَةُ الدُّرُوسِ,mengulang pelajaran,rutinitas,B2,usulan
+E06-NEW2-024,6,kosakata,إِنْجَازُ الْوَاجِبَاتِ,menyelesaikan tugas,rutinitas,B2,usulan
+E06-NEW2-025,6,kosakata,الِاسْتِعْدَادُ لِلْمَدْرَسَةِ,persiapan ke sekolah,rutinitas,B2,usulan
+E06-NEW2-026,6,kosakata,الذَّهَابُ إِلَى الْمَدْرَسَةِ,berangkat ke sekolah,rutinitas,B2,usulan
+E06-NEW2-027,6,kosakata,الْعَوْدَةُ مِنَ الْمَدْرَسَةِ,pulang dari sekolah,rutinitas,B2,usulan
+E06-NEW2-028,6,kosakata,تَنَاوُلُ الْفُطُورِ,menyantap sarapan,rutinitas,B2,usulan
+E06-NEW2-029,6,kosakata,تَنَاوُلُ الْغَدَاءِ,makan siang,rutinitas,B2,usulan
+E06-NEW2-030,6,kosakata,تَنَاوُلُ الْعَشَاءِ,makan malam,rutinitas,B2,usulan
+E06-NEW2-031,6,kosakata,الِانْتِظَارُ,menunggu,rutinitas,B2,usulan
+E06-NEW2-032,6,kosakata,الِانْطِلَاقُ,berangkat,rutinitas,B2,usulan
+E06-NEW2-033,6,kosakata,التَّأَخُّرُ,terlambat,rutinitas,B2,usulan
+E06-NEW2-034,6,kosakata,الْحُضُورُ,kehadiran,rutinitas,B2,usulan
+E06-NEW2-035,6,kosakata,الْغِيَابُ,ketidakhadiran,rutinitas,B2,usulan
+E06-NEW2-036,6,kosakata,الْاِنْضِبَاطُ,kedisiplinan,rutinitas,B2,usulan
+E06-NEW2-037,6,kosakata,الِالْتِزَامُ بِالْمَوْعِدِ,tepat waktu,nilai,B2,usulan
+E06-NEW2-038,6,kosakata,تَحْدِيدُ الْمَوْعِدِ,menentukan jadwal pertemuan,jadwal,B2,usulan
+E06-NEW2-039,6,kosakata,تَغْيِيرُ الْمَوْعِدِ,mengubah jadwal pertemuan,jadwal,B2,usulan
+E06-NEW2-040,6,kosakata,تَأْجِيلُ الْمَوْعِدِ,menunda jadwal pertemuan,jadwal,B2,usulan
+E06-NEW2-041,6,kosakata,السَّاعَةُ الرَّقْمِيَّةُ,jam digital,alat,B2,usulan
+E06-NEW2-042,6,kosakata,السَّاعَةُ الْجِدَارِيَّةُ,jam dinding,alat,B2,usulan
+E06-NEW2-043,6,kosakata,الْمُنَبِّهُ,alarm,alat,B2,usulan
+E06-NEW2-044,6,kosakata,التَّقْوِيمُ,kalender,alat,B2,usulan
+E06-NEW2-045,6,kosakata,التَّقْوِيمُ الْهِجْرِيُّ,kalender hijriah,alat,B2,usulan
+E06-NEW2-046,6,kosakata,التَّقْوِيمُ الْمِيلَادِيُّ,kalender masehi,alat,B2,usulan
+E06-NEW2-047,6,kosakata,الْمُذَكِّرَةُ,buku catatan,alat,B2,usulan
+E06-NEW2-048,6,kosakata,تَذْكِيرٌ,pengingat,alat,B2,usulan
+E06-NEW2-049,6,kosakata,مَهَمَّةٌ يَوْمِيَّةٌ,tugas harian,rutinitas,B2,usulan
+E06-NEW2-050,6,kosakata,خُطَّةٌ أُسْبُوعِيَّةٌ,rencana mingguan,jadwal,B2,usulan
+E01-NEW3-001,1,kosakata,أَسْئِلَةٌ,pertanyaan-pertanyaan,komunikasi,B3,usulan
+E01-NEW3-002,1,kosakata,تَعْبِيرٌ,ungkapan,bahasa,B3,usulan
+E01-NEW3-003,1,kosakata,مُقَابَلَةٌ,pertemuan atau wawancara,perkenalan,B3,usulan
+E01-NEW3-004,1,kosakata,مُنَاسَبَةٌ,kesempatan atau acara,perkenalan,B3,usulan
+E01-NEW3-005,1,kosakata,مَجْلِسٌ,majelis atau tempat berkumpul,tempat,B3,usulan
+E01-NEW3-006,1,kosakata,مَدْخَلٌ,pintu masuk,tempat,B3,usulan
+E01-NEW3-007,1,kosakata,مَخْرَجٌ,pintu keluar,tempat,B3,usulan
+E01-NEW3-008,1,kosakata,مَمَرٌّ,lorong,tempat,B3,usulan
+E01-NEW3-009,1,kosakata,بِطَاقَةُ الطَّالِبِ,kartu pelajar,identitas,B3,usulan
+E01-NEW3-010,1,kosakata,بِطَاقَةُ التَّعْرِيفِ,kartu pengenal,identitas,B3,usulan
+E01-NEW3-011,1,kosakata,مَعْلُومَاتٌ,informasi-informasi,bahasa,B3,usulan
+E01-NEW3-012,1,kosakata,بَيَانَاتٌ,data atau keterangan,identitas,B3,usulan
+E01-NEW3-013,1,kosakata,نِدَاءٌ,panggilan,komunikasi,B3,usulan
+E01-NEW3-014,1,kosakata,عُنْوَانٌ,judul atau alamat (tidak wajib dibagikan),identitas,B3,usulan
+E01-NEW3-015,1,kosakata,جِنْسِيَّةٌ,kewarganegaraan,identitas,B3,usulan
+E01-NEW3-016,1,kosakata,زِيَارَةٌ,kunjungan,perkenalan,B3,usulan
+E01-NEW3-017,1,kosakata,ضَيْفٌ,tamu laki-laki,tokoh,B3,usulan
+E01-NEW3-018,1,kosakata,ضَيْفَةٌ,tamu perempuan,tokoh,B3,usulan
+E01-NEW3-019,1,kosakata,مُرْشِدٌ,pemandu laki-laki,tokoh,B3,usulan
+E01-NEW3-020,1,kosakata,مُرْشِدَةٌ,pemandu perempuan,tokoh,B3,usulan
+E01-NEW3-021,1,kosakata,مُتَحَدِّثَةٌ,pembicara perempuan,tokoh,B3,usulan
+E01-NEW3-022,1,kosakata,مُسْتَمِعَةٌ,pendengar perempuan,tokoh,B3,usulan
+E01-NEW3-023,1,kosakata,مُؤَدَّبٌ,sopan (laki-laki),sifat,B3,usulan
+E01-NEW3-024,1,kosakata,مُؤَدَّبَةٌ,sopan (perempuan),sifat,B3,usulan
+E01-NEW3-025,1,kosakata,صَرِيحٌ,terus terang (laki-laki),sifat,B3,usulan
+E01-NEW3-026,1,kosakata,صَرِيحَةٌ,terus terang (perempuan),sifat,B3,usulan
+E01-NEW3-027,1,kosakata,وَدُودٌ,ramah (laki-laki),sifat,B3,usulan
+E01-NEW3-028,1,kosakata,وَدُودَةٌ,ramah (perempuan),sifat,B3,usulan
+E01-NEW3-029,1,kosakata,مُبْتَسِمٌ,tersenyum (laki-laki),sifat,B3,usulan
+E01-NEW3-030,1,kosakata,مُبْتَسِمَةٌ,tersenyum (perempuan),sifat,B3,usulan
+E01-NEW3-031,1,kosakata,خَجُولٌ,pemalu (laki-laki),sifat,B3,usulan
+E01-NEW3-032,1,kosakata,خَجُولَةٌ,pemalu (perempuan),sifat,B3,usulan
+E01-NEW3-033,1,kosakata,مُرَحِّبٌ,menyambut (laki-laki),sifat,B3,usulan
+E01-NEW3-034,1,kosakata,مُرَحِّبَةٌ,menyambut (perempuan),sifat,B3,usulan
+E01-NEW3-035,1,kosakata,بِاخْتِصَارٍ,secara singkat,komunikasi,B3,usulan
+E01-NEW3-036,1,kosakata,بِوُضُوحٍ,dengan jelas,komunikasi,B3,usulan
+E01-NEW3-037,1,kosakata,بِهُدُوءٍ,dengan tenang,komunikasi,B3,usulan
+E01-NEW3-038,1,kosakata,عَلَى الرَّحْبِ وَالسَّعَةِ,dengan senang hati,kesantunan,B3,usulan
+E01-NEW3-039,1,kalimat,الطَّالِبُ جَدِيدٌ,siswa laki-laki baru,sifat_orang,B3,usulan
+E01-NEW3-040,1,kalimat,الطَّالِبَةُ جَدِيدَةٌ,siswi baru,sifat_orang,B3,usulan
+E01-NEW3-041,1,kalimat,الطَّالِبُ مُهَذَّبٌ,siswa laki-laki sopan,sifat_orang,B3,usulan
+E01-NEW3-042,1,kalimat,الطَّالِبَةُ مُهَذَّبَةٌ,siswi sopan,sifat_orang,B3,usulan
+E01-NEW3-043,1,kalimat,الطَّالِبُ مُتَعَاوِنٌ,siswa laki-laki suka bekerja sama,sifat_orang,B3,usulan
+E01-NEW3-044,1,kalimat,الطَّالِبَةُ مُتَعَاوِنَةٌ,siswi suka bekerja sama,sifat_orang,B3,usulan
+E01-NEW3-045,1,kalimat,الطَّالِبُ مُبْتَسِمٌ,siswa laki-laki tersenyum,sifat_orang,B3,usulan
+E01-NEW3-046,1,kalimat,الطَّالِبَةُ مُبْتَسِمَةٌ,siswi tersenyum,sifat_orang,B3,usulan
+E01-NEW3-047,1,kalimat,الطَّالِبُ مُجْتَهِدٌ,siswa laki-laki rajin,sifat_orang,B3,usulan
+E01-NEW3-048,1,kalimat,الطَّالِبَةُ مُجْتَهِدَةٌ,siswi rajin,sifat_orang,B3,usulan
+E01-NEW3-049,1,kalimat,الطَّالِبُ سَعِيدٌ,siswa laki-laki senang,sifat_orang,B3,usulan
+E01-NEW3-050,1,kalimat,الطَّالِبَةُ سَعِيدَةٌ,siswi senang,sifat_orang,B3,usulan
+E01-NEW3-051,1,kalimat,الطَّالِبُ خَجُولٌ,siswa laki-laki pemalu,sifat_orang,B3,usulan
+E01-NEW3-052,1,kalimat,الطَّالِبَةُ خَجُولَةٌ,siswi pemalu,sifat_orang,B3,usulan
+E01-NEW3-053,1,kalimat,الطَّالِبُ وَدُودٌ,siswa laki-laki ramah,sifat_orang,B3,usulan
+E01-NEW3-054,1,kalimat,الطَّالِبَةُ وَدُودَةٌ,siswi ramah,sifat_orang,B3,usulan
+E01-NEW3-055,1,kalimat,الطَّالِبُ صَادِقٌ,siswa laki-laki jujur,sifat_orang,B3,usulan
+E01-NEW3-056,1,kalimat,الطَّالِبَةُ صَادِقَةٌ,siswi jujur,sifat_orang,B3,usulan
+E01-NEW3-057,1,kalimat,الطَّالِبُ نَشِيطٌ,siswa laki-laki aktif,sifat_orang,B3,usulan
+E01-NEW3-058,1,kalimat,الطَّالِبَةُ نَشِيطَةٌ,siswi aktif,sifat_orang,B3,usulan
+E01-NEW3-059,1,kalimat,الطَّالِبُ مُرَحِّبٌ,siswa laki-laki menyambut dengan ramah,sifat_orang,B3,usulan
+E01-NEW3-060,1,kalimat,الطَّالِبَةُ مُرَحِّبَةٌ,siswi menyambut dengan ramah,sifat_orang,B3,usulan
+E01-NEW3-061,1,kalimat,الصَّدِيقُ جَدِيدٌ,teman laki-laki baru,sifat_orang,B3,usulan
+E01-NEW3-062,1,kalimat,الصَّدِيقَةُ جَدِيدَةٌ,teman perempuan baru,sifat_orang,B3,usulan
+E01-NEW3-063,1,kalimat,الصَّدِيقُ مُهَذَّبٌ,teman laki-laki sopan,sifat_orang,B3,usulan
+E01-NEW3-064,1,kalimat,الصَّدِيقَةُ مُهَذَّبَةٌ,teman perempuan sopan,sifat_orang,B3,usulan
+E01-NEW3-065,1,kalimat,الصَّدِيقُ مُتَعَاوِنٌ,teman laki-laki suka bekerja sama,sifat_orang,B3,usulan
+E01-NEW3-066,1,kalimat,الصَّدِيقَةُ مُتَعَاوِنَةٌ,teman perempuan suka bekerja sama,sifat_orang,B3,usulan
+E01-NEW3-067,1,kalimat,الصَّدِيقُ مُبْتَسِمٌ,teman laki-laki tersenyum,sifat_orang,B3,usulan
+E01-NEW3-068,1,kalimat,الصَّدِيقَةُ مُبْتَسِمَةٌ,teman perempuan tersenyum,sifat_orang,B3,usulan
+E01-NEW3-069,1,kalimat,الصَّدِيقُ مُجْتَهِدٌ,teman laki-laki rajin,sifat_orang,B3,usulan
+E01-NEW3-070,1,kalimat,الصَّدِيقَةُ مُجْتَهِدَةٌ,teman perempuan rajin,sifat_orang,B3,usulan
+E01-NEW3-071,1,kalimat,الصَّدِيقُ سَعِيدٌ,teman laki-laki senang,sifat_orang,B3,usulan
+E01-NEW3-072,1,kalimat,الصَّدِيقَةُ سَعِيدَةٌ,teman perempuan senang,sifat_orang,B3,usulan
+E01-NEW3-073,1,kalimat,الصَّدِيقُ خَجُولٌ,teman laki-laki pemalu,sifat_orang,B3,usulan
+E01-NEW3-074,1,kalimat,الصَّدِيقَةُ خَجُولَةٌ,teman perempuan pemalu,sifat_orang,B3,usulan
+E01-NEW3-075,1,kalimat,الصَّدِيقُ وَدُودٌ,teman laki-laki ramah,sifat_orang,B3,usulan
+E01-NEW3-076,1,kalimat,الصَّدِيقَةُ وَدُودَةٌ,teman perempuan ramah,sifat_orang,B3,usulan
+E01-NEW3-077,1,kalimat,الصَّدِيقُ صَادِقٌ,teman laki-laki jujur,sifat_orang,B3,usulan
+E01-NEW3-078,1,kalimat,الصَّدِيقَةُ صَادِقَةٌ,teman perempuan jujur,sifat_orang,B3,usulan
+E01-NEW3-079,1,kalimat,الصَّدِيقُ نَشِيطٌ,teman laki-laki aktif,sifat_orang,B3,usulan
+E01-NEW3-080,1,kalimat,الصَّدِيقَةُ نَشِيطَةٌ,teman perempuan aktif,sifat_orang,B3,usulan
+E01-NEW3-081,1,kalimat,الصَّدِيقُ مُرَحِّبٌ,teman laki-laki menyambut dengan ramah,sifat_orang,B3,usulan
+E01-NEW3-082,1,kalimat,الصَّدِيقَةُ مُرَحِّبَةٌ,teman perempuan menyambut dengan ramah,sifat_orang,B3,usulan
+E01-NEW3-083,1,kalimat,الزَّائِرُ جَدِيدٌ,pengunjung laki-laki baru,sifat_orang,B3,usulan
+E01-NEW3-084,1,kalimat,الزَّائِرَةُ جَدِيدَةٌ,pengunjung perempuan baru,sifat_orang,B3,usulan
+E01-NEW3-085,1,kalimat,الزَّائِرُ مُهَذَّبٌ,pengunjung laki-laki sopan,sifat_orang,B3,usulan
+E01-NEW3-086,1,kalimat,الزَّائِرَةُ مُهَذَّبَةٌ,pengunjung perempuan sopan,sifat_orang,B3,usulan
+E01-NEW3-087,1,kalimat,الزَّائِرُ مُتَعَاوِنٌ,pengunjung laki-laki suka bekerja sama,sifat_orang,B3,usulan
+E01-NEW3-088,1,kalimat,الزَّائِرَةُ مُتَعَاوِنَةٌ,pengunjung perempuan suka bekerja sama,sifat_orang,B3,usulan
+E01-NEW3-089,1,kalimat,الزَّائِرُ مُبْتَسِمٌ,pengunjung laki-laki tersenyum,sifat_orang,B3,usulan
+E01-NEW3-090,1,kalimat,الزَّائِرَةُ مُبْتَسِمَةٌ,pengunjung perempuan tersenyum,sifat_orang,B3,usulan
+E01-NEW3-091,1,kalimat,الزَّائِرُ مُجْتَهِدٌ,pengunjung laki-laki rajin,sifat_orang,B3,usulan
+E01-NEW3-092,1,kalimat,الزَّائِرَةُ مُجْتَهِدَةٌ,pengunjung perempuan rajin,sifat_orang,B3,usulan
+E01-NEW3-093,1,kalimat,الزَّائِرُ سَعِيدٌ,pengunjung laki-laki senang,sifat_orang,B3,usulan
+E01-NEW3-094,1,kalimat,الزَّائِرَةُ سَعِيدَةٌ,pengunjung perempuan senang,sifat_orang,B3,usulan
+E01-NEW3-095,1,kalimat,الزَّائِرُ خَجُولٌ,pengunjung laki-laki pemalu,sifat_orang,B3,usulan
+E01-NEW3-096,1,kalimat,الزَّائِرَةُ خَجُولَةٌ,pengunjung perempuan pemalu,sifat_orang,B3,usulan
+E01-NEW3-097,1,kalimat,الزَّائِرُ وَدُودٌ,pengunjung laki-laki ramah,sifat_orang,B3,usulan
+E01-NEW3-098,1,kalimat,الزَّائِرَةُ وَدُودَةٌ,pengunjung perempuan ramah,sifat_orang,B3,usulan
+E01-NEW3-099,1,kalimat,الزَّائِرُ صَادِقٌ,pengunjung laki-laki jujur,sifat_orang,B3,usulan
+E01-NEW3-100,1,kalimat,الزَّائِرَةُ صَادِقَةٌ,pengunjung perempuan jujur,sifat_orang,B3,usulan
+E01-NEW3-101,1,kalimat,الزَّائِرُ نَشِيطٌ,pengunjung laki-laki aktif,sifat_orang,B3,usulan
+E01-NEW3-102,1,kalimat,الزَّائِرَةُ نَشِيطَةٌ,pengunjung perempuan aktif,sifat_orang,B3,usulan
+E01-NEW3-103,1,kalimat,الزَّائِرُ مُرَحِّبٌ,pengunjung laki-laki menyambut dengan ramah,sifat_orang,B3,usulan
+E01-NEW3-104,1,kalimat,الزَّائِرَةُ مُرَحِّبَةٌ,pengunjung perempuan menyambut dengan ramah,sifat_orang,B3,usulan
+E01-NEW3-105,1,kalimat,الزَّمِيلُ جَدِيدٌ,rekan laki-laki baru,sifat_orang,B3,usulan
+E01-NEW3-106,1,kalimat,الزَّمِيلَةُ جَدِيدَةٌ,rekan perempuan baru,sifat_orang,B3,usulan
+E01-NEW3-107,1,kalimat,الزَّمِيلُ مُهَذَّبٌ,rekan laki-laki sopan,sifat_orang,B3,usulan
+E01-NEW3-108,1,kalimat,الزَّمِيلَةُ مُهَذَّبَةٌ,rekan perempuan sopan,sifat_orang,B3,usulan
+E01-NEW3-109,1,kalimat,الزَّمِيلُ مُتَعَاوِنٌ,rekan laki-laki suka bekerja sama,sifat_orang,B3,usulan
+E01-NEW3-110,1,kalimat,الزَّمِيلَةُ مُتَعَاوِنَةٌ,rekan perempuan suka bekerja sama,sifat_orang,B3,usulan
+E01-NEW3-111,1,kalimat,الزَّمِيلُ مُبْتَسِمٌ,rekan laki-laki tersenyum,sifat_orang,B3,usulan
+E01-NEW3-112,1,kalimat,الزَّمِيلَةُ مُبْتَسِمَةٌ,rekan perempuan tersenyum,sifat_orang,B3,usulan
+E01-NEW3-113,1,kalimat,الزَّمِيلُ مُجْتَهِدٌ,rekan laki-laki rajin,sifat_orang,B3,usulan
+E01-NEW3-114,1,kalimat,الزَّمِيلَةُ مُجْتَهِدَةٌ,rekan perempuan rajin,sifat_orang,B3,usulan
+E01-NEW3-115,1,kalimat,الزَّمِيلُ سَعِيدٌ,rekan laki-laki senang,sifat_orang,B3,usulan
+E01-NEW3-116,1,kalimat,الزَّمِيلَةُ سَعِيدَةٌ,rekan perempuan senang,sifat_orang,B3,usulan
+E01-NEW3-117,1,kalimat,الزَّمِيلُ خَجُولٌ,rekan laki-laki pemalu,sifat_orang,B3,usulan
+E01-NEW3-118,1,kalimat,الزَّمِيلَةُ خَجُولَةٌ,rekan perempuan pemalu,sifat_orang,B3,usulan
+E01-NEW3-119,1,kalimat,الزَّمِيلُ وَدُودٌ,rekan laki-laki ramah,sifat_orang,B3,usulan
+E01-NEW3-120,1,kalimat,الزَّمِيلَةُ وَدُودَةٌ,rekan perempuan ramah,sifat_orang,B3,usulan
+E01-NEW3-121,1,kalimat,الزَّمِيلُ صَادِقٌ,rekan laki-laki jujur,sifat_orang,B3,usulan
+E01-NEW3-122,1,kalimat,الزَّمِيلَةُ صَادِقَةٌ,rekan perempuan jujur,sifat_orang,B3,usulan
+E01-NEW3-123,1,kalimat,الزَّمِيلُ نَشِيطٌ,rekan laki-laki aktif,sifat_orang,B3,usulan
+E01-NEW3-124,1,kalimat,الزَّمِيلَةُ نَشِيطَةٌ,rekan perempuan aktif,sifat_orang,B3,usulan
+E01-NEW3-125,1,kalimat,الزَّمِيلُ مُرَحِّبٌ,rekan laki-laki menyambut dengan ramah,sifat_orang,B3,usulan
+E01-NEW3-126,1,kalimat,الزَّمِيلَةُ مُرَحِّبَةٌ,rekan perempuan menyambut dengan ramah,sifat_orang,B3,usulan
+E01-NEW3-127,1,kalimat,الْمُرْشِدُ جَدِيدٌ,pemandu laki-laki baru,sifat_orang,B3,usulan
+E01-NEW3-128,1,kalimat,الْمُرْشِدَةُ جَدِيدَةٌ,pemandu perempuan baru,sifat_orang,B3,usulan
+E01-NEW3-129,1,kalimat,الْمُرْشِدُ مُهَذَّبٌ,pemandu laki-laki sopan,sifat_orang,B3,usulan
+E01-NEW3-130,1,kalimat,الْمُرْشِدَةُ مُهَذَّبَةٌ,pemandu perempuan sopan,sifat_orang,B3,usulan
+E01-NEW3-131,1,kalimat,الْمُرْشِدُ مُتَعَاوِنٌ,pemandu laki-laki suka bekerja sama,sifat_orang,B3,usulan
+E01-NEW3-132,1,kalimat,الْمُرْشِدَةُ مُتَعَاوِنَةٌ,pemandu perempuan suka bekerja sama,sifat_orang,B3,usulan
+E01-NEW3-133,1,kalimat,الْمُرْشِدُ مُبْتَسِمٌ,pemandu laki-laki tersenyum,sifat_orang,B3,usulan
+E01-NEW3-134,1,kalimat,الْمُرْشِدَةُ مُبْتَسِمَةٌ,pemandu perempuan tersenyum,sifat_orang,B3,usulan
+E01-NEW3-135,1,kalimat,الْمُرْشِدُ مُجْتَهِدٌ,pemandu laki-laki rajin,sifat_orang,B3,usulan
+E01-NEW3-136,1,kalimat,الْمُرْشِدَةُ مُجْتَهِدَةٌ,pemandu perempuan rajin,sifat_orang,B3,usulan
+E01-NEW3-137,1,kalimat,الْمُرْشِدُ سَعِيدٌ,pemandu laki-laki senang,sifat_orang,B3,usulan
+E01-NEW3-138,1,kalimat,الْمُرْشِدَةُ سَعِيدَةٌ,pemandu perempuan senang,sifat_orang,B3,usulan
+E01-NEW3-139,1,kalimat,الْمُرْشِدُ خَجُولٌ,pemandu laki-laki pemalu,sifat_orang,B3,usulan
+E01-NEW3-140,1,kalimat,الْمُرْشِدَةُ خَجُولَةٌ,pemandu perempuan pemalu,sifat_orang,B3,usulan
+E01-NEW3-141,1,kalimat,الْمُرْشِدُ وَدُودٌ,pemandu laki-laki ramah,sifat_orang,B3,usulan
+E01-NEW3-142,1,kalimat,الْمُرْشِدَةُ وَدُودَةٌ,pemandu perempuan ramah,sifat_orang,B3,usulan
+E01-NEW3-143,1,kalimat,الْمُرْشِدُ صَادِقٌ,pemandu laki-laki jujur,sifat_orang,B3,usulan
+E01-NEW3-144,1,kalimat,الْمُرْشِدَةُ صَادِقَةٌ,pemandu perempuan jujur,sifat_orang,B3,usulan
+E01-NEW3-145,1,kalimat,الْمُرْشِدُ نَشِيطٌ,pemandu laki-laki aktif,sifat_orang,B3,usulan
+E01-NEW3-146,1,kalimat,الْمُرْشِدَةُ نَشِيطَةٌ,pemandu perempuan aktif,sifat_orang,B3,usulan
+E01-NEW3-147,1,kalimat,الْمُرْشِدُ مُرَحِّبٌ,pemandu laki-laki menyambut dengan ramah,sifat_orang,B3,usulan
+E01-NEW3-148,1,kalimat,الْمُرْشِدَةُ مُرَحِّبَةٌ,pemandu perempuan menyambut dengan ramah,sifat_orang,B3,usulan
+E01-NEW3-149,1,kalimat,الْمُعَلِّمُ جَدِيدٌ,guru laki-laki baru,sifat_orang,B3,usulan
+E01-NEW3-150,1,kalimat,الْمُعَلِّمَةُ جَدِيدَةٌ,guru perempuan baru,sifat_orang,B3,usulan
+E02-NEW3-001,2,kosakata,قَرَابَةٌ,hubungan kekerabatan,keluarga,B3,usulan
+E02-NEW3-002,2,kosakata,نَسَبٌ,silsilah atau hubungan keturunan,keluarga,B3,usulan
+E02-NEW3-003,2,kosakata,أَقَارِبُ,para kerabat,keluarga,B3,usulan
+E02-NEW3-004,2,kosakata,أَبَوَانِ,kedua orang tua,keluarga,B3,usulan
+E02-NEW3-005,2,kosakata,وَالِدَانِ,kedua orang tua,keluarga,B3,usulan
+E02-NEW3-006,2,kosakata,إِخْوَةٌ,saudara-saudara laki-laki atau campuran,keluarga,B3,usulan
+E02-NEW3-007,2,kosakata,أَخَوَاتٌ,saudara-saudara perempuan,keluarga,B3,usulan
+E02-NEW3-008,2,kosakata,أَحْفَادٌ,cucu-cucu,keluarga,B3,usulan
+E02-NEW3-009,2,kosakata,أَجْدَادٌ,leluhur atau kakek-kakek,keluarga,B3,usulan
+E02-NEW3-010,2,kosakata,جِيرَانٌ,para tetangga,sosial,B3,usulan
+E02-NEW3-011,2,kosakata,جَارٌ,tetangga laki-laki,sosial,B3,usulan
+E02-NEW3-012,2,kosakata,جَارَةٌ,tetangga perempuan,sosial,B3,usulan
+E02-NEW3-013,2,kosakata,رَحْمَةٌ,kasih sayang,nilai,B3,usulan
+E02-NEW3-014,2,kosakata,مَوَدَّةٌ,kasih sayang,nilai,B3,usulan
+E02-NEW3-015,2,kosakata,عَطْفٌ,kelembutan atau kasih,nilai,B3,usulan
+E02-NEW3-016,2,kosakata,صِلَةُ الرَّحِمِ,menjaga silaturahmi,nilai,B3,usulan
+E02-NEW3-017,2,kosakata,سُرُورٌ,kegembiraan,nilai,B3,usulan
+E02-NEW3-018,2,kosakata,مَسْؤُولِيَّةٌ,tanggung jawab,nilai,B3,usulan
+E02-NEW3-019,2,kosakata,وَاجِبٌ مَنْزِلِيٌّ,pekerjaan rumah,tugas,B3,usulan
+E02-NEW3-020,2,kosakata,عَمَلٌ مَنْزِلِيٌّ,pekerjaan di rumah,tugas,B3,usulan
+E02-NEW3-021,2,kosakata,تَرْتِيبُ الْمَنْزِلِ,merapikan rumah,tugas,B3,usulan
+E02-NEW3-022,2,kosakata,غَسْلُ الْمَلَابِسِ,mencuci pakaian,tugas,B3,usulan
+E02-NEW3-023,2,kosakata,غَسْلُ الصُّحُونِ,mencuci piring,tugas,B3,usulan
+E02-NEW3-024,2,kosakata,طَاوِلَةُ الطَّعَامِ,meja makan,perabot,B3,usulan
+E02-NEW3-025,2,kosakata,خِزَانَةُ الْمَلَابِسِ,lemari pakaian,perabot,B3,usulan
+E02-NEW3-026,2,kosakata,مِصْبَاحٌ,lampu,perabot,B3,usulan
+E02-NEW3-027,2,kosakata,سِتَارَةٌ,tirai,perabot,B3,usulan
+E02-NEW3-028,2,kosakata,سَجَّادَةٌ,karpet atau sajadah,perabot,B3,usulan
+E02-NEW3-029,2,kosakata,مِنْشَفَةٌ,handuk,perabot,B3,usulan
+E02-NEW3-030,2,kosakata,مِرْآةٌ,cermin,perabot,B3,usulan
+E02-NEW3-031,2,kosakata,مِفْتَاحٌ,kunci,perabot,B3,usulan
+E02-NEW3-032,2,kosakata,قُفْلٌ,gembok,perabot,B3,usulan
+E02-NEW3-033,2,kosakata,سَقْفٌ,atap atau langit-langit,rumah,B3,usulan
+E02-NEW3-034,2,kosakata,جِدَارٌ,dinding,rumah,B3,usulan
+E02-NEW3-035,2,kosakata,أَرْضِيَّةٌ,lantai,rumah,B3,usulan
+E02-NEW3-036,2,kosakata,شُرْفَةٌ,balkon,rumah,B3,usulan
+E02-NEW3-037,2,kosakata,دَرَجٌ,tangga,rumah,B3,usulan
+E02-NEW3-038,2,kosakata,فِنَاءٌ,halaman rumah,rumah,B3,usulan
+E02-NEW3-039,2,kosakata,مَنْزِلٌ,rumah atau tempat tinggal,rumah,B3,usulan
+E02-NEW3-040,2,kosakata,مَحَبَّةٌ,cinta atau kasih sayang,nilai,B3,usulan
+E02-NEW3-041,2,kosakata,حَنَانٌ,kelembutan kasih sayang,nilai,B3,usulan
+E02-NEW3-042,2,kosakata,اِجْتِمَاعٌ عَائِلِيٌّ,pertemuan keluarga,keluarga,B3,usulan
+E02-NEW3-043,2,kalimat,الْأَبُ حَنُونٌ,ayah penyayang,sifat_keluarga,B3,usulan
+E02-NEW3-044,2,kalimat,الْأُمُّ حَنُونَةٌ,ibu penyayang,sifat_keluarga,B3,usulan
+E02-NEW3-045,2,kalimat,الْأَبُ مُتَعَاوِنٌ,ayah suka membantu,sifat_keluarga,B3,usulan
+E02-NEW3-046,2,kalimat,الْأُمُّ مُتَعَاوِنَةٌ,ibu suka membantu,sifat_keluarga,B3,usulan
+E02-NEW3-047,2,kalimat,الْأَبُ لَطِيفٌ,ayah baik hati,sifat_keluarga,B3,usulan
+E02-NEW3-048,2,kalimat,الْأُمُّ لَطِيفَةٌ,ibu baik hati,sifat_keluarga,B3,usulan
+E02-NEW3-049,2,kalimat,الْأَبُ مُجْتَهِدٌ,ayah rajin,sifat_keluarga,B3,usulan
+E02-NEW3-050,2,kalimat,الْأُمُّ مُجْتَهِدَةٌ,ibu rajin,sifat_keluarga,B3,usulan
+E02-NEW3-051,2,kalimat,الْأَبُ مُهَذَّبٌ,ayah sopan,sifat_keluarga,B3,usulan
+E02-NEW3-052,2,kalimat,الْأُمُّ مُهَذَّبَةٌ,ibu sopan,sifat_keluarga,B3,usulan
+E02-NEW3-053,2,kalimat,الْأَبُ صَبُورٌ,ayah sabar,sifat_keluarga,B3,usulan
+E02-NEW3-054,2,kalimat,الْأُمُّ صَبُورَةٌ,ibu sabar,sifat_keluarga,B3,usulan
+E02-NEW3-055,2,kalimat,الْأَبُ نَشِيطٌ,ayah aktif,sifat_keluarga,B3,usulan
+E02-NEW3-056,2,kalimat,الْأُمُّ نَشِيطَةٌ,ibu aktif,sifat_keluarga,B3,usulan
+E02-NEW3-057,2,kalimat,الْأَبُ كَرِيمٌ,ayah murah hati,sifat_keluarga,B3,usulan
+E02-NEW3-058,2,kalimat,الْأُمُّ كَرِيمَةٌ,ibu murah hati,sifat_keluarga,B3,usulan
+E02-NEW3-059,2,kalimat,الْأَبُ سَعِيدٌ,ayah bahagia,sifat_keluarga,B3,usulan
+E02-NEW3-060,2,kalimat,الْأُمُّ سَعِيدَةٌ,ibu bahagia,sifat_keluarga,B3,usulan
+E02-NEW3-061,2,kalimat,الْجَدُّ حَنُونٌ,kakek penyayang,sifat_keluarga,B3,usulan
+E02-NEW3-062,2,kalimat,الْجَدَّةُ حَنُونَةٌ,nenek penyayang,sifat_keluarga,B3,usulan
+E02-NEW3-063,2,kalimat,الْجَدُّ مُتَعَاوِنٌ,kakek suka membantu,sifat_keluarga,B3,usulan
+E02-NEW3-064,2,kalimat,الْجَدَّةُ مُتَعَاوِنَةٌ,nenek suka membantu,sifat_keluarga,B3,usulan
+E02-NEW3-065,2,kalimat,الْجَدُّ لَطِيفٌ,kakek baik hati,sifat_keluarga,B3,usulan
+E02-NEW3-066,2,kalimat,الْجَدَّةُ لَطِيفَةٌ,nenek baik hati,sifat_keluarga,B3,usulan
+E02-NEW3-067,2,kalimat,الْجَدُّ مُجْتَهِدٌ,kakek rajin,sifat_keluarga,B3,usulan
+E02-NEW3-068,2,kalimat,الْجَدَّةُ مُجْتَهِدَةٌ,nenek rajin,sifat_keluarga,B3,usulan
+E02-NEW3-069,2,kalimat,الْجَدُّ مُهَذَّبٌ,kakek sopan,sifat_keluarga,B3,usulan
+E02-NEW3-070,2,kalimat,الْجَدَّةُ مُهَذَّبَةٌ,nenek sopan,sifat_keluarga,B3,usulan
+E02-NEW3-071,2,kalimat,الْجَدُّ صَبُورٌ,kakek sabar,sifat_keluarga,B3,usulan
+E02-NEW3-072,2,kalimat,الْجَدَّةُ صَبُورَةٌ,nenek sabar,sifat_keluarga,B3,usulan
+E02-NEW3-073,2,kalimat,الْجَدُّ نَشِيطٌ,kakek aktif,sifat_keluarga,B3,usulan
+E02-NEW3-074,2,kalimat,الْجَدَّةُ نَشِيطَةٌ,nenek aktif,sifat_keluarga,B3,usulan
+E02-NEW3-075,2,kalimat,الْجَدُّ كَرِيمٌ,kakek murah hati,sifat_keluarga,B3,usulan
+E02-NEW3-076,2,kalimat,الْجَدَّةُ كَرِيمَةٌ,nenek murah hati,sifat_keluarga,B3,usulan
+E02-NEW3-077,2,kalimat,الْجَدُّ سَعِيدٌ,kakek bahagia,sifat_keluarga,B3,usulan
+E02-NEW3-078,2,kalimat,الْجَدَّةُ سَعِيدَةٌ,nenek bahagia,sifat_keluarga,B3,usulan
+E02-NEW3-079,2,kalimat,الْأَخُ حَنُونٌ,saudara laki-laki penyayang,sifat_keluarga,B3,usulan
+E02-NEW3-080,2,kalimat,الْأُخْتُ حَنُونَةٌ,saudara perempuan penyayang,sifat_keluarga,B3,usulan
+E02-NEW3-081,2,kalimat,الْأَخُ مُتَعَاوِنٌ,saudara laki-laki suka membantu,sifat_keluarga,B3,usulan
+E02-NEW3-082,2,kalimat,الْأُخْتُ مُتَعَاوِنَةٌ,saudara perempuan suka membantu,sifat_keluarga,B3,usulan
+E02-NEW3-083,2,kalimat,الْأَخُ لَطِيفٌ,saudara laki-laki baik hati,sifat_keluarga,B3,usulan
+E02-NEW3-084,2,kalimat,الْأُخْتُ لَطِيفَةٌ,saudara perempuan baik hati,sifat_keluarga,B3,usulan
+E02-NEW3-085,2,kalimat,الْأَخُ مُجْتَهِدٌ,saudara laki-laki rajin,sifat_keluarga,B3,usulan
+E02-NEW3-086,2,kalimat,الْأُخْتُ مُجْتَهِدَةٌ,saudara perempuan rajin,sifat_keluarga,B3,usulan
+E02-NEW3-087,2,kalimat,الْأَخُ مُهَذَّبٌ,saudara laki-laki sopan,sifat_keluarga,B3,usulan
+E02-NEW3-088,2,kalimat,الْأُخْتُ مُهَذَّبَةٌ,saudara perempuan sopan,sifat_keluarga,B3,usulan
+E02-NEW3-089,2,kalimat,الْأَخُ صَبُورٌ,saudara laki-laki sabar,sifat_keluarga,B3,usulan
+E02-NEW3-090,2,kalimat,الْأُخْتُ صَبُورَةٌ,saudara perempuan sabar,sifat_keluarga,B3,usulan
+E02-NEW3-091,2,kalimat,الْأَخُ نَشِيطٌ,saudara laki-laki aktif,sifat_keluarga,B3,usulan
+E02-NEW3-092,2,kalimat,الْأُخْتُ نَشِيطَةٌ,saudara perempuan aktif,sifat_keluarga,B3,usulan
+E02-NEW3-093,2,kalimat,الْأَخُ كَرِيمٌ,saudara laki-laki murah hati,sifat_keluarga,B3,usulan
+E02-NEW3-094,2,kalimat,الْأُخْتُ كَرِيمَةٌ,saudara perempuan murah hati,sifat_keluarga,B3,usulan
+E02-NEW3-095,2,kalimat,الْأَخُ سَعِيدٌ,saudara laki-laki bahagia,sifat_keluarga,B3,usulan
+E02-NEW3-096,2,kalimat,الْأُخْتُ سَعِيدَةٌ,saudara perempuan bahagia,sifat_keluarga,B3,usulan
+E02-NEW3-097,2,kalimat,الْعَمُّ حَنُونٌ,paman dari ayah penyayang,sifat_keluarga,B3,usulan
+E02-NEW3-098,2,kalimat,الْعَمَّةُ حَنُونَةٌ,bibi dari ayah penyayang,sifat_keluarga,B3,usulan
+E02-NEW3-099,2,kalimat,الْعَمُّ مُتَعَاوِنٌ,paman dari ayah suka membantu,sifat_keluarga,B3,usulan
+E02-NEW3-100,2,kalimat,الْعَمَّةُ مُتَعَاوِنَةٌ,bibi dari ayah suka membantu,sifat_keluarga,B3,usulan
+E02-NEW3-101,2,kalimat,الْعَمُّ لَطِيفٌ,paman dari ayah baik hati,sifat_keluarga,B3,usulan
+E02-NEW3-102,2,kalimat,الْعَمَّةُ لَطِيفَةٌ,bibi dari ayah baik hati,sifat_keluarga,B3,usulan
+E02-NEW3-103,2,kalimat,الْعَمُّ مُجْتَهِدٌ,paman dari ayah rajin,sifat_keluarga,B3,usulan
+E02-NEW3-104,2,kalimat,الْعَمَّةُ مُجْتَهِدَةٌ,bibi dari ayah rajin,sifat_keluarga,B3,usulan
+E02-NEW3-105,2,kalimat,الْعَمُّ مُهَذَّبٌ,paman dari ayah sopan,sifat_keluarga,B3,usulan
+E02-NEW3-106,2,kalimat,الْعَمَّةُ مُهَذَّبَةٌ,bibi dari ayah sopan,sifat_keluarga,B3,usulan
+E02-NEW3-107,2,kalimat,الْعَمُّ صَبُورٌ,paman dari ayah sabar,sifat_keluarga,B3,usulan
+E02-NEW3-108,2,kalimat,الْعَمَّةُ صَبُورَةٌ,bibi dari ayah sabar,sifat_keluarga,B3,usulan
+E02-NEW3-109,2,kalimat,الْعَمُّ نَشِيطٌ,paman dari ayah aktif,sifat_keluarga,B3,usulan
+E02-NEW3-110,2,kalimat,الْعَمَّةُ نَشِيطَةٌ,bibi dari ayah aktif,sifat_keluarga,B3,usulan
+E02-NEW3-111,2,kalimat,الْعَمُّ كَرِيمٌ,paman dari ayah murah hati,sifat_keluarga,B3,usulan
+E02-NEW3-112,2,kalimat,الْعَمَّةُ كَرِيمَةٌ,bibi dari ayah murah hati,sifat_keluarga,B3,usulan
+E02-NEW3-113,2,kalimat,الْعَمُّ سَعِيدٌ,paman dari ayah bahagia,sifat_keluarga,B3,usulan
+E02-NEW3-114,2,kalimat,الْعَمَّةُ سَعِيدَةٌ,bibi dari ayah bahagia,sifat_keluarga,B3,usulan
+E02-NEW3-115,2,kalimat,الْخَالُ حَنُونٌ,paman dari ibu penyayang,sifat_keluarga,B3,usulan
+E02-NEW3-116,2,kalimat,الْخَالَةُ حَنُونَةٌ,bibi dari ibu penyayang,sifat_keluarga,B3,usulan
+E02-NEW3-117,2,kalimat,الْخَالُ مُتَعَاوِنٌ,paman dari ibu suka membantu,sifat_keluarga,B3,usulan
+E02-NEW3-118,2,kalimat,الْخَالَةُ مُتَعَاوِنَةٌ,bibi dari ibu suka membantu,sifat_keluarga,B3,usulan
+E02-NEW3-119,2,kalimat,الْخَالُ لَطِيفٌ,paman dari ibu baik hati,sifat_keluarga,B3,usulan
+E02-NEW3-120,2,kalimat,الْخَالَةُ لَطِيفَةٌ,bibi dari ibu baik hati,sifat_keluarga,B3,usulan
+E02-NEW3-121,2,kalimat,الْخَالُ مُجْتَهِدٌ,paman dari ibu rajin,sifat_keluarga,B3,usulan
+E02-NEW3-122,2,kalimat,الْخَالَةُ مُجْتَهِدَةٌ,bibi dari ibu rajin,sifat_keluarga,B3,usulan
+E02-NEW3-123,2,kalimat,الْخَالُ مُهَذَّبٌ,paman dari ibu sopan,sifat_keluarga,B3,usulan
+E02-NEW3-124,2,kalimat,الْخَالَةُ مُهَذَّبَةٌ,bibi dari ibu sopan,sifat_keluarga,B3,usulan
+E02-NEW3-125,2,kalimat,الْخَالُ صَبُورٌ,paman dari ibu sabar,sifat_keluarga,B3,usulan
+E02-NEW3-126,2,kalimat,الْخَالَةُ صَبُورَةٌ,bibi dari ibu sabar,sifat_keluarga,B3,usulan
+E02-NEW3-127,2,kalimat,الْخَالُ نَشِيطٌ,paman dari ibu aktif,sifat_keluarga,B3,usulan
+E02-NEW3-128,2,kalimat,الْخَالَةُ نَشِيطَةٌ,bibi dari ibu aktif,sifat_keluarga,B3,usulan
+E02-NEW3-129,2,kalimat,الْخَالُ كَرِيمٌ,paman dari ibu murah hati,sifat_keluarga,B3,usulan
+E02-NEW3-130,2,kalimat,الْخَالَةُ كَرِيمَةٌ,bibi dari ibu murah hati,sifat_keluarga,B3,usulan
+E02-NEW3-131,2,kalimat,الْخَالُ سَعِيدٌ,paman dari ibu bahagia,sifat_keluarga,B3,usulan
+E02-NEW3-132,2,kalimat,الْخَالَةُ سَعِيدَةٌ,bibi dari ibu bahagia,sifat_keluarga,B3,usulan
+E02-NEW3-133,2,kalimat,الْحَفِيدُ حَنُونٌ,cucu laki-laki penyayang,sifat_keluarga,B3,usulan
+E02-NEW3-134,2,kalimat,الْحَفِيدَةُ حَنُونَةٌ,cucu perempuan penyayang,sifat_keluarga,B3,usulan
+E02-NEW3-135,2,kalimat,الْحَفِيدُ مُتَعَاوِنٌ,cucu laki-laki suka membantu,sifat_keluarga,B3,usulan
+E02-NEW3-136,2,kalimat,الْحَفِيدَةُ مُتَعَاوِنَةٌ,cucu perempuan suka membantu,sifat_keluarga,B3,usulan
+E02-NEW3-137,2,kalimat,الْحَفِيدُ لَطِيفٌ,cucu laki-laki baik hati,sifat_keluarga,B3,usulan
+E02-NEW3-138,2,kalimat,الْحَفِيدَةُ لَطِيفَةٌ,cucu perempuan baik hati,sifat_keluarga,B3,usulan
+E02-NEW3-139,2,kalimat,الْحَفِيدُ مُجْتَهِدٌ,cucu laki-laki rajin,sifat_keluarga,B3,usulan
+E02-NEW3-140,2,kalimat,الْحَفِيدَةُ مُجْتَهِدَةٌ,cucu perempuan rajin,sifat_keluarga,B3,usulan
+E02-NEW3-141,2,kalimat,الْحَفِيدُ مُهَذَّبٌ,cucu laki-laki sopan,sifat_keluarga,B3,usulan
+E02-NEW3-142,2,kalimat,الْحَفِيدَةُ مُهَذَّبَةٌ,cucu perempuan sopan,sifat_keluarga,B3,usulan
+E02-NEW3-143,2,kalimat,الْحَفِيدُ صَبُورٌ,cucu laki-laki sabar,sifat_keluarga,B3,usulan
+E02-NEW3-144,2,kalimat,الْحَفِيدَةُ صَبُورَةٌ,cucu perempuan sabar,sifat_keluarga,B3,usulan
+E02-NEW3-145,2,kalimat,الْحَفِيدُ نَشِيطٌ,cucu laki-laki aktif,sifat_keluarga,B3,usulan
+E02-NEW3-146,2,kalimat,الْحَفِيدَةُ نَشِيطَةٌ,cucu perempuan aktif,sifat_keluarga,B3,usulan
+E02-NEW3-147,2,kalimat,الْحَفِيدُ كَرِيمٌ,cucu laki-laki murah hati,sifat_keluarga,B3,usulan
+E02-NEW3-148,2,kalimat,الْحَفِيدَةُ كَرِيمَةٌ,cucu perempuan murah hati,sifat_keluarga,B3,usulan
+E02-NEW3-149,2,kalimat,الْحَفِيدُ سَعِيدٌ,cucu laki-laki bahagia,sifat_keluarga,B3,usulan
+E02-NEW3-150,2,kalimat,الْحَفِيدَةُ سَعِيدَةٌ,cucu perempuan bahagia,sifat_keluarga,B3,usulan
+E03-NEW3-001,3,kosakata,مَبْنَى الْإِدَارَةِ,gedung administrasi,fasilitas,B3,usulan
+E03-NEW3-002,3,kosakata,غُرْفَةُ الْمُعَلِّمَاتِ,ruang guru perempuan,fasilitas,B3,usulan
+E03-NEW3-003,3,kosakata,غُرْفَةُ الْمُدِيرِ,ruang kepala sekolah laki-laki,fasilitas,B3,usulan
+E03-NEW3-004,3,kosakata,مُخْتَبَرٌ,laboratorium,fasilitas,B3,usulan
+E03-NEW3-005,3,kosakata,مُخْتَبَرُ الْعُلُومِ,laboratorium sains,fasilitas,B3,usulan
+E03-NEW3-006,3,kosakata,مُصَلًّى,musala,fasilitas,B3,usulan
+E03-NEW3-007,3,kosakata,قَاعَةُ الْمُحَاضَرَاتِ,ruang pertemuan atau kuliah,fasilitas,B3,usulan
+E03-NEW3-008,3,kosakata,قَاعَةُ الِامْتِحَانِ,ruang ujian,fasilitas,B3,usulan
+E03-NEW3-009,3,kosakata,مَرْكَزُ الْأَنْشِطَةِ,pusat kegiatan,fasilitas,B3,usulan
+E03-NEW3-010,3,kosakata,مَرْكَزُ الْمَعْلُومَاتِ,pusat informasi,fasilitas,B3,usulan
+E03-NEW3-011,3,kosakata,مَكْتَبُ الِاسْتِقْبَالِ,meja penerimaan tamu,fasilitas,B3,usulan
+E03-NEW3-012,3,kosakata,مَخْزَنٌ,gudang,fasilitas,B3,usulan
+E03-NEW3-013,3,kosakata,دَوْرٌ أَوَّلُ,lantai pertama,fasilitas,B3,usulan
+E03-NEW3-014,3,kosakata,دَوْرٌ ثَانٍ,lantai kedua,fasilitas,B3,usulan
+E03-NEW3-015,3,kosakata,طَابِقٌ,lantai gedung,fasilitas,B3,usulan
+E03-NEW3-016,3,kosakata,سُلَّمٌ,tangga,fasilitas,B3,usulan
+E03-NEW3-017,3,kosakata,مِصْعَدٌ,lift,fasilitas,B3,usulan
+E03-NEW3-018,3,kosakata,مَخْرَجُ الطَّوَارِئِ,pintu keluar darurat,fasilitas,B3,usulan
+E03-NEW3-019,3,kosakata,مَدْخَلٌ رَئِيسِيٌّ,pintu masuk utama,fasilitas,B3,usulan
+E03-NEW3-020,3,kosakata,مَدْخَلٌ جَانِبِيٌّ,pintu masuk samping,fasilitas,B3,usulan
+E03-NEW3-021,3,kosakata,لَافِتَةٌ,papan petunjuk,fasilitas,B3,usulan
+E03-NEW3-022,3,kosakata,لَوْحَةُ الْإِعْلَانَاتِ,papan pengumuman,fasilitas,B3,usulan
+E03-NEW3-023,3,kosakata,لَوْحَةُ الْحُضُورِ,papan kehadiran,fasilitas,B3,usulan
+E03-NEW3-024,3,kosakata,سِجِلُّ الْحُضُورِ,daftar hadir,administrasi,B3,usulan
+E03-NEW3-025,3,kosakata,جَدْوَلُ الْحِصَصِ,jadwal pelajaran,administrasi,B3,usulan
+E03-NEW3-026,3,kosakata,جَدْوَلُ الْأَنْشِطَةِ,jadwal kegiatan,administrasi,B3,usulan
+E03-NEW3-027,3,kosakata,كِتَابُ الْمَدْرَسَةِ,buku sekolah,peralatan,B3,usulan
+E03-NEW3-028,3,kosakata,كِتَابُ التَّمَارِينِ,buku latihan,peralatan,B3,usulan
+E03-NEW3-029,3,kosakata,مِمْحَاةٌ,penghapus,peralatan,B3,usulan
+E03-NEW3-030,3,kosakata,مِسْطَرَةٌ,penggaris,peralatan,B3,usulan
+E03-NEW3-031,3,kosakata,مِبْرَاةٌ,rautan pensil,peralatan,B3,usulan
+E03-NEW3-032,3,kosakata,مِقَصٌّ,gunting,peralatan,B3,usulan
+E03-NEW3-033,3,kosakata,صَمْغٌ,lem,peralatan,B3,usulan
+E03-NEW3-034,3,kosakata,مِلَفٌّ,map atau berkas,peralatan,B3,usulan
+E03-NEW3-035,3,kosakata,وَرَقَةُ الْعَمَلِ,lembar kerja,peralatan,B3,usulan
+E03-NEW3-036,3,kosakata,وَرَقَةُ الِامْتِحَانِ,lembar ujian,peralatan,B3,usulan
+E03-NEW3-037,3,kosakata,جِهَازُ الْعَرْضِ,proyektor,peralatan,B3,usulan
+E03-NEW3-038,3,kosakata,شَاشَةٌ,layar,peralatan,B3,usulan
+E03-NEW3-039,3,kosakata,سَمَّاعَةٌ,pengeras suara atau headphone,peralatan,B3,usulan
+E03-NEW3-040,3,kosakata,مِيكْرُوفُونٌ,mikrofon,peralatan,B3,usulan
+E03-NEW3-041,3,kosakata,وَحْدَةٌ دِرَاسِيَّةٌ,unit pembelajaran,pelajaran,B3,usulan
+E03-NEW3-042,3,kosakata,دَرْسٌ,pelajaran,pelajaran,B3,usulan
+E03-NEW3-043,3,kosakata,تَمْرِينٌ,latihan,pelajaran,B3,usulan
+E03-NEW3-044,3,kosakata,تَقْيِيمٌ,penilaian,pelajaran,B3,usulan
+E03-NEW3-045,3,kosakata,مُرَاجَعَةٌ,ulasan atau peninjauan ulang,pelajaran,B3,usulan
+E03-NEW3-046,3,kosakata,فَهْمُ الْمَقْرُوءِ,pemahaman bacaan,pelajaran,B3,usulan
+E03-NEW3-047,3,kosakata,فَهْمُ الْمَسْمُوعِ,pemahaman simakan,pelajaran,B3,usulan
+E03-NEW3-048,3,kosakata,إِجَابَةٌ صَحِيحَةٌ,jawaban benar,pelajaran,B3,usulan
+E03-NEW3-049,3,kosakata,إِجَابَةٌ خَاطِئَةٌ,jawaban salah,pelajaran,B3,usulan
+E03-NEW3-050,3,kosakata,نَشَاطٌ فَرْدِيٌّ,kegiatan individu,pelajaran,B3,usulan
+E03-NEW3-051,3,kosakata,نَشَاطٌ جَمَاعِيٌّ,kegiatan kelompok,pelajaran,B3,usulan
+E03-NEW3-052,3,kosakata,تَعْلِيمَاتٌ,instruksi-instruksi,pelajaran,B3,usulan
+E03-NEW3-053,3,kosakata,تَوْجِيهَاتٌ,arahan-arahan,pelajaran,B3,usulan
+E03-NEW3-054,3,kosakata,شَهَادَةٌ,sertifikat,pelajaran,B3,usulan
+E03-NEW3-055,3,kosakata,جَائِزَةٌ,hadiah atau penghargaan,pelajaran,B3,usulan
+E03-NEW3-056,3,kosakata,مَشْرُوعٌ,proyek,pelajaran,B3,usulan
+E03-NEW3-057,3,kosakata,مَشْرُوعٌ مَدْرَسِيٌّ,proyek sekolah,pelajaran,B3,usulan
+E03-NEW3-058,3,kosakata,رِحْلَةٌ مَدْرَسِيَّةٌ,kunjungan sekolah,kegiatan,B3,usulan
+E03-NEW3-059,3,kosakata,فَصْلٌ دِرَاسِيٌّ,semester atau kelas pembelajaran,pelajaran,B3,usulan
+E03-NEW3-060,3,kosakata,عَمَلٌ جَمَاعِيٌّ,kerja kelompok,pelajaran,B3,usulan
+E03-NEW3-061,3,kalimat,الْمَكْتَبَةُ نَظِيفَةٌ,perpustakaan bersih,deskripsi_sekolah,B3,usulan
+E03-NEW3-062,3,kalimat,الْفَصْلُ نَظِيفٌ,kelas bersih,deskripsi_sekolah,B3,usulan
+E03-NEW3-063,3,kalimat,الْمَكْتَبَةُ جَمِيلَةٌ,perpustakaan bagus,deskripsi_sekolah,B3,usulan
+E03-NEW3-064,3,kalimat,الْفَصْلُ جَمِيلٌ,kelas bagus,deskripsi_sekolah,B3,usulan
+E03-NEW3-065,3,kalimat,الْمَكْتَبَةُ جَدِيدَةٌ,perpustakaan baru,deskripsi_sekolah,B3,usulan
+E03-NEW3-066,3,kalimat,الْفَصْلُ جَدِيدٌ,kelas baru,deskripsi_sekolah,B3,usulan
+E03-NEW3-067,3,kalimat,الْمَكْتَبَةُ مُرَتَّبَةٌ,perpustakaan rapi,deskripsi_sekolah,B3,usulan
+E03-NEW3-068,3,kalimat,الْفَصْلُ مُرَتَّبٌ,kelas rapi,deskripsi_sekolah,B3,usulan
+E03-NEW3-069,3,kalimat,الْمَكْتَبَةُ مُفِيدَةٌ,perpustakaan bermanfaat,deskripsi_sekolah,B3,usulan
+E03-NEW3-070,3,kalimat,الْفَصْلُ مُفِيدٌ,kelas bermanfaat,deskripsi_sekolah,B3,usulan
+E03-NEW3-071,3,kalimat,الْمَكْتَبَةُ كَبِيرَةٌ,perpustakaan besar,deskripsi_sekolah,B3,usulan
+E03-NEW3-072,3,kalimat,الْفَصْلُ كَبِيرٌ,kelas besar,deskripsi_sekolah,B3,usulan
+E03-NEW3-073,3,kalimat,الْمَكْتَبَةُ صَغِيرَةٌ,perpustakaan kecil,deskripsi_sekolah,B3,usulan
+E03-NEW3-074,3,kalimat,الْفَصْلُ صَغِيرٌ,kelas kecil,deskripsi_sekolah,B3,usulan
+E03-NEW3-075,3,kalimat,الْمَكْتَبَةُ مُهِمَّةٌ,perpustakaan penting,deskripsi_sekolah,B3,usulan
+E03-NEW3-076,3,kalimat,الْفَصْلُ مُهِمٌّ,kelas penting,deskripsi_sekolah,B3,usulan
+E03-NEW3-077,3,kalimat,الْمَكْتَبَةُ قَرِيبَةٌ,perpustakaan dekat,deskripsi_sekolah,B3,usulan
+E03-NEW3-078,3,kalimat,الْفَصْلُ قَرِيبٌ,kelas dekat,deskripsi_sekolah,B3,usulan
+E03-NEW3-079,3,kalimat,الْمَكْتَبَةُ بَعِيدَةٌ,perpustakaan jauh,deskripsi_sekolah,B3,usulan
+E03-NEW3-080,3,kalimat,الْفَصْلُ بَعِيدٌ,kelas jauh,deskripsi_sekolah,B3,usulan
+E03-NEW3-081,3,kalimat,الْمَدْرَسَةُ نَظِيفَةٌ,sekolah bersih,deskripsi_sekolah,B3,usulan
+E03-NEW3-082,3,kalimat,الْمَعْمَلُ نَظِيفٌ,laboratorium bersih,deskripsi_sekolah,B3,usulan
+E03-NEW3-083,3,kalimat,الْمَدْرَسَةُ جَمِيلَةٌ,sekolah bagus,deskripsi_sekolah,B3,usulan
+E03-NEW3-084,3,kalimat,الْمَعْمَلُ جَمِيلٌ,laboratorium bagus,deskripsi_sekolah,B3,usulan
+E03-NEW3-085,3,kalimat,الْمَدْرَسَةُ جَدِيدَةٌ,sekolah baru,deskripsi_sekolah,B3,usulan
+E03-NEW3-086,3,kalimat,الْمَعْمَلُ جَدِيدٌ,laboratorium baru,deskripsi_sekolah,B3,usulan
+E03-NEW3-087,3,kalimat,الْمَدْرَسَةُ مُرَتَّبَةٌ,sekolah rapi,deskripsi_sekolah,B3,usulan
+E03-NEW3-088,3,kalimat,الْمَعْمَلُ مُرَتَّبٌ,laboratorium rapi,deskripsi_sekolah,B3,usulan
+E03-NEW3-089,3,kalimat,الْمَدْرَسَةُ مُفِيدَةٌ,sekolah bermanfaat,deskripsi_sekolah,B3,usulan
+E03-NEW3-090,3,kalimat,الْمَعْمَلُ مُفِيدٌ,laboratorium bermanfaat,deskripsi_sekolah,B3,usulan
+E03-NEW3-091,3,kalimat,الْمَدْرَسَةُ كَبِيرَةٌ,sekolah besar,deskripsi_sekolah,B3,usulan
+E03-NEW3-092,3,kalimat,الْمَعْمَلُ كَبِيرٌ,laboratorium besar,deskripsi_sekolah,B3,usulan
+E03-NEW3-093,3,kalimat,الْمَدْرَسَةُ صَغِيرَةٌ,sekolah kecil,deskripsi_sekolah,B3,usulan
+E03-NEW3-094,3,kalimat,الْمَعْمَلُ صَغِيرٌ,laboratorium kecil,deskripsi_sekolah,B3,usulan
+E03-NEW3-095,3,kalimat,الْمَدْرَسَةُ مُهِمَّةٌ,sekolah penting,deskripsi_sekolah,B3,usulan
+E03-NEW3-096,3,kalimat,الْمَعْمَلُ مُهِمٌّ,laboratorium penting,deskripsi_sekolah,B3,usulan
+E03-NEW3-097,3,kalimat,الْمَدْرَسَةُ قَرِيبَةٌ,sekolah dekat,deskripsi_sekolah,B3,usulan
+E03-NEW3-098,3,kalimat,الْمَعْمَلُ قَرِيبٌ,laboratorium dekat,deskripsi_sekolah,B3,usulan
+E03-NEW3-099,3,kalimat,الْمَدْرَسَةُ بَعِيدَةٌ,sekolah jauh,deskripsi_sekolah,B3,usulan
+E03-NEW3-100,3,kalimat,الْمَعْمَلُ بَعِيدٌ,laboratorium jauh,deskripsi_sekolah,B3,usulan
+E03-NEW3-101,3,kalimat,الْحَدِيقَةُ نَظِيفَةٌ,taman bersih,deskripsi_sekolah,B3,usulan
+E03-NEW3-102,3,kalimat,الْمَلْعَبُ نَظِيفٌ,lapangan bersih,deskripsi_sekolah,B3,usulan
+E03-NEW3-103,3,kalimat,الْحَدِيقَةُ جَمِيلَةٌ,taman bagus,deskripsi_sekolah,B3,usulan
+E03-NEW3-104,3,kalimat,الْمَلْعَبُ جَمِيلٌ,lapangan bagus,deskripsi_sekolah,B3,usulan
+E03-NEW3-105,3,kalimat,الْحَدِيقَةُ جَدِيدَةٌ,taman baru,deskripsi_sekolah,B3,usulan
+E03-NEW3-106,3,kalimat,الْمَلْعَبُ جَدِيدٌ,lapangan baru,deskripsi_sekolah,B3,usulan
+E03-NEW3-107,3,kalimat,الْحَدِيقَةُ مُرَتَّبَةٌ,taman rapi,deskripsi_sekolah,B3,usulan
+E03-NEW3-108,3,kalimat,الْمَلْعَبُ مُرَتَّبٌ,lapangan rapi,deskripsi_sekolah,B3,usulan
+E03-NEW3-109,3,kalimat,الْحَدِيقَةُ مُفِيدَةٌ,taman bermanfaat,deskripsi_sekolah,B3,usulan
+E03-NEW3-110,3,kalimat,الْمَلْعَبُ مُفِيدٌ,lapangan bermanfaat,deskripsi_sekolah,B3,usulan
+E03-NEW3-111,3,kalimat,الْحَدِيقَةُ كَبِيرَةٌ,taman besar,deskripsi_sekolah,B3,usulan
+E03-NEW3-112,3,kalimat,الْمَلْعَبُ كَبِيرٌ,lapangan besar,deskripsi_sekolah,B3,usulan
+E03-NEW3-113,3,kalimat,الْحَدِيقَةُ صَغِيرَةٌ,taman kecil,deskripsi_sekolah,B3,usulan
+E03-NEW3-114,3,kalimat,الْمَلْعَبُ صَغِيرٌ,lapangan kecil,deskripsi_sekolah,B3,usulan
+E03-NEW3-115,3,kalimat,الْحَدِيقَةُ مُهِمَّةٌ,taman penting,deskripsi_sekolah,B3,usulan
+E03-NEW3-116,3,kalimat,الْمَلْعَبُ مُهِمٌّ,lapangan penting,deskripsi_sekolah,B3,usulan
+E03-NEW3-117,3,kalimat,الْحَدِيقَةُ قَرِيبَةٌ,taman dekat,deskripsi_sekolah,B3,usulan
+E03-NEW3-118,3,kalimat,الْمَلْعَبُ قَرِيبٌ,lapangan dekat,deskripsi_sekolah,B3,usulan
+E03-NEW3-119,3,kalimat,الْحَدِيقَةُ بَعِيدَةٌ,taman jauh,deskripsi_sekolah,B3,usulan
+E03-NEW3-120,3,kalimat,الْمَلْعَبُ بَعِيدٌ,lapangan jauh,deskripsi_sekolah,B3,usulan
+E03-NEW3-121,3,kalimat,الْقَاعَةُ نَظِيفَةٌ,aula bersih,deskripsi_sekolah,B3,usulan
+E03-NEW3-122,3,kalimat,الْمَكْتَبُ نَظِيفٌ,meja atau kantor bersih,deskripsi_sekolah,B3,usulan
+E03-NEW3-123,3,kalimat,الْقَاعَةُ جَمِيلَةٌ,aula bagus,deskripsi_sekolah,B3,usulan
+E03-NEW3-124,3,kalimat,الْمَكْتَبُ جَمِيلٌ,meja atau kantor bagus,deskripsi_sekolah,B3,usulan
+E03-NEW3-125,3,kalimat,الْقَاعَةُ جَدِيدَةٌ,aula baru,deskripsi_sekolah,B3,usulan
+E03-NEW3-126,3,kalimat,الْمَكْتَبُ جَدِيدٌ,meja atau kantor baru,deskripsi_sekolah,B3,usulan
+E03-NEW3-127,3,kalimat,الْقَاعَةُ مُرَتَّبَةٌ,aula rapi,deskripsi_sekolah,B3,usulan
+E03-NEW3-128,3,kalimat,الْمَكْتَبُ مُرَتَّبٌ,meja atau kantor rapi,deskripsi_sekolah,B3,usulan
+E03-NEW3-129,3,kalimat,الْقَاعَةُ مُفِيدَةٌ,aula bermanfaat,deskripsi_sekolah,B3,usulan
+E03-NEW3-130,3,kalimat,الْمَكْتَبُ مُفِيدٌ,meja atau kantor bermanfaat,deskripsi_sekolah,B3,usulan
+E03-NEW3-131,3,kalimat,الْقَاعَةُ كَبِيرَةٌ,aula besar,deskripsi_sekolah,B3,usulan
+E03-NEW3-132,3,kalimat,الْمَكْتَبُ كَبِيرٌ,meja atau kantor besar,deskripsi_sekolah,B3,usulan
+E03-NEW3-133,3,kalimat,الْقَاعَةُ صَغِيرَةٌ,aula kecil,deskripsi_sekolah,B3,usulan
+E03-NEW3-134,3,kalimat,الْمَكْتَبُ صَغِيرٌ,meja atau kantor kecil,deskripsi_sekolah,B3,usulan
+E03-NEW3-135,3,kalimat,الْقَاعَةُ مُهِمَّةٌ,aula penting,deskripsi_sekolah,B3,usulan
+E03-NEW3-136,3,kalimat,الْمَكْتَبُ مُهِمٌّ,meja atau kantor penting,deskripsi_sekolah,B3,usulan
+E03-NEW3-137,3,kalimat,الْقَاعَةُ قَرِيبَةٌ,aula dekat,deskripsi_sekolah,B3,usulan
+E03-NEW3-138,3,kalimat,الْمَكْتَبُ قَرِيبٌ,meja atau kantor dekat,deskripsi_sekolah,B3,usulan
+E03-NEW3-139,3,kalimat,الْقَاعَةُ بَعِيدَةٌ,aula jauh,deskripsi_sekolah,B3,usulan
+E03-NEW3-140,3,kalimat,الْمَكْتَبُ بَعِيدٌ,meja atau kantor jauh,deskripsi_sekolah,B3,usulan
+E03-NEW3-141,3,kalimat,السَّاحَةُ نَظِيفَةٌ,halaman bersih,deskripsi_sekolah,B3,usulan
+E03-NEW3-142,3,kalimat,الْكِتَابُ نَظِيفٌ,buku bersih,deskripsi_sekolah,B3,usulan
+E03-NEW3-143,3,kalimat,السَّاحَةُ جَمِيلَةٌ,halaman bagus,deskripsi_sekolah,B3,usulan
+E03-NEW3-144,3,kalimat,الْكِتَابُ جَمِيلٌ,buku bagus,deskripsi_sekolah,B3,usulan
+E03-NEW3-145,3,kalimat,السَّاحَةُ جَدِيدَةٌ,halaman baru,deskripsi_sekolah,B3,usulan
+E03-NEW3-146,3,kalimat,الْكِتَابُ جَدِيدٌ,buku baru,deskripsi_sekolah,B3,usulan
+E03-NEW3-147,3,kalimat,السَّاحَةُ مُرَتَّبَةٌ,halaman rapi,deskripsi_sekolah,B3,usulan
+E03-NEW3-148,3,kalimat,الْكِتَابُ مُرَتَّبٌ,buku rapi,deskripsi_sekolah,B3,usulan
+E03-NEW3-149,3,kalimat,السَّاحَةُ مُفِيدَةٌ,halaman bermanfaat,deskripsi_sekolah,B3,usulan
+E03-NEW3-150,3,kalimat,الْكِتَابُ مُفِيدٌ,buku bermanfaat,deskripsi_sekolah,B3,usulan
+E03-NEW3-151,3,kalimat,السَّاحَةُ كَبِيرَةٌ,halaman besar,deskripsi_sekolah,B3,usulan
+E03-NEW3-152,3,kalimat,الْكِتَابُ كَبِيرٌ,buku besar,deskripsi_sekolah,B3,usulan
+E03-NEW3-153,3,kalimat,السَّاحَةُ صَغِيرَةٌ,halaman kecil,deskripsi_sekolah,B3,usulan
+E03-NEW3-154,3,kalimat,الْكِتَابُ صَغِيرٌ,buku kecil,deskripsi_sekolah,B3,usulan
+E03-NEW3-155,3,kalimat,السَّاحَةُ مُهِمَّةٌ,halaman penting,deskripsi_sekolah,B3,usulan
+E03-NEW3-156,3,kalimat,الْكِتَابُ مُهِمٌّ,buku penting,deskripsi_sekolah,B3,usulan
+E03-NEW3-157,3,kalimat,السَّاحَةُ قَرِيبَةٌ,halaman dekat,deskripsi_sekolah,B3,usulan
+E03-NEW3-158,3,kalimat,الْكِتَابُ قَرِيبٌ,buku dekat,deskripsi_sekolah,B3,usulan
+E03-NEW3-159,3,kalimat,السَّاحَةُ بَعِيدَةٌ,halaman jauh,deskripsi_sekolah,B3,usulan
+E03-NEW3-160,3,kalimat,الْكِتَابُ بَعِيدٌ,buku jauh,deskripsi_sekolah,B3,usulan
+E03-NEW3-161,3,kalimat,الْغُرْفَةُ نَظِيفَةٌ,ruangan bersih,deskripsi_sekolah,B3,usulan
+E03-NEW3-162,3,kalimat,الدَّفْتَرُ نَظِيفٌ,buku tulis bersih,deskripsi_sekolah,B3,usulan
+E03-NEW3-163,3,kalimat,الْغُرْفَةُ جَمِيلَةٌ,ruangan bagus,deskripsi_sekolah,B3,usulan
+E03-NEW3-164,3,kalimat,الدَّفْتَرُ جَمِيلٌ,buku tulis bagus,deskripsi_sekolah,B3,usulan
+E03-NEW3-165,3,kalimat,الْغُرْفَةُ جَدِيدَةٌ,ruangan baru,deskripsi_sekolah,B3,usulan
+E03-NEW3-166,3,kalimat,الدَّفْتَرُ جَدِيدٌ,buku tulis baru,deskripsi_sekolah,B3,usulan
+E03-NEW3-167,3,kalimat,الْغُرْفَةُ مُرَتَّبَةٌ,ruangan rapi,deskripsi_sekolah,B3,usulan
+E03-NEW3-168,3,kalimat,الدَّفْتَرُ مُرَتَّبٌ,buku tulis rapi,deskripsi_sekolah,B3,usulan
+E03-NEW3-169,3,kalimat,الْغُرْفَةُ مُفِيدَةٌ,ruangan bermanfaat,deskripsi_sekolah,B3,usulan
+E03-NEW3-170,3,kalimat,الدَّفْتَرُ مُفِيدٌ,buku tulis bermanfaat,deskripsi_sekolah,B3,usulan
+E03-NEW3-171,3,kalimat,الْغُرْفَةُ كَبِيرَةٌ,ruangan besar,deskripsi_sekolah,B3,usulan
+E03-NEW3-172,3,kalimat,الدَّفْتَرُ كَبِيرٌ,buku tulis besar,deskripsi_sekolah,B3,usulan
+E03-NEW3-173,3,kalimat,الْغُرْفَةُ صَغِيرَةٌ,ruangan kecil,deskripsi_sekolah,B3,usulan
+E03-NEW3-174,3,kalimat,الدَّفْتَرُ صَغِيرٌ,buku tulis kecil,deskripsi_sekolah,B3,usulan
+E03-NEW3-175,3,kalimat,الْغُرْفَةُ مُهِمَّةٌ,ruangan penting,deskripsi_sekolah,B3,usulan
+E03-NEW3-176,3,kalimat,الدَّفْتَرُ مُهِمٌّ,buku tulis penting,deskripsi_sekolah,B3,usulan
+E03-NEW3-177,3,kalimat,الْغُرْفَةُ قَرِيبَةٌ,ruangan dekat,deskripsi_sekolah,B3,usulan
+E03-NEW3-178,3,kalimat,الدَّفْتَرُ قَرِيبٌ,buku tulis dekat,deskripsi_sekolah,B3,usulan
+E03-NEW3-179,3,kalimat,الْغُرْفَةُ بَعِيدَةٌ,ruangan jauh,deskripsi_sekolah,B3,usulan
+E03-NEW3-180,3,kalimat,الدَّفْتَرُ بَعِيدٌ,buku tulis jauh,deskripsi_sekolah,B3,usulan
+E03-NEW3-181,3,kalimat,السَّبُّورَةُ نَظِيفَةٌ,papan tulis bersih,deskripsi_sekolah,B3,usulan
+E03-NEW3-182,3,kalimat,الْقَلَمُ نَظِيفٌ,pena bersih,deskripsi_sekolah,B3,usulan
+E03-NEW3-183,3,kalimat,السَّبُّورَةُ جَمِيلَةٌ,papan tulis bagus,deskripsi_sekolah,B3,usulan
+E03-NEW3-184,3,kalimat,الْقَلَمُ جَمِيلٌ,pena bagus,deskripsi_sekolah,B3,usulan
+E03-NEW3-185,3,kalimat,السَّبُّورَةُ جَدِيدَةٌ,papan tulis baru,deskripsi_sekolah,B3,usulan
+E03-NEW3-186,3,kalimat,الْقَلَمُ جَدِيدٌ,pena baru,deskripsi_sekolah,B3,usulan
+E03-NEW3-187,3,kalimat,السَّبُّورَةُ مُرَتَّبَةٌ,papan tulis rapi,deskripsi_sekolah,B3,usulan
+E03-NEW3-188,3,kalimat,الْقَلَمُ مُرَتَّبٌ,pena rapi,deskripsi_sekolah,B3,usulan
+E03-NEW3-189,3,kalimat,السَّبُّورَةُ مُفِيدَةٌ,papan tulis bermanfaat,deskripsi_sekolah,B3,usulan
+E03-NEW3-190,3,kalimat,الْقَلَمُ مُفِيدٌ,pena bermanfaat,deskripsi_sekolah,B3,usulan
+E03-NEW3-191,3,kalimat,السَّبُّورَةُ كَبِيرَةٌ,papan tulis besar,deskripsi_sekolah,B3,usulan
+E03-NEW3-192,3,kalimat,الْقَلَمُ كَبِيرٌ,pena besar,deskripsi_sekolah,B3,usulan
+E03-NEW3-193,3,kalimat,السَّبُّورَةُ صَغِيرَةٌ,papan tulis kecil,deskripsi_sekolah,B3,usulan
+E03-NEW3-194,3,kalimat,الْقَلَمُ صَغِيرٌ,pena kecil,deskripsi_sekolah,B3,usulan
+E03-NEW3-195,3,kalimat,السَّبُّورَةُ مُهِمَّةٌ,papan tulis penting,deskripsi_sekolah,B3,usulan
+E03-NEW3-196,3,kalimat,الْقَلَمُ مُهِمٌّ,pena penting,deskripsi_sekolah,B3,usulan
+E03-NEW3-197,3,kalimat,السَّبُّورَةُ قَرِيبَةٌ,papan tulis dekat,deskripsi_sekolah,B3,usulan
+E03-NEW3-198,3,kalimat,الْقَلَمُ قَرِيبٌ,pena dekat,deskripsi_sekolah,B3,usulan
+E03-NEW3-199,3,kalimat,السَّبُّورَةُ بَعِيدَةٌ,papan tulis jauh,deskripsi_sekolah,B3,usulan
+E03-NEW3-200,3,kalimat,الْقَلَمُ بَعِيدٌ,pena jauh,deskripsi_sekolah,B3,usulan
+E03-NEW3-201,3,kalimat,الطَّاوِلَةُ نَظِيفَةٌ,meja bersih,deskripsi_sekolah,B3,usulan
+E03-NEW3-202,3,kalimat,الْبَابُ نَظِيفٌ,pintu bersih,deskripsi_sekolah,B3,usulan
+E03-NEW3-203,3,kalimat,الطَّاوِلَةُ جَمِيلَةٌ,meja bagus,deskripsi_sekolah,B3,usulan
+E03-NEW3-204,3,kalimat,الْبَابُ جَمِيلٌ,pintu bagus,deskripsi_sekolah,B3,usulan
+E03-NEW3-205,3,kalimat,الطَّاوِلَةُ جَدِيدَةٌ,meja baru,deskripsi_sekolah,B3,usulan
+E03-NEW3-206,3,kalimat,الْبَابُ جَدِيدٌ,pintu baru,deskripsi_sekolah,B3,usulan
+E03-NEW3-207,3,kalimat,الطَّاوِلَةُ مُرَتَّبَةٌ,meja rapi,deskripsi_sekolah,B3,usulan
+E03-NEW3-208,3,kalimat,الْبَابُ مُرَتَّبٌ,pintu rapi,deskripsi_sekolah,B3,usulan
+E03-NEW3-209,3,kalimat,الطَّاوِلَةُ مُفِيدَةٌ,meja bermanfaat,deskripsi_sekolah,B3,usulan
+E03-NEW3-210,3,kalimat,الْبَابُ مُفِيدٌ,pintu bermanfaat,deskripsi_sekolah,B3,usulan
+E03-NEW3-211,3,kalimat,الطَّاوِلَةُ كَبِيرَةٌ,meja besar,deskripsi_sekolah,B3,usulan
+E03-NEW3-212,3,kalimat,الْبَابُ كَبِيرٌ,pintu besar,deskripsi_sekolah,B3,usulan
+E03-NEW3-213,3,kalimat,الطَّاوِلَةُ صَغِيرَةٌ,meja kecil,deskripsi_sekolah,B3,usulan
+E03-NEW3-214,3,kalimat,الْبَابُ صَغِيرٌ,pintu kecil,deskripsi_sekolah,B3,usulan
+E03-NEW3-215,3,kalimat,الطَّاوِلَةُ مُهِمَّةٌ,meja penting,deskripsi_sekolah,B3,usulan
+E03-NEW3-216,3,kalimat,الْبَابُ مُهِمٌّ,pintu penting,deskripsi_sekolah,B3,usulan
+E03-NEW3-217,3,kalimat,الطَّاوِلَةُ قَرِيبَةٌ,meja dekat,deskripsi_sekolah,B3,usulan
+E03-NEW3-218,3,kalimat,الْبَابُ قَرِيبٌ,pintu dekat,deskripsi_sekolah,B3,usulan
+E03-NEW3-219,3,kalimat,الطَّاوِلَةُ بَعِيدَةٌ,meja jauh,deskripsi_sekolah,B3,usulan
+E03-NEW3-220,3,kalimat,الْبَابُ بَعِيدٌ,pintu jauh,deskripsi_sekolah,B3,usulan
+E03-NEW3-221,3,kalimat,الْخَرِيطَةُ نَظِيفَةٌ,peta bersih,deskripsi_sekolah,B3,usulan
+E03-NEW3-222,3,kalimat,الْمَمَرُّ نَظِيفٌ,lorong bersih,deskripsi_sekolah,B3,usulan
+E03-NEW3-223,3,kalimat,الْخَرِيطَةُ جَمِيلَةٌ,peta bagus,deskripsi_sekolah,B3,usulan
+E03-NEW3-224,3,kalimat,الْمَمَرُّ جَمِيلٌ,lorong bagus,deskripsi_sekolah,B3,usulan
+E03-NEW3-225,3,kalimat,الْخَرِيطَةُ جَدِيدَةٌ,peta baru,deskripsi_sekolah,B3,usulan
+E03-NEW3-226,3,kalimat,الْمَمَرُّ جَدِيدٌ,lorong baru,deskripsi_sekolah,B3,usulan
+E03-NEW3-227,3,kalimat,الْخَرِيطَةُ مُرَتَّبَةٌ,peta rapi,deskripsi_sekolah,B3,usulan
+E03-NEW3-228,3,kalimat,الْمَمَرُّ مُرَتَّبٌ,lorong rapi,deskripsi_sekolah,B3,usulan
+E03-NEW3-229,3,kalimat,الْخَرِيطَةُ مُفِيدَةٌ,peta bermanfaat,deskripsi_sekolah,B3,usulan
+E03-NEW3-230,3,kalimat,الْمَمَرُّ مُفِيدٌ,lorong bermanfaat,deskripsi_sekolah,B3,usulan
+E03-NEW3-231,3,kalimat,الْخَرِيطَةُ كَبِيرَةٌ,peta besar,deskripsi_sekolah,B3,usulan
+E03-NEW3-232,3,kalimat,الْمَمَرُّ كَبِيرٌ,lorong besar,deskripsi_sekolah,B3,usulan
+E03-NEW3-233,3,kalimat,الْخَرِيطَةُ صَغِيرَةٌ,peta kecil,deskripsi_sekolah,B3,usulan
+E03-NEW3-234,3,kalimat,الْمَمَرُّ صَغِيرٌ,lorong kecil,deskripsi_sekolah,B3,usulan
+E03-NEW3-235,3,kalimat,الْخَرِيطَةُ مُهِمَّةٌ,peta penting,deskripsi_sekolah,B3,usulan
+E03-NEW3-236,3,kalimat,الْمَمَرُّ مُهِمٌّ,lorong penting,deskripsi_sekolah,B3,usulan
+E03-NEW3-237,3,kalimat,الْخَرِيطَةُ قَرِيبَةٌ,peta dekat,deskripsi_sekolah,B3,usulan
+E03-NEW3-238,3,kalimat,الْمَمَرُّ قَرِيبٌ,lorong dekat,deskripsi_sekolah,B3,usulan
+E03-NEW3-239,3,kalimat,الْخَرِيطَةُ بَعِيدَةٌ,peta jauh,deskripsi_sekolah,B3,usulan
+E03-NEW3-240,3,kalimat,الْمَمَرُّ بَعِيدٌ,lorong jauh,deskripsi_sekolah,B3,usulan
+E03-NEW3-241,3,kalimat,النَّافِذَةُ نَظِيفَةٌ,jendela bersih,deskripsi_sekolah,B3,usulan
+E03-NEW3-242,3,kalimat,الْمَبْنَى نَظِيفٌ,gedung bersih,deskripsi_sekolah,B3,usulan
+E03-NEW3-243,3,kalimat,النَّافِذَةُ جَمِيلَةٌ,jendela bagus,deskripsi_sekolah,B3,usulan
+E03-NEW3-244,3,kalimat,الْمَبْنَى جَمِيلٌ,gedung bagus,deskripsi_sekolah,B3,usulan
+E03-NEW3-245,3,kalimat,النَّافِذَةُ جَدِيدَةٌ,jendela baru,deskripsi_sekolah,B3,usulan
+E03-NEW3-246,3,kalimat,الْمَبْنَى جَدِيدٌ,gedung baru,deskripsi_sekolah,B3,usulan
+E03-NEW3-247,3,kalimat,النَّافِذَةُ مُرَتَّبَةٌ,jendela rapi,deskripsi_sekolah,B3,usulan
+E03-NEW3-248,3,kalimat,الْمَبْنَى مُرَتَّبٌ,gedung rapi,deskripsi_sekolah,B3,usulan
+E03-NEW3-249,3,kalimat,النَّافِذَةُ مُفِيدَةٌ,jendela bermanfaat,deskripsi_sekolah,B3,usulan
+E04-NEW3-001,4,kosakata,نَادِي الْقِرَاءَةِ,klub membaca,klub,B3,usulan
+E04-NEW3-002,4,kosakata,نَادِي الْكِتَابَةِ,klub menulis,klub,B3,usulan
+E04-NEW3-003,4,kosakata,نَادِي الْفُنُونِ,klub seni,klub,B3,usulan
+E04-NEW3-004,4,kosakata,نَادِي الرِّيَاضَةِ,klub olahraga,klub,B3,usulan
+E04-NEW3-005,4,kosakata,رِحْلَةٌ,perjalanan atau wisata,kegiatan,B3,usulan
+E04-NEW3-006,4,kosakata,تَنَزُّهٌ,jalan-jalan santai,kegiatan,B3,usulan
+E04-NEW3-007,4,kosakata,تَخْيِيمٌ,berkemah,kegiatan,B3,usulan
+E04-NEW3-008,4,kosakata,تَسَلُّقٌ,mendaki,kegiatan,B3,usulan
+E04-NEW3-009,4,kosakata,تَزَحْلُقٌ,berseluncur,kegiatan,B3,usulan
+E04-NEW3-010,4,kosakata,رَكْضٌ خَفِيفٌ,jogging,olahraga,B3,usulan
+E04-NEW3-011,4,kosakata,تَمْرِينٌ بَدَنِيٌّ,latihan fisik,olahraga,B3,usulan
+E04-NEW3-012,4,kosakata,لِيَاقَةٌ بَدَنِيَّةٌ,kebugaran jasmani,olahraga,B3,usulan
+E04-NEW3-013,4,kosakata,إِحْمَاءٌ,pemanasan,olahraga,B3,usulan
+E04-NEW3-014,4,kosakata,اِسْتِرَاحَةٌ,istirahat,kegiatan,B3,usulan
+E04-NEW3-015,4,kosakata,تَشْجِيعٌ,dukungan atau sorakan,olahraga,B3,usulan
+E04-NEW3-016,4,kosakata,تَعَادُلٌ,hasil seri,olahraga,B3,usulan
+E04-NEW3-017,4,kosakata,فَوْزٌ,kemenangan,olahraga,B3,usulan
+E04-NEW3-018,4,kosakata,خَسَارَةٌ,kekalahan,olahraga,B3,usulan
+E04-NEW3-019,4,kosakata,تَدْرِيبٌ,latihan,kegiatan,B3,usulan
+E04-NEW3-020,4,kosakata,مُدَرِّبٌ,pelatih laki-laki,tokoh,B3,usulan
+E04-NEW3-021,4,kosakata,مُدَرِّبَةٌ,pelatih perempuan,tokoh,B3,usulan
+E04-NEW3-022,4,kosakata,لَاعِبٌ,pemain laki-laki,tokoh,B3,usulan
+E04-NEW3-023,4,kosakata,لَاعِبَةٌ,pemain perempuan,tokoh,B3,usulan
+E04-NEW3-024,4,kosakata,رَسَّامٌ,pelukis laki-laki,tokoh,B3,usulan
+E04-NEW3-025,4,kosakata,رَسَّامَةٌ,pelukis perempuan,tokoh,B3,usulan
+E04-NEW3-026,4,kosakata,فَنَّانٌ,seniman laki-laki,tokoh,B3,usulan
+E04-NEW3-027,4,kosakata,فَنَّانَةٌ,seniman perempuan,tokoh,B3,usulan
+E04-NEW3-028,4,kosakata,رِيشَةٌ,kuas atau pena bulu,alat,B3,usulan
+E04-NEW3-029,4,kosakata,لَوْحَةٌ فَنِّيَّةٌ,lukisan,alat,B3,usulan
+E04-NEW3-030,4,kosakata,قَلَمُ التَّلْوِينِ,pensil warna,alat,B3,usulan
+E04-NEW3-031,4,kosakata,دَفْتَرُ الرَّسْمِ,buku gambar,alat,B3,usulan
+E04-NEW3-032,4,kosakata,خَيْطٌ,benang,alat,B3,usulan
+E04-NEW3-033,4,kosakata,إِبْرَةٌ,jarum,alat,B3,usulan
+E04-NEW3-034,4,kosakata,نَسِيجٌ,kain tenun,alat,B3,usulan
+E04-NEW3-035,4,kosakata,خِيَاطَةٌ,menjahit,kegiatan,B3,usulan
+E04-NEW3-036,4,kosakata,أَشْغَالٌ يَدَوِيَّةٌ,kerajinan tangan,kegiatan,B3,usulan
+E04-NEW3-037,4,kosakata,صُنْعُ الْأَشْيَاءِ,membuat benda-benda,kegiatan,B3,usulan
+E04-NEW3-038,4,kosakata,تَجْمِيعٌ,merakit,kegiatan,B3,usulan
+E04-NEW3-039,4,kosakata,زِينَةٌ,hiasan,kegiatan,B3,usulan
+E04-NEW3-040,4,kosakata,تَصْمِيمٌ,perancangan,kegiatan,B3,usulan
+E04-NEW3-041,4,kosakata,تَجْرِبَةٌ,percobaan,kegiatan,B3,usulan
+E04-NEW3-042,4,kosakata,اِكْتِشَافٌ,penemuan,kegiatan,B3,usulan
+E04-NEW3-043,4,kosakata,تَأَمُّلٌ,merenung,kegiatan,B3,usulan
+E04-NEW3-044,4,kosakata,مُطَالَعَةٌ,membaca atau menelaah,kegiatan,B3,usulan
+E04-NEW3-045,4,kosakata,حِكَايَةٌ,cerita,kegiatan,B3,usulan
+E04-NEW3-046,4,kosakata,مَقَالَةٌ,artikel,kegiatan,B3,usulan
+E04-NEW3-047,4,kosakata,قِصَّةٌ قَصِيرَةٌ,cerita pendek,kegiatan,B3,usulan
+E04-NEW3-048,4,kosakata,رِوَايَةٌ,novel,kegiatan,B3,usulan
+E04-NEW3-049,4,kosakata,مَجَلَّةٌ,majalah,alat,B3,usulan
+E04-NEW3-050,4,kosakata,وَرْشَةُ فَنٍّ,lokakarya seni,kegiatan,B3,usulan
+E04-NEW3-051,4,kalimat,الْقِرَاءَةُ مُمْتِعَةٌ,membaca menyenangkan,sifat_hobi,B3,usulan
+E04-NEW3-052,4,kalimat,الرَّسْمُ مُمْتِعٌ,menggambar menyenangkan,sifat_hobi,B3,usulan
+E04-NEW3-053,4,kalimat,الْقِرَاءَةُ مُفِيدَةٌ,membaca bermanfaat,sifat_hobi,B3,usulan
+E04-NEW3-054,4,kalimat,الرَّسْمُ مُفِيدٌ,menggambar bermanfaat,sifat_hobi,B3,usulan
+E04-NEW3-055,4,kalimat,الْقِرَاءَةُ جَمِيلَةٌ,membaca indah,sifat_hobi,B3,usulan
+E04-NEW3-056,4,kalimat,الرَّسْمُ جَمِيلٌ,menggambar indah,sifat_hobi,B3,usulan
+E04-NEW3-057,4,kalimat,الْقِرَاءَةُ مُهِمَّةٌ,membaca penting,sifat_hobi,B3,usulan
+E04-NEW3-058,4,kalimat,الرَّسْمُ مُهِمٌّ,menggambar penting,sifat_hobi,B3,usulan
+E04-NEW3-059,4,kalimat,الْقِرَاءَةُ سَهْلَةٌ,membaca mudah,sifat_hobi,B3,usulan
+E04-NEW3-060,4,kalimat,الرَّسْمُ سَهْلٌ,menggambar mudah,sifat_hobi,B3,usulan
+E04-NEW3-061,4,kalimat,الْقِرَاءَةُ صَعْبَةٌ,membaca sulit,sifat_hobi,B3,usulan
+E04-NEW3-062,4,kalimat,الرَّسْمُ صَعْبٌ,menggambar sulit,sifat_hobi,B3,usulan
+E04-NEW3-063,4,kalimat,الْقِرَاءَةُ مُفَضَّلَةٌ,membaca disukai,sifat_hobi,B3,usulan
+E04-NEW3-064,4,kalimat,الرَّسْمُ مَشْهُورٌ,menggambar terkenal,sifat_hobi,B3,usulan
+E04-NEW3-065,4,kalimat,الْقِرَاءَةُ مَشْهُورَةٌ,membaca terkenal,sifat_hobi,B3,usulan
+E04-NEW3-066,4,kalimat,الرَّسْمُ جَدِيدٌ,menggambar baru,sifat_hobi,B3,usulan
+E04-NEW3-067,4,kalimat,الْقِرَاءَةُ جَدِيدَةٌ,membaca baru,sifat_hobi,B3,usulan
+E04-NEW3-068,4,kalimat,الرَّسْمُ شَيِّقٌ,menggambar menarik,sifat_hobi,B3,usulan
+E04-NEW3-069,4,kalimat,الْقِرَاءَةُ شَيِّقَةٌ,membaca menarik,sifat_hobi,B3,usulan
+E04-NEW3-070,4,kalimat,الْخَطُّ مُمْتِعٌ,kaligrafi menyenangkan,sifat_hobi,B3,usulan
+E04-NEW3-071,4,kalimat,الْكِتَابَةُ مُمْتِعَةٌ,menulis menyenangkan,sifat_hobi,B3,usulan
+E04-NEW3-072,4,kalimat,الْخَطُّ مُفِيدٌ,kaligrafi bermanfaat,sifat_hobi,B3,usulan
+E04-NEW3-073,4,kalimat,الْكِتَابَةُ مُفِيدَةٌ,menulis bermanfaat,sifat_hobi,B3,usulan
+E04-NEW3-074,4,kalimat,الْخَطُّ جَمِيلٌ,kaligrafi indah,sifat_hobi,B3,usulan
+E04-NEW3-075,4,kalimat,الْكِتَابَةُ جَمِيلَةٌ,menulis indah,sifat_hobi,B3,usulan
+E04-NEW3-076,4,kalimat,الْخَطُّ مُهِمٌّ,kaligrafi penting,sifat_hobi,B3,usulan
+E04-NEW3-077,4,kalimat,الْكِتَابَةُ مُهِمَّةٌ,menulis penting,sifat_hobi,B3,usulan
+E04-NEW3-078,4,kalimat,الْخَطُّ سَهْلٌ,kaligrafi mudah,sifat_hobi,B3,usulan
+E04-NEW3-079,4,kalimat,الْكِتَابَةُ سَهْلَةٌ,menulis mudah,sifat_hobi,B3,usulan
+E04-NEW3-080,4,kalimat,الْخَطُّ صَعْبٌ,kaligrafi sulit,sifat_hobi,B3,usulan
+E04-NEW3-081,4,kalimat,الْكِتَابَةُ صَعْبَةٌ,menulis sulit,sifat_hobi,B3,usulan
+E04-NEW3-082,4,kalimat,الْخَطُّ مَشْهُورٌ,kaligrafi terkenal,sifat_hobi,B3,usulan
+E04-NEW3-083,4,kalimat,الْكِتَابَةُ مُفَضَّلَةٌ,menulis disukai,sifat_hobi,B3,usulan
+E04-NEW3-084,4,kalimat,الْخَطُّ جَدِيدٌ,kaligrafi baru,sifat_hobi,B3,usulan
+E04-NEW3-085,4,kalimat,الْكِتَابَةُ مَشْهُورَةٌ,menulis terkenal,sifat_hobi,B3,usulan
+E04-NEW3-086,4,kalimat,الْخَطُّ شَيِّقٌ,kaligrafi menarik,sifat_hobi,B3,usulan
+E04-NEW3-087,4,kalimat,الْكِتَابَةُ جَدِيدَةٌ,menulis baru,sifat_hobi,B3,usulan
+E04-NEW3-088,4,kalimat,الْفَنُّ مُمْتِعٌ,seni menyenangkan,sifat_hobi,B3,usulan
+E04-NEW3-089,4,kalimat,الْكِتَابَةُ شَيِّقَةٌ,menulis menarik,sifat_hobi,B3,usulan
+E04-NEW3-090,4,kalimat,الْفَنُّ مُفِيدٌ,seni bermanfaat,sifat_hobi,B3,usulan
+E04-NEW3-091,4,kalimat,السِّبَاحَةُ مُمْتِعَةٌ,berenang menyenangkan,sifat_hobi,B3,usulan
+E04-NEW3-092,4,kalimat,الْفَنُّ جَمِيلٌ,seni indah,sifat_hobi,B3,usulan
+E04-NEW3-093,4,kalimat,السِّبَاحَةُ مُفِيدَةٌ,berenang bermanfaat,sifat_hobi,B3,usulan
+E04-NEW3-094,4,kalimat,الْفَنُّ مُهِمٌّ,seni penting,sifat_hobi,B3,usulan
+E04-NEW3-095,4,kalimat,السِّبَاحَةُ جَمِيلَةٌ,berenang indah,sifat_hobi,B3,usulan
+E04-NEW3-096,4,kalimat,الْفَنُّ سَهْلٌ,seni mudah,sifat_hobi,B3,usulan
+E04-NEW3-097,4,kalimat,السِّبَاحَةُ مُهِمَّةٌ,berenang penting,sifat_hobi,B3,usulan
+E04-NEW3-098,4,kalimat,الْفَنُّ صَعْبٌ,seni sulit,sifat_hobi,B3,usulan
+E04-NEW3-099,4,kalimat,السِّبَاحَةُ سَهْلَةٌ,berenang mudah,sifat_hobi,B3,usulan
+E04-NEW3-100,4,kalimat,الْفَنُّ مَشْهُورٌ,seni terkenal,sifat_hobi,B3,usulan
+E04-NEW3-101,4,kalimat,السِّبَاحَةُ صَعْبَةٌ,berenang sulit,sifat_hobi,B3,usulan
+E04-NEW3-102,4,kalimat,الْفَنُّ جَدِيدٌ,seni baru,sifat_hobi,B3,usulan
+E04-NEW3-103,4,kalimat,السِّبَاحَةُ مُفَضَّلَةٌ,berenang disukai,sifat_hobi,B3,usulan
+E04-NEW3-104,4,kalimat,الْفَنُّ شَيِّقٌ,seni menarik,sifat_hobi,B3,usulan
+E04-NEW3-105,4,kalimat,السِّبَاحَةُ مَشْهُورَةٌ,berenang terkenal,sifat_hobi,B3,usulan
+E04-NEW3-106,4,kalimat,التَّصْوِيرُ مُمْتِعٌ,fotografi menyenangkan,sifat_hobi,B3,usulan
+E04-NEW3-107,4,kalimat,السِّبَاحَةُ جَدِيدَةٌ,berenang baru,sifat_hobi,B3,usulan
+E04-NEW3-108,4,kalimat,التَّصْوِيرُ مُفِيدٌ,fotografi bermanfaat,sifat_hobi,B3,usulan
+E04-NEW3-109,4,kalimat,السِّبَاحَةُ شَيِّقَةٌ,berenang menarik,sifat_hobi,B3,usulan
+E04-NEW3-110,4,kalimat,التَّصْوِيرُ جَمِيلٌ,fotografi indah,sifat_hobi,B3,usulan
+E04-NEW3-111,4,kalimat,الرِّيَاضَةُ مُمْتِعَةٌ,olahraga menyenangkan,sifat_hobi,B3,usulan
+E04-NEW3-112,4,kalimat,التَّصْوِيرُ مُهِمٌّ,fotografi penting,sifat_hobi,B3,usulan
+E04-NEW3-113,4,kalimat,الرِّيَاضَةُ مُفِيدَةٌ,olahraga bermanfaat,sifat_hobi,B3,usulan
+E04-NEW3-114,4,kalimat,التَّصْوِيرُ سَهْلٌ,fotografi mudah,sifat_hobi,B3,usulan
+E04-NEW3-115,4,kalimat,الرِّيَاضَةُ جَمِيلَةٌ,olahraga indah,sifat_hobi,B3,usulan
+E04-NEW3-116,4,kalimat,التَّصْوِيرُ صَعْبٌ,fotografi sulit,sifat_hobi,B3,usulan
+E04-NEW3-117,4,kalimat,الرِّيَاضَةُ مُهِمَّةٌ,olahraga penting,sifat_hobi,B3,usulan
+E04-NEW3-118,4,kalimat,التَّصْوِيرُ مَشْهُورٌ,fotografi terkenal,sifat_hobi,B3,usulan
+E04-NEW3-119,4,kalimat,الرِّيَاضَةُ سَهْلَةٌ,olahraga mudah,sifat_hobi,B3,usulan
+E04-NEW3-120,4,kalimat,التَّصْوِيرُ جَدِيدٌ,fotografi baru,sifat_hobi,B3,usulan
+E04-NEW3-121,4,kalimat,الرِّيَاضَةُ صَعْبَةٌ,olahraga sulit,sifat_hobi,B3,usulan
+E04-NEW3-122,4,kalimat,التَّصْوِيرُ شَيِّقٌ,fotografi menarik,sifat_hobi,B3,usulan
+E04-NEW3-123,4,kalimat,الرِّيَاضَةُ مُفَضَّلَةٌ,olahraga disukai,sifat_hobi,B3,usulan
+E04-NEW3-124,4,kalimat,التَّدْرِيبُ مُمْتِعٌ,latihan menyenangkan,sifat_hobi,B3,usulan
+E04-NEW3-125,4,kalimat,الرِّيَاضَةُ مَشْهُورَةٌ,olahraga terkenal,sifat_hobi,B3,usulan
+E04-NEW3-126,4,kalimat,التَّدْرِيبُ مُفِيدٌ,latihan bermanfaat,sifat_hobi,B3,usulan
+E04-NEW3-127,4,kalimat,الرِّيَاضَةُ جَدِيدَةٌ,olahraga baru,sifat_hobi,B3,usulan
+E04-NEW3-128,4,kalimat,التَّدْرِيبُ جَمِيلٌ,latihan indah,sifat_hobi,B3,usulan
+E04-NEW3-129,4,kalimat,الرِّيَاضَةُ شَيِّقَةٌ,olahraga menarik,sifat_hobi,B3,usulan
+E04-NEW3-130,4,kalimat,التَّدْرِيبُ مُهِمٌّ,latihan penting,sifat_hobi,B3,usulan
+E04-NEW3-131,4,kalimat,الْخِيَاطَةُ مُمْتِعَةٌ,menjahit menyenangkan,sifat_hobi,B3,usulan
+E04-NEW3-132,4,kalimat,التَّدْرِيبُ سَهْلٌ,latihan mudah,sifat_hobi,B3,usulan
+E04-NEW3-133,4,kalimat,الْخِيَاطَةُ مُفِيدَةٌ,menjahit bermanfaat,sifat_hobi,B3,usulan
+E04-NEW3-134,4,kalimat,التَّدْرِيبُ صَعْبٌ,latihan sulit,sifat_hobi,B3,usulan
+E04-NEW3-135,4,kalimat,الْخِيَاطَةُ جَمِيلَةٌ,menjahit indah,sifat_hobi,B3,usulan
+E04-NEW3-136,4,kalimat,التَّدْرِيبُ مَشْهُورٌ,latihan terkenal,sifat_hobi,B3,usulan
+E04-NEW3-137,4,kalimat,الْخِيَاطَةُ مُهِمَّةٌ,menjahit penting,sifat_hobi,B3,usulan
+E04-NEW3-138,4,kalimat,التَّدْرِيبُ جَدِيدٌ,latihan baru,sifat_hobi,B3,usulan
+E04-NEW3-139,4,kalimat,الْخِيَاطَةُ سَهْلَةٌ,menjahit mudah,sifat_hobi,B3,usulan
+E04-NEW3-140,4,kalimat,التَّدْرِيبُ شَيِّقٌ,latihan menarik,sifat_hobi,B3,usulan
+E04-NEW3-141,4,kalimat,الْخِيَاطَةُ صَعْبَةٌ,menjahit sulit,sifat_hobi,B3,usulan
+E04-NEW3-142,4,kalimat,الْجَرْيُ مُمْتِعٌ,berlari menyenangkan,sifat_hobi,B3,usulan
+E04-NEW3-143,4,kalimat,الْخِيَاطَةُ مُفَضَّلَةٌ,menjahit disukai,sifat_hobi,B3,usulan
+E04-NEW3-144,4,kalimat,الْجَرْيُ مُفِيدٌ,berlari bermanfaat,sifat_hobi,B3,usulan
+E04-NEW3-145,4,kalimat,الْخِيَاطَةُ مَشْهُورَةٌ,menjahit terkenal,sifat_hobi,B3,usulan
+E04-NEW3-146,4,kalimat,الْجَرْيُ جَمِيلٌ,berlari indah,sifat_hobi,B3,usulan
+E04-NEW3-147,4,kalimat,الْخِيَاطَةُ جَدِيدَةٌ,menjahit baru,sifat_hobi,B3,usulan
+E04-NEW3-148,4,kalimat,الْجَرْيُ مُهِمٌّ,berlari penting,sifat_hobi,B3,usulan
+E04-NEW3-149,4,kalimat,الْخِيَاطَةُ شَيِّقَةٌ,menjahit menarik,sifat_hobi,B3,usulan
+E04-NEW3-150,4,kalimat,الْجَرْيُ سَهْلٌ,berlari mudah,sifat_hobi,B3,usulan
+E04-NEW3-151,4,kalimat,الزِّرَاعَةُ مُمْتِعَةٌ,berkebun menyenangkan,sifat_hobi,B3,usulan
+E04-NEW3-152,4,kalimat,الْجَرْيُ صَعْبٌ,berlari sulit,sifat_hobi,B3,usulan
+E04-NEW3-153,4,kalimat,الزِّرَاعَةُ مُفِيدَةٌ,berkebun bermanfaat,sifat_hobi,B3,usulan
+E04-NEW3-154,4,kalimat,الْجَرْيُ مَشْهُورٌ,berlari terkenal,sifat_hobi,B3,usulan
+E04-NEW3-155,4,kalimat,الزِّرَاعَةُ جَمِيلَةٌ,berkebun indah,sifat_hobi,B3,usulan
+E04-NEW3-156,4,kalimat,الْجَرْيُ جَدِيدٌ,berlari baru,sifat_hobi,B3,usulan
+E04-NEW3-157,4,kalimat,الزِّرَاعَةُ مُهِمَّةٌ,berkebun penting,sifat_hobi,B3,usulan
+E04-NEW3-158,4,kalimat,الْجَرْيُ شَيِّقٌ,berlari menarik,sifat_hobi,B3,usulan
+E04-NEW3-159,4,kalimat,الزِّرَاعَةُ سَهْلَةٌ,berkebun mudah,sifat_hobi,B3,usulan
+E04-NEW3-160,4,kalimat,التَّخْيِيمُ مُمْتِعٌ,berkemah menyenangkan,sifat_hobi,B3,usulan
+E04-NEW3-161,4,kalimat,الزِّرَاعَةُ صَعْبَةٌ,berkebun sulit,sifat_hobi,B3,usulan
+E04-NEW3-162,4,kalimat,التَّخْيِيمُ مُفِيدٌ,berkemah bermanfaat,sifat_hobi,B3,usulan
+E04-NEW3-163,4,kalimat,الزِّرَاعَةُ مُفَضَّلَةٌ,berkebun disukai,sifat_hobi,B3,usulan
+E04-NEW3-164,4,kalimat,التَّخْيِيمُ جَمِيلٌ,berkemah indah,sifat_hobi,B3,usulan
+E04-NEW3-165,4,kalimat,الزِّرَاعَةُ مَشْهُورَةٌ,berkebun terkenal,sifat_hobi,B3,usulan
+E04-NEW3-166,4,kalimat,التَّخْيِيمُ مُهِمٌّ,berkemah penting,sifat_hobi,B3,usulan
+E04-NEW3-167,4,kalimat,الزِّرَاعَةُ جَدِيدَةٌ,berkebun baru,sifat_hobi,B3,usulan
+E04-NEW3-168,4,kalimat,التَّخْيِيمُ سَهْلٌ,berkemah mudah,sifat_hobi,B3,usulan
+E04-NEW3-169,4,kalimat,الزِّرَاعَةُ شَيِّقَةٌ,berkebun menarik,sifat_hobi,B3,usulan
+E04-NEW3-170,4,kalimat,التَّخْيِيمُ صَعْبٌ,berkemah sulit,sifat_hobi,B3,usulan
+E04-NEW3-171,4,kalimat,الْبَرْمَجَةُ مُمْتِعَةٌ,pemrograman menyenangkan,sifat_hobi,B3,usulan
+E04-NEW3-172,4,kalimat,التَّخْيِيمُ مَشْهُورٌ,berkemah terkenal,sifat_hobi,B3,usulan
+E04-NEW3-173,4,kalimat,الْبَرْمَجَةُ مُفِيدَةٌ,pemrograman bermanfaat,sifat_hobi,B3,usulan
+E04-NEW3-174,4,kalimat,التَّخْيِيمُ جَدِيدٌ,berkemah baru,sifat_hobi,B3,usulan
+E04-NEW3-175,4,kalimat,الْبَرْمَجَةُ جَمِيلَةٌ,pemrograman indah,sifat_hobi,B3,usulan
+E04-NEW3-176,4,kalimat,التَّخْيِيمُ شَيِّقٌ,berkemah menarik,sifat_hobi,B3,usulan
+E04-NEW3-177,4,kalimat,الْبَرْمَجَةُ مُهِمَّةٌ,pemrograman penting,sifat_hobi,B3,usulan
+E04-NEW3-178,4,kalimat,الْمَشْيُ مُمْتِعٌ,berjalan menyenangkan,sifat_hobi,B3,usulan
+E04-NEW3-179,4,kalimat,الْبَرْمَجَةُ سَهْلَةٌ,pemrograman mudah,sifat_hobi,B3,usulan
+E04-NEW3-180,4,kalimat,الْمَشْيُ مُفِيدٌ,berjalan bermanfaat,sifat_hobi,B3,usulan
+E04-NEW3-181,4,kalimat,الْبَرْمَجَةُ صَعْبَةٌ,pemrograman sulit,sifat_hobi,B3,usulan
+E04-NEW3-182,4,kalimat,الْمَشْيُ جَمِيلٌ,berjalan indah,sifat_hobi,B3,usulan
+E04-NEW3-183,4,kalimat,الْبَرْمَجَةُ مُفَضَّلَةٌ,pemrograman disukai,sifat_hobi,B3,usulan
+E04-NEW3-184,4,kalimat,الْمَشْيُ مُهِمٌّ,berjalan penting,sifat_hobi,B3,usulan
+E04-NEW3-185,4,kalimat,الْبَرْمَجَةُ مَشْهُورَةٌ,pemrograman terkenal,sifat_hobi,B3,usulan
+E04-NEW3-186,4,kalimat,الْمَشْيُ سَهْلٌ,berjalan mudah,sifat_hobi,B3,usulan
+E04-NEW3-187,4,kalimat,الْبَرْمَجَةُ جَدِيدَةٌ,pemrograman baru,sifat_hobi,B3,usulan
+E04-NEW3-188,4,kalimat,الْمَشْيُ صَعْبٌ,berjalan sulit,sifat_hobi,B3,usulan
+E04-NEW3-189,4,kalimat,الْبَرْمَجَةُ شَيِّقَةٌ,pemrograman menarik,sifat_hobi,B3,usulan
+E04-NEW3-190,4,kalimat,الْمَشْيُ مَشْهُورٌ,berjalan terkenal,sifat_hobi,B3,usulan
+E04-NEW3-191,4,kalimat,الْكُرَةُ مُمْتِعَةٌ,permainan bola menyenangkan,sifat_hobi,B3,usulan
+E04-NEW3-192,4,kalimat,الْمَشْيُ جَدِيدٌ,berjalan baru,sifat_hobi,B3,usulan
+E04-NEW3-193,4,kalimat,الْكُرَةُ مُفِيدَةٌ,permainan bola bermanfaat,sifat_hobi,B3,usulan
+E04-NEW3-194,4,kalimat,الْمَشْيُ شَيِّقٌ,berjalan menarik,sifat_hobi,B3,usulan
+E04-NEW3-195,4,kalimat,الْكُرَةُ جَمِيلَةٌ,permainan bola indah,sifat_hobi,B3,usulan
+E04-NEW3-196,4,kalimat,الْإِبْدَاعُ مُمْتِعٌ,kreativitas menyenangkan,sifat_hobi,B3,usulan
+E04-NEW3-197,4,kalimat,الْكُرَةُ مُهِمَّةٌ,permainan bola penting,sifat_hobi,B3,usulan
+E04-NEW3-198,4,kalimat,الْإِبْدَاعُ مُفِيدٌ,kreativitas bermanfaat,sifat_hobi,B3,usulan
+E04-NEW3-199,4,kalimat,الْكُرَةُ سَهْلَةٌ,permainan bola mudah,sifat_hobi,B3,usulan
+E04-NEW3-200,4,kalimat,الْإِبْدَاعُ جَمِيلٌ,kreativitas indah,sifat_hobi,B3,usulan
+E04-NEW3-201,4,kalimat,الْكُرَةُ صَعْبَةٌ,permainan bola sulit,sifat_hobi,B3,usulan
+E04-NEW3-202,4,kalimat,الْإِبْدَاعُ مُهِمٌّ,kreativitas penting,sifat_hobi,B3,usulan
+E05-NEW3-001,5,kosakata,مُحَاسِبٌ,akuntan laki-laki,profesi,B3,usulan
+E05-NEW3-002,5,kosakata,مُحَاسِبَةٌ,akuntan perempuan,profesi,B3,usulan
+E05-NEW3-003,5,kosakata,مُوَظَّفٌ,pegawai laki-laki,profesi,B3,usulan
+E05-NEW3-004,5,kosakata,مُوَظَّفَةٌ,pegawai perempuan,profesi,B3,usulan
+E05-NEW3-005,5,kosakata,مُدِيرُ الْمَشْرُوعِ,manajer proyek,profesi,B3,usulan
+E05-NEW3-006,5,kosakata,مُدِيرَةُ الْمَشْرُوعِ,manajer proyek perempuan,profesi,B3,usulan
+E05-NEW3-007,5,kosakata,مُتَرْجِمٌ فَوْرِيٌّ,penerjemah lisan simultan laki-laki,profesi,B3,usulan
+E05-NEW3-008,5,kosakata,مُتَرْجِمَةٌ فَوْرِيَّةٌ,penerjemah lisan simultan perempuan,profesi,B3,usulan
+E05-NEW3-009,5,kosakata,مُصَوِّرٌ,fotografer laki-laki,profesi,B3,usulan
+E05-NEW3-010,5,kosakata,مُصَوِّرَةٌ,fotografer perempuan,profesi,B3,usulan
+E05-NEW3-011,5,kosakata,مُصَمِّمٌ,perancang laki-laki,profesi,B3,usulan
+E05-NEW3-012,5,kosakata,مُصَمِّمَةٌ,perancang perempuan,profesi,B3,usulan
+E05-NEW3-013,5,kosakata,مُبَرْمِجٌ,pemrogram laki-laki,profesi,B3,usulan
+E05-NEW3-014,5,kosakata,مُبَرْمِجَةٌ,pemrogram perempuan,profesi,B3,usulan
+E05-NEW3-015,5,kosakata,مُهَنْدِسُ بَرْمَجِيَّاتٍ,insinyur perangkat lunak,profesi,B3,usulan
+E05-NEW3-016,5,kosakata,مُهَنْدِسَةُ بَرْمَجِيَّاتٍ,insinyur perangkat lunak perempuan,profesi,B3,usulan
+E05-NEW3-017,5,kosakata,صَحَفِيٌّ,jurnalis laki-laki,profesi,B3,usulan
+E05-NEW3-018,5,kosakata,صَحَفِيَّةٌ,jurnalis perempuan,profesi,B3,usulan
+E05-NEW3-019,5,kosakata,مُذِيعٌ,penyiar laki-laki,profesi,B3,usulan
+E05-NEW3-020,5,kosakata,مُذِيعَةٌ,penyiar perempuan,profesi,B3,usulan
+E05-NEW3-021,5,kosakata,بَائِعٌ,penjual laki-laki,profesi,B3,usulan
+E05-NEW3-022,5,kosakata,بَائِعَةٌ,penjual perempuan,profesi,B3,usulan
+E05-NEW3-023,5,kosakata,أَمِينُ الْمَكْتَبَةِ,pustakawan laki-laki,profesi,B3,usulan
+E05-NEW3-024,5,kosakata,أَمِينَةُ الْمَكْتَبَةِ,pustakawan perempuan,profesi,B3,usulan
+E05-NEW3-025,5,kosakata,مُسَاعِدٌ,asisten laki-laki,profesi,B3,usulan
+E05-NEW3-026,5,kosakata,مُسَاعِدَةٌ,asisten perempuan,profesi,B3,usulan
+E05-NEW3-027,5,kosakata,مُسْعِفٌ,petugas pertolongan pertama laki-laki,profesi,B3,usulan
+E05-NEW3-028,5,kosakata,مُسْعِفَةٌ,petugas pertolongan pertama perempuan,profesi,B3,usulan
+E05-NEW3-029,5,kosakata,مُرَبٍّ,pendidik laki-laki,profesi,B3,usulan
+E05-NEW3-030,5,kosakata,مُرَبِّيَةٌ,pendidik perempuan,profesi,B3,usulan
+E05-NEW3-031,5,kosakata,مُخْرِجَةٌ,sutradara perempuan,profesi,B3,usulan
+E05-NEW3-032,5,kosakata,بَحَّارٌ,pelaut laki-laki,profesi,B3,usulan
+E05-NEW3-033,5,kosakata,بَحَّارَةٌ,pelaut perempuan,profesi,B3,usulan
+E05-NEW3-034,5,kosakata,خَيَّاطٌ,penjahit laki-laki,profesi,B3,usulan
+E05-NEW3-035,5,kosakata,حَرَّاسٌ,para penjaga,profesi,B3,usulan
+E05-NEW3-036,5,kosakata,مُرَاقِبٌ,pengawas laki-laki,profesi,B3,usulan
+E05-NEW3-037,5,kosakata,مُرَاقِبَةٌ,pengawas perempuan,profesi,B3,usulan
+E05-NEW3-038,5,kosakata,مُرْشِدٌ سِيَاحِيٌّ,pemandu wisata laki-laki,profesi,B3,usulan
+E05-NEW3-039,5,kosakata,مُرْشِدَةٌ سِيَاحِيَّةٌ,pemandu wisata perempuan,profesi,B3,usulan
+E05-NEW3-040,5,kosakata,وَظِيفَةٌ,pekerjaan atau posisi,profesi,B3,usulan
+E05-NEW3-041,5,kosakata,فُرْصَةُ عَمَلٍ,kesempatan kerja,profesi,B3,usulan
+E05-NEW3-042,5,kosakata,مَوْقِعُ الْعَمَلِ,tempat kerja,kerja,B3,usulan
+E05-NEW3-043,5,kosakata,سَاعَاتُ الْعَمَلِ,jam kerja,kerja,B3,usulan
+E05-NEW3-044,5,kosakata,فَرِيقُ الْعَمَلِ,tim kerja,kerja,B3,usulan
+E05-NEW3-045,5,kosakata,أَدَوَاتُ الْعَمَلِ,alat kerja,kerja,B3,usulan
+E05-NEW3-046,5,kosakata,مَلَابِسُ الْعَمَلِ,pakaian kerja,kerja,B3,usulan
+E05-NEW3-047,5,kosakata,مُقَابَلَةُ الْعَمَلِ,wawancara kerja,kerja,B3,usulan
+E05-NEW3-048,5,kosakata,خِبْرَةٌ,pengalaman,kerja,B3,usulan
+E05-NEW3-049,5,kosakata,مَهَارَةٌ,keterampilan,kerja,B3,usulan
+E05-NEW3-050,5,kosakata,خِدْمَةٌ,layanan,kerja,B3,usulan
+E05-NEW3-051,5,kosakata,مَنْتَجٌ,produk,kerja,B3,usulan
+E05-NEW3-052,5,kosakata,مُهِمَّةٌ,tugas,kerja,B3,usulan
+E05-NEW3-053,5,kosakata,رَاتِبٌ,gaji,kerja,B3,usulan
+E05-NEW3-054,5,kosakata,مَكْتَبُ الْعَمَلِ,kantor pekerjaan,kerja,B3,usulan
+E05-NEW3-055,5,kalimat,الطَّبِيبُ مَاهِرٌ,dokter laki-laki terampil,sifat_profesi,B3,usulan
+E05-NEW3-056,5,kalimat,الطَّبِيبَةُ مَاهِرَةٌ,dokter perempuan terampil,sifat_profesi,B3,usulan
+E05-NEW3-057,5,kalimat,الطَّبِيبُ نَشِيطٌ,dokter laki-laki aktif,sifat_profesi,B3,usulan
+E05-NEW3-058,5,kalimat,الطَّبِيبَةُ نَشِيطَةٌ,dokter perempuan aktif,sifat_profesi,B3,usulan
+E05-NEW3-059,5,kalimat,الطَّبِيبُ مُجْتَهِدٌ,dokter laki-laki rajin,sifat_profesi,B3,usulan
+E05-NEW3-060,5,kalimat,الطَّبِيبَةُ مُجْتَهِدَةٌ,dokter perempuan rajin,sifat_profesi,B3,usulan
+E05-NEW3-061,5,kalimat,الطَّبِيبُ أَمِينٌ,dokter laki-laki amanah,sifat_profesi,B3,usulan
+E05-NEW3-062,5,kalimat,الطَّبِيبَةُ أَمِينَةٌ,dokter perempuan amanah,sifat_profesi,B3,usulan
+E05-NEW3-063,5,kalimat,الطَّبِيبُ صَبُورٌ,dokter laki-laki sabar,sifat_profesi,B3,usulan
+E05-NEW3-064,5,kalimat,الطَّبِيبَةُ صَبُورَةٌ,dokter perempuan sabar,sifat_profesi,B3,usulan
+E05-NEW3-065,5,kalimat,الطَّبِيبُ مُتَعَاوِنٌ,dokter laki-laki kooperatif,sifat_profesi,B3,usulan
+E05-NEW3-066,5,kalimat,الطَّبِيبَةُ مُتَعَاوِنَةٌ,dokter perempuan kooperatif,sifat_profesi,B3,usulan
+E05-NEW3-067,5,kalimat,الطَّبِيبُ مُنَظَّمٌ,dokter laki-laki teratur,sifat_profesi,B3,usulan
+E05-NEW3-068,5,kalimat,الطَّبِيبَةُ مُنَظَّمَةٌ,dokter perempuan teratur,sifat_profesi,B3,usulan
+E05-NEW3-069,5,kalimat,الطَّبِيبُ مُبْدِعٌ,dokter laki-laki kreatif,sifat_profesi,B3,usulan
+E05-NEW3-070,5,kalimat,الطَّبِيبَةُ مُبْدِعَةٌ,dokter perempuan kreatif,sifat_profesi,B3,usulan
+E05-NEW3-071,5,kalimat,الطَّبِيبُ مُحْتَرِفٌ,dokter laki-laki profesional,sifat_profesi,B3,usulan
+E05-NEW3-072,5,kalimat,الطَّبِيبَةُ مُحْتَرِفَةٌ,dokter perempuan profesional,sifat_profesi,B3,usulan
+E05-NEW3-073,5,kalimat,الْمُعَلِّمُ مَاهِرٌ,guru laki-laki terampil,sifat_profesi,B3,usulan
+E05-NEW3-074,5,kalimat,الْمُعَلِّمَةُ مَاهِرَةٌ,guru perempuan terampil,sifat_profesi,B3,usulan
+E05-NEW3-075,5,kalimat,الْمُعَلِّمُ نَشِيطٌ,guru laki-laki aktif,sifat_profesi,B3,usulan
+E05-NEW3-076,5,kalimat,الْمُعَلِّمَةُ نَشِيطَةٌ,guru perempuan aktif,sifat_profesi,B3,usulan
+E05-NEW3-077,5,kalimat,الْمُعَلِّمُ مُجْتَهِدٌ,guru laki-laki rajin,sifat_profesi,B3,usulan
+E05-NEW3-078,5,kalimat,الْمُعَلِّمَةُ مُجْتَهِدَةٌ,guru perempuan rajin,sifat_profesi,B3,usulan
+E05-NEW3-079,5,kalimat,الْمُعَلِّمُ أَمِينٌ,guru laki-laki amanah,sifat_profesi,B3,usulan
+E05-NEW3-080,5,kalimat,الْمُعَلِّمَةُ أَمِينَةٌ,guru perempuan amanah,sifat_profesi,B3,usulan
+E05-NEW3-081,5,kalimat,الْمُعَلِّمُ صَبُورٌ,guru laki-laki sabar,sifat_profesi,B3,usulan
+E05-NEW3-082,5,kalimat,الْمُعَلِّمَةُ صَبُورَةٌ,guru perempuan sabar,sifat_profesi,B3,usulan
+E05-NEW3-083,5,kalimat,الْمُعَلِّمُ مُتَعَاوِنٌ,guru laki-laki kooperatif,sifat_profesi,B3,usulan
+E05-NEW3-084,5,kalimat,الْمُعَلِّمَةُ مُتَعَاوِنَةٌ,guru perempuan kooperatif,sifat_profesi,B3,usulan
+E05-NEW3-085,5,kalimat,الْمُعَلِّمُ مُنَظَّمٌ,guru laki-laki teratur,sifat_profesi,B3,usulan
+E05-NEW3-086,5,kalimat,الْمُعَلِّمَةُ مُنَظَّمَةٌ,guru perempuan teratur,sifat_profesi,B3,usulan
+E05-NEW3-087,5,kalimat,الْمُعَلِّمُ مُبْدِعٌ,guru laki-laki kreatif,sifat_profesi,B3,usulan
+E05-NEW3-088,5,kalimat,الْمُعَلِّمَةُ مُبْدِعَةٌ,guru perempuan kreatif,sifat_profesi,B3,usulan
+E05-NEW3-089,5,kalimat,الْمُعَلِّمُ مُحْتَرِفٌ,guru laki-laki profesional,sifat_profesi,B3,usulan
+E05-NEW3-090,5,kalimat,الْمُعَلِّمَةُ مُحْتَرِفَةٌ,guru perempuan profesional,sifat_profesi,B3,usulan
+E05-NEW3-091,5,kalimat,الْمُهَنْدِسُ مَاهِرٌ,insinyur laki-laki terampil,sifat_profesi,B3,usulan
+E05-NEW3-092,5,kalimat,الْمُهَنْدِسَةُ مَاهِرَةٌ,insinyur perempuan terampil,sifat_profesi,B3,usulan
+E05-NEW3-093,5,kalimat,الْمُهَنْدِسُ نَشِيطٌ,insinyur laki-laki aktif,sifat_profesi,B3,usulan
+E05-NEW3-094,5,kalimat,الْمُهَنْدِسَةُ نَشِيطَةٌ,insinyur perempuan aktif,sifat_profesi,B3,usulan
+E05-NEW3-095,5,kalimat,الْمُهَنْدِسُ مُجْتَهِدٌ,insinyur laki-laki rajin,sifat_profesi,B3,usulan
+E05-NEW3-096,5,kalimat,الْمُهَنْدِسَةُ مُجْتَهِدَةٌ,insinyur perempuan rajin,sifat_profesi,B3,usulan
+E05-NEW3-097,5,kalimat,الْمُهَنْدِسُ أَمِينٌ,insinyur laki-laki amanah,sifat_profesi,B3,usulan
+E05-NEW3-098,5,kalimat,الْمُهَنْدِسَةُ أَمِينَةٌ,insinyur perempuan amanah,sifat_profesi,B3,usulan
+E05-NEW3-099,5,kalimat,الْمُهَنْدِسُ صَبُورٌ,insinyur laki-laki sabar,sifat_profesi,B3,usulan
+E05-NEW3-100,5,kalimat,الْمُهَنْدِسَةُ صَبُورَةٌ,insinyur perempuan sabar,sifat_profesi,B3,usulan
+E05-NEW3-101,5,kalimat,الْمُهَنْدِسُ مُتَعَاوِنٌ,insinyur laki-laki kooperatif,sifat_profesi,B3,usulan
+E05-NEW3-102,5,kalimat,الْمُهَنْدِسَةُ مُتَعَاوِنَةٌ,insinyur perempuan kooperatif,sifat_profesi,B3,usulan
+E05-NEW3-103,5,kalimat,الْمُهَنْدِسُ مُنَظَّمٌ,insinyur laki-laki teratur,sifat_profesi,B3,usulan
+E05-NEW3-104,5,kalimat,الْمُهَنْدِسَةُ مُنَظَّمَةٌ,insinyur perempuan teratur,sifat_profesi,B3,usulan
+E05-NEW3-105,5,kalimat,الْمُهَنْدِسُ مُبْدِعٌ,insinyur laki-laki kreatif,sifat_profesi,B3,usulan
+E05-NEW3-106,5,kalimat,الْمُهَنْدِسَةُ مُبْدِعَةٌ,insinyur perempuan kreatif,sifat_profesi,B3,usulan
+E05-NEW3-107,5,kalimat,الْمُهَنْدِسُ مُحْتَرِفٌ,insinyur laki-laki profesional,sifat_profesi,B3,usulan
+E05-NEW3-108,5,kalimat,الْمُهَنْدِسَةُ مُحْتَرِفَةٌ,insinyur perempuan profesional,sifat_profesi,B3,usulan
+E05-NEW3-109,5,kalimat,الْمُبَرْمِجُ مَاهِرٌ,pemrogram laki-laki terampil,sifat_profesi,B3,usulan
+E05-NEW3-110,5,kalimat,الْمُبَرْمِجَةُ مَاهِرَةٌ,pemrogram perempuan terampil,sifat_profesi,B3,usulan
+E05-NEW3-111,5,kalimat,الْمُبَرْمِجُ نَشِيطٌ,pemrogram laki-laki aktif,sifat_profesi,B3,usulan
+E05-NEW3-112,5,kalimat,الْمُبَرْمِجَةُ نَشِيطَةٌ,pemrogram perempuan aktif,sifat_profesi,B3,usulan
+E05-NEW3-113,5,kalimat,الْمُبَرْمِجُ مُجْتَهِدٌ,pemrogram laki-laki rajin,sifat_profesi,B3,usulan
+E05-NEW3-114,5,kalimat,الْمُبَرْمِجَةُ مُجْتَهِدَةٌ,pemrogram perempuan rajin,sifat_profesi,B3,usulan
+E05-NEW3-115,5,kalimat,الْمُبَرْمِجُ أَمِينٌ,pemrogram laki-laki amanah,sifat_profesi,B3,usulan
+E05-NEW3-116,5,kalimat,الْمُبَرْمِجَةُ أَمِينَةٌ,pemrogram perempuan amanah,sifat_profesi,B3,usulan
+E05-NEW3-117,5,kalimat,الْمُبَرْمِجُ صَبُورٌ,pemrogram laki-laki sabar,sifat_profesi,B3,usulan
+E05-NEW3-118,5,kalimat,الْمُبَرْمِجَةُ صَبُورَةٌ,pemrogram perempuan sabar,sifat_profesi,B3,usulan
+E05-NEW3-119,5,kalimat,الْمُبَرْمِجُ مُتَعَاوِنٌ,pemrogram laki-laki kooperatif,sifat_profesi,B3,usulan
+E05-NEW3-120,5,kalimat,الْمُبَرْمِجَةُ مُتَعَاوِنَةٌ,pemrogram perempuan kooperatif,sifat_profesi,B3,usulan
+E05-NEW3-121,5,kalimat,الْمُبَرْمِجُ مُنَظَّمٌ,pemrogram laki-laki teratur,sifat_profesi,B3,usulan
+E05-NEW3-122,5,kalimat,الْمُبَرْمِجَةُ مُنَظَّمَةٌ,pemrogram perempuan teratur,sifat_profesi,B3,usulan
+E05-NEW3-123,5,kalimat,الْمُبَرْمِجُ مُبْدِعٌ,pemrogram laki-laki kreatif,sifat_profesi,B3,usulan
+E05-NEW3-124,5,kalimat,الْمُبَرْمِجَةُ مُبْدِعَةٌ,pemrogram perempuan kreatif,sifat_profesi,B3,usulan
+E05-NEW3-125,5,kalimat,الْمُبَرْمِجُ مُحْتَرِفٌ,pemrogram laki-laki profesional,sifat_profesi,B3,usulan
+E05-NEW3-126,5,kalimat,الْمُبَرْمِجَةُ مُحْتَرِفَةٌ,pemrogram perempuan profesional,sifat_profesi,B3,usulan
+E05-NEW3-127,5,kalimat,الْمُحَاسِبُ مَاهِرٌ,akuntan laki-laki terampil,sifat_profesi,B3,usulan
+E05-NEW3-128,5,kalimat,الْمُحَاسِبَةُ مَاهِرَةٌ,akuntan perempuan terampil,sifat_profesi,B3,usulan
+E05-NEW3-129,5,kalimat,الْمُحَاسِبُ نَشِيطٌ,akuntan laki-laki aktif,sifat_profesi,B3,usulan
+E05-NEW3-130,5,kalimat,الْمُحَاسِبَةُ نَشِيطَةٌ,akuntan perempuan aktif,sifat_profesi,B3,usulan
+E05-NEW3-131,5,kalimat,الْمُحَاسِبُ مُجْتَهِدٌ,akuntan laki-laki rajin,sifat_profesi,B3,usulan
+E05-NEW3-132,5,kalimat,الْمُحَاسِبَةُ مُجْتَهِدَةٌ,akuntan perempuan rajin,sifat_profesi,B3,usulan
+E05-NEW3-133,5,kalimat,الْمُحَاسِبُ أَمِينٌ,akuntan laki-laki amanah,sifat_profesi,B3,usulan
+E05-NEW3-134,5,kalimat,الْمُحَاسِبَةُ أَمِينَةٌ,akuntan perempuan amanah,sifat_profesi,B3,usulan
+E05-NEW3-135,5,kalimat,الْمُحَاسِبُ صَبُورٌ,akuntan laki-laki sabar,sifat_profesi,B3,usulan
+E05-NEW3-136,5,kalimat,الْمُحَاسِبَةُ صَبُورَةٌ,akuntan perempuan sabar,sifat_profesi,B3,usulan
+E05-NEW3-137,5,kalimat,الْمُحَاسِبُ مُتَعَاوِنٌ,akuntan laki-laki kooperatif,sifat_profesi,B3,usulan
+E05-NEW3-138,5,kalimat,الْمُحَاسِبَةُ مُتَعَاوِنَةٌ,akuntan perempuan kooperatif,sifat_profesi,B3,usulan
+E05-NEW3-139,5,kalimat,الْمُحَاسِبُ مُنَظَّمٌ,akuntan laki-laki teratur,sifat_profesi,B3,usulan
+E05-NEW3-140,5,kalimat,الْمُحَاسِبَةُ مُنَظَّمَةٌ,akuntan perempuan teratur,sifat_profesi,B3,usulan
+E05-NEW3-141,5,kalimat,الْمُحَاسِبُ مُبْدِعٌ,akuntan laki-laki kreatif,sifat_profesi,B3,usulan
+E05-NEW3-142,5,kalimat,الْمُحَاسِبَةُ مُبْدِعَةٌ,akuntan perempuan kreatif,sifat_profesi,B3,usulan
+E05-NEW3-143,5,kalimat,الْمُحَاسِبُ مُحْتَرِفٌ,akuntan laki-laki profesional,sifat_profesi,B3,usulan
+E05-NEW3-144,5,kalimat,الْمُحَاسِبَةُ مُحْتَرِفَةٌ,akuntan perempuan profesional,sifat_profesi,B3,usulan
+E05-NEW3-145,5,kalimat,الصَّحَفِيُّ مَاهِرٌ,jurnalis laki-laki terampil,sifat_profesi,B3,usulan
+E05-NEW3-146,5,kalimat,الصَّحَفِيَّةُ مَاهِرَةٌ,jurnalis perempuan terampil,sifat_profesi,B3,usulan
+E05-NEW3-147,5,kalimat,الصَّحَفِيُّ نَشِيطٌ,jurnalis laki-laki aktif,sifat_profesi,B3,usulan
+E05-NEW3-148,5,kalimat,الصَّحَفِيَّةُ نَشِيطَةٌ,jurnalis perempuan aktif,sifat_profesi,B3,usulan
+E05-NEW3-149,5,kalimat,الصَّحَفِيُّ مُجْتَهِدٌ,jurnalis laki-laki rajin,sifat_profesi,B3,usulan
+E05-NEW3-150,5,kalimat,الصَّحَفِيَّةُ مُجْتَهِدَةٌ,jurnalis perempuan rajin,sifat_profesi,B3,usulan
+E05-NEW3-151,5,kalimat,الصَّحَفِيُّ أَمِينٌ,jurnalis laki-laki amanah,sifat_profesi,B3,usulan
+E05-NEW3-152,5,kalimat,الصَّحَفِيَّةُ أَمِينَةٌ,jurnalis perempuan amanah,sifat_profesi,B3,usulan
+E05-NEW3-153,5,kalimat,الصَّحَفِيُّ صَبُورٌ,jurnalis laki-laki sabar,sifat_profesi,B3,usulan
+E05-NEW3-154,5,kalimat,الصَّحَفِيَّةُ صَبُورَةٌ,jurnalis perempuan sabar,sifat_profesi,B3,usulan
+E05-NEW3-155,5,kalimat,الصَّحَفِيُّ مُتَعَاوِنٌ,jurnalis laki-laki kooperatif,sifat_profesi,B3,usulan
+E05-NEW3-156,5,kalimat,الصَّحَفِيَّةُ مُتَعَاوِنَةٌ,jurnalis perempuan kooperatif,sifat_profesi,B3,usulan
+E05-NEW3-157,5,kalimat,الصَّحَفِيُّ مُنَظَّمٌ,jurnalis laki-laki teratur,sifat_profesi,B3,usulan
+E05-NEW3-158,5,kalimat,الصَّحَفِيَّةُ مُنَظَّمَةٌ,jurnalis perempuan teratur,sifat_profesi,B3,usulan
+E05-NEW3-159,5,kalimat,الصَّحَفِيُّ مُبْدِعٌ,jurnalis laki-laki kreatif,sifat_profesi,B3,usulan
+E05-NEW3-160,5,kalimat,الصَّحَفِيَّةُ مُبْدِعَةٌ,jurnalis perempuan kreatif,sifat_profesi,B3,usulan
+E05-NEW3-161,5,kalimat,الصَّحَفِيُّ مُحْتَرِفٌ,jurnalis laki-laki profesional,sifat_profesi,B3,usulan
+E05-NEW3-162,5,kalimat,الصَّحَفِيَّةُ مُحْتَرِفَةٌ,jurnalis perempuan profesional,sifat_profesi,B3,usulan
+E05-NEW3-163,5,kalimat,الْمُتَرْجِمُ مَاهِرٌ,penerjemah laki-laki terampil,sifat_profesi,B3,usulan
+E05-NEW3-164,5,kalimat,الْمُتَرْجِمَةُ مَاهِرَةٌ,penerjemah perempuan terampil,sifat_profesi,B3,usulan
+E05-NEW3-165,5,kalimat,الْمُتَرْجِمُ نَشِيطٌ,penerjemah laki-laki aktif,sifat_profesi,B3,usulan
+E05-NEW3-166,5,kalimat,الْمُتَرْجِمَةُ نَشِيطَةٌ,penerjemah perempuan aktif,sifat_profesi,B3,usulan
+E05-NEW3-167,5,kalimat,الْمُتَرْجِمُ مُجْتَهِدٌ,penerjemah laki-laki rajin,sifat_profesi,B3,usulan
+E05-NEW3-168,5,kalimat,الْمُتَرْجِمَةُ مُجْتَهِدَةٌ,penerjemah perempuan rajin,sifat_profesi,B3,usulan
+E05-NEW3-169,5,kalimat,الْمُتَرْجِمُ أَمِينٌ,penerjemah laki-laki amanah,sifat_profesi,B3,usulan
+E05-NEW3-170,5,kalimat,الْمُتَرْجِمَةُ أَمِينَةٌ,penerjemah perempuan amanah,sifat_profesi,B3,usulan
+E05-NEW3-171,5,kalimat,الْمُتَرْجِمُ صَبُورٌ,penerjemah laki-laki sabar,sifat_profesi,B3,usulan
+E05-NEW3-172,5,kalimat,الْمُتَرْجِمَةُ صَبُورَةٌ,penerjemah perempuan sabar,sifat_profesi,B3,usulan
+E05-NEW3-173,5,kalimat,الْمُتَرْجِمُ مُتَعَاوِنٌ,penerjemah laki-laki kooperatif,sifat_profesi,B3,usulan
+E05-NEW3-174,5,kalimat,الْمُتَرْجِمَةُ مُتَعَاوِنَةٌ,penerjemah perempuan kooperatif,sifat_profesi,B3,usulan
+E05-NEW3-175,5,kalimat,الْمُتَرْجِمُ مُنَظَّمٌ,penerjemah laki-laki teratur,sifat_profesi,B3,usulan
+E05-NEW3-176,5,kalimat,الْمُتَرْجِمَةُ مُنَظَّمَةٌ,penerjemah perempuan teratur,sifat_profesi,B3,usulan
+E05-NEW3-177,5,kalimat,الْمُتَرْجِمُ مُبْدِعٌ,penerjemah laki-laki kreatif,sifat_profesi,B3,usulan
+E05-NEW3-178,5,kalimat,الْمُتَرْجِمَةُ مُبْدِعَةٌ,penerjemah perempuan kreatif,sifat_profesi,B3,usulan
+E05-NEW3-179,5,kalimat,الْمُتَرْجِمُ مُحْتَرِفٌ,penerjemah laki-laki profesional,sifat_profesi,B3,usulan
+E05-NEW3-180,5,kalimat,الْمُتَرْجِمَةُ مُحْتَرِفَةٌ,penerjemah perempuan profesional,sifat_profesi,B3,usulan
+E05-NEW3-181,5,kalimat,الْبَائِعُ مَاهِرٌ,penjual laki-laki terampil,sifat_profesi,B3,usulan
+E05-NEW3-182,5,kalimat,الْبَائِعَةُ مَاهِرَةٌ,penjual perempuan terampil,sifat_profesi,B3,usulan
+E05-NEW3-183,5,kalimat,الْبَائِعُ نَشِيطٌ,penjual laki-laki aktif,sifat_profesi,B3,usulan
+E05-NEW3-184,5,kalimat,الْبَائِعَةُ نَشِيطَةٌ,penjual perempuan aktif,sifat_profesi,B3,usulan
+E05-NEW3-185,5,kalimat,الْبَائِعُ مُجْتَهِدٌ,penjual laki-laki rajin,sifat_profesi,B3,usulan
+E05-NEW3-186,5,kalimat,الْبَائِعَةُ مُجْتَهِدَةٌ,penjual perempuan rajin,sifat_profesi,B3,usulan
+E05-NEW3-187,5,kalimat,الْبَائِعُ أَمِينٌ,penjual laki-laki amanah,sifat_profesi,B3,usulan
+E05-NEW3-188,5,kalimat,الْبَائِعَةُ أَمِينَةٌ,penjual perempuan amanah,sifat_profesi,B3,usulan
+E05-NEW3-189,5,kalimat,الْبَائِعُ صَبُورٌ,penjual laki-laki sabar,sifat_profesi,B3,usulan
+E05-NEW3-190,5,kalimat,الْبَائِعَةُ صَبُورَةٌ,penjual perempuan sabar,sifat_profesi,B3,usulan
+E05-NEW3-191,5,kalimat,الْبَائِعُ مُتَعَاوِنٌ,penjual laki-laki kooperatif,sifat_profesi,B3,usulan
+E05-NEW3-192,5,kalimat,الْبَائِعَةُ مُتَعَاوِنَةٌ,penjual perempuan kooperatif,sifat_profesi,B3,usulan
+E05-NEW3-193,5,kalimat,الْبَائِعُ مُنَظَّمٌ,penjual laki-laki teratur,sifat_profesi,B3,usulan
+E05-NEW3-194,5,kalimat,الْبَائِعَةُ مُنَظَّمَةٌ,penjual perempuan teratur,sifat_profesi,B3,usulan
+E05-NEW3-195,5,kalimat,الْبَائِعُ مُبْدِعٌ,penjual laki-laki kreatif,sifat_profesi,B3,usulan
+E05-NEW3-196,5,kalimat,الْبَائِعَةُ مُبْدِعَةٌ,penjual perempuan kreatif,sifat_profesi,B3,usulan
+E05-NEW3-197,5,kalimat,الْبَائِعُ مُحْتَرِفٌ,penjual laki-laki profesional,sifat_profesi,B3,usulan
+E05-NEW3-198,5,kalimat,الْبَائِعَةُ مُحْتَرِفَةٌ,penjual perempuan profesional,sifat_profesi,B3,usulan
+E06-NEW3-001,6,kosakata,مَوْعِدُ الِاسْتِيقَاظِ,waktu bangun tidur,jadwal,B3,usulan
+E06-NEW3-002,6,kosakata,مَوْعِدُ النَّوْمِ,waktu tidur,jadwal,B3,usulan
+E06-NEW3-003,6,kosakata,وَقْتُ الْفُطُورِ,waktu sarapan,jadwal,B3,usulan
+E06-NEW3-004,6,kosakata,وَقْتُ الْغَدَاءِ,waktu makan siang,jadwal,B3,usulan
+E06-NEW3-005,6,kosakata,وَقْتُ الْعَشَاءِ,waktu makan malam,jadwal,B3,usulan
+E06-NEW3-006,6,kosakata,مُدَّةٌ زَمَنِيَّةٌ,durasi waktu,jadwal,B3,usulan
+E06-NEW3-007,6,kosakata,دَقِيقَةٌ وَاحِدَةٌ,satu menit,waktu,B3,usulan
+E06-NEW3-008,6,kosakata,رُبْعُ سَاعَةٍ,seperempat jam,waktu,B3,usulan
+E06-NEW3-009,6,kosakata,سَاعَةٌ كَامِلَةٌ,satu jam penuh,waktu,B3,usulan
+E06-NEW3-010,6,kosakata,بِدَايَةُ الْيَوْمِ,awal hari,waktu,B3,usulan
+E06-NEW3-011,6,kosakata,نِهَايَةُ الْيَوْمِ,akhir hari,waktu,B3,usulan
+E06-NEW3-012,6,kosakata,مُنْتَصَفُ النَّهَارِ,tengah hari,waktu,B3,usulan
+E06-NEW3-013,6,kosakata,وَقْتُ الْفَرَاغِ,waktu luang,waktu,B3,usulan
+E06-NEW3-014,6,kosakata,الْمُذَاكَرَةُ الْيَوْمِيَّةُ,belajar ulang setiap hari,kegiatan,B3,usulan
+E06-NEW3-015,6,kosakata,الْقِرَاءَةُ الصَّبَاحِيَّةُ,membaca pada pagi hari,kegiatan,B3,usulan
+E06-NEW3-016,6,kosakata,الْقِرَاءَةُ الْمَسَائِيَّةُ,membaca pada malam hari,kegiatan,B3,usulan
+E06-NEW3-017,6,kosakata,الْمُرَاجَعَةُ الْمُنْتَظِمَةُ,pengulangan teratur,kegiatan,B3,usulan
+E06-NEW3-018,6,kosakata,إِعْدَادُ الْفُطُورِ,menyiapkan sarapan,kegiatan,B3,usulan
+E06-NEW3-019,6,kosakata,تَرْتِيبُ الْمَكْتَبِ,merapikan meja,kegiatan,B3,usulan
+E06-NEW3-020,6,kosakata,تَنْظِيفُ الْحَقِيبَةِ,membersihkan tas,kegiatan,B3,usulan
+E06-NEW3-021,6,kosakata,إِطْفَاءُ الْمِصْبَاحِ,mematikan lampu,kegiatan,B3,usulan
+E06-NEW3-022,6,kosakata,تَشْغِيلُ الْمِصْبَاحِ,menyalakan lampu,kegiatan,B3,usulan
+E06-NEW3-023,6,kosakata,رَكُوبُ الْحَافِلَةِ,naik bus,kegiatan,B3,usulan
+E06-NEW3-024,6,kosakata,الْمُشَارَكَةُ فِي الدَّرْسِ,berpartisipasi dalam pelajaran,kegiatan,B3,usulan
+E06-NEW3-025,6,kosakata,الِاسْتِعْدَادُ لِلِامْتِحَانِ,mempersiapkan ujian,kegiatan,B3,usulan
+E06-NEW3-026,6,kosakata,مُتَابَعَةُ الْجَدْوَلِ,mengikuti jadwal,kegiatan,B3,usulan
+E06-NEW3-027,6,kosakata,كِتَابَةُ الْمُلَاحَظَاتِ,menulis catatan,kegiatan,B3,usulan
+E06-NEW3-028,6,kosakata,مُرَاجَعَةُ الْمَفْرَدَاتِ,mengulang kosakata,kegiatan,B3,usulan
+E06-NEW3-029,6,kosakata,قَائِمَةُ الْأَعْمَالِ,daftar kegiatan,jadwal,B3,usulan
+E06-NEW3-030,6,kosakata,قَائِمَةُ الْوَاجِبَاتِ,daftar tugas,jadwal,B3,usulan
+E06-NEW3-031,6,kosakata,الْوَاجِبُ الْأَوَّلُ,tugas pertama,jadwal,B3,usulan
+E06-NEW3-032,6,kosakata,الْوَاجِبُ الثَّانِي,tugas kedua,jadwal,B3,usulan
+E06-NEW3-033,6,kosakata,تَخْطِيطٌ,perencanaan,jadwal,B3,usulan
+E06-NEW3-034,6,kosakata,تَنْظِيمٌ,pengaturan,jadwal,B3,usulan
+E06-NEW3-035,6,kosakata,اِنْتِظَامٌ,keteraturan,nilai,B3,usulan
+E06-NEW3-036,6,kosakata,اِجْتِهَادٌ,kesungguhan,nilai,B3,usulan
+E06-NEW3-037,6,kosakata,رَاحَةٌ,istirahat,kegiatan,B3,usulan
+E06-NEW3-038,6,kosakata,صِحَّةٌ,kesehatan,nilai,B3,usulan
+E06-NEW3-039,6,kosakata,نَظَافَةٌ,kebersihan,nilai,B3,usulan
+E06-NEW3-040,6,kosakata,تَغْذِيَةٌ,asupan gizi,kegiatan,B3,usulan
+E06-NEW3-041,6,kosakata,وَجْبَةٌ خَفِيفَةٌ,camilan,makanan,B3,usulan
+E06-NEW3-042,6,kosakata,مَشْرُوبٌ سَاخِنٌ,minuman panas,makanan,B3,usulan
+E06-NEW3-043,6,kosakata,مَشْرُوبٌ بَارِدٌ,minuman dingin,makanan,B3,usulan
+E06-NEW3-044,6,kosakata,مَاءٌ نَقِيٌّ,air bersih atau murni,makanan,B3,usulan
+E06-NEW3-045,6,kosakata,خُبْزٌ طَازَجٌ,roti segar,makanan,B3,usulan
+E06-NEW3-046,6,kosakata,وَجْبَةٌ صِحِّيَّةٌ,makanan sehat,makanan,B3,usulan
+E06-NEW3-047,6,kosakata,زِيٌّ مَدْرَسِيٌّ,seragam sekolah,pakaian,B3,usulan
+E06-NEW3-048,6,kosakata,حِذَاءٌ رِيَاضِيٌّ,sepatu olahraga,pakaian,B3,usulan
+E06-NEW3-049,6,kosakata,جَوْرَبٌ,kaus kaki,pakaian,B3,usulan
+E06-NEW3-050,6,kosakata,مِعْطَفٌ,mantel,pakaian,B3,usulan
+E06-NEW3-051,6,kosakata,مِظَلَّةٌ,payung,pakaian,B3,usulan
+E06-NEW3-052,6,kosakata,مَحَطَّةُ الْحَافِلَةِ,halte bus,tempat,B3,usulan
+E06-NEW3-053,6,kalimat,أَسْتَيْقِظُ فِي الصَّبَاحِ,saya bangun pada pagi hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-054,6,kalimat,أَسْتَيْقِظُ يَوْمَ الْجُمُعَةِ,saya bangun pada hari Jumat,rutinitas_kontekstual,B3,usulan
+E06-NEW3-055,6,kalimat,أَسْتَيْقِظُ كُلَّ يَوْمٍ,saya bangun setiap hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-056,6,kalimat,أَسْتَيْقِظُ فِي وَقْتِ الْفَرَاغِ,saya bangun pada waktu luang,rutinitas_kontekstual,B3,usulan
+E06-NEW3-057,6,kalimat,أَسْتَيْقِظُ فِي الْعُطْلَةِ,saya bangun pada hari libur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-058,6,kalimat,أَغْسِلُ وَجْهِي فِي الصَّبَاحِ,saya mencuci muka pada pagi hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-059,6,kalimat,أَغْسِلُ وَجْهِي فِي الْمَسَاءِ,saya mencuci muka pada sore atau malam hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-060,6,kalimat,أَغْسِلُ وَجْهِي يَوْمَ الْجُمُعَةِ,saya mencuci muka pada hari Jumat,rutinitas_kontekstual,B3,usulan
+E06-NEW3-061,6,kalimat,أَغْسِلُ وَجْهِي كُلَّ يَوْمٍ,saya mencuci muka setiap hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-062,6,kalimat,أَغْسِلُ وَجْهِي فِي وَقْتِ الْفَرَاغِ,saya mencuci muka pada waktu luang,rutinitas_kontekstual,B3,usulan
+E06-NEW3-063,6,kalimat,أَغْسِلُ وَجْهِي بَعْدَ الدَّرْسِ,saya mencuci muka setelah pelajaran,rutinitas_kontekstual,B3,usulan
+E06-NEW3-064,6,kalimat,أَغْسِلُ وَجْهِي قَبْلَ النَّوْمِ,saya mencuci muka sebelum tidur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-065,6,kalimat,أَغْسِلُ وَجْهِي فِي الْعُطْلَةِ,saya mencuci muka pada hari libur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-066,6,kalimat,أُرَتِّبُ فِرَاشِي فِي الصَّبَاحِ,saya merapikan tempat tidur pada pagi hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-067,6,kalimat,أُرَتِّبُ فِرَاشِي فِي الْمَسَاءِ,saya merapikan tempat tidur pada sore atau malam hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-068,6,kalimat,أُرَتِّبُ فِرَاشِي يَوْمَ الْجُمُعَةِ,saya merapikan tempat tidur pada hari Jumat,rutinitas_kontekstual,B3,usulan
+E06-NEW3-069,6,kalimat,أُرَتِّبُ فِرَاشِي كُلَّ يَوْمٍ,saya merapikan tempat tidur setiap hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-070,6,kalimat,أُرَتِّبُ فِرَاشِي فِي وَقْتِ الْفَرَاغِ,saya merapikan tempat tidur pada waktu luang,rutinitas_kontekstual,B3,usulan
+E06-NEW3-071,6,kalimat,أُرَتِّبُ فِرَاشِي بَعْدَ الدَّرْسِ,saya merapikan tempat tidur setelah pelajaran,rutinitas_kontekstual,B3,usulan
+E06-NEW3-072,6,kalimat,أُرَتِّبُ فِرَاشِي قَبْلَ النَّوْمِ,saya merapikan tempat tidur sebelum tidur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-073,6,kalimat,أُرَتِّبُ فِرَاشِي فِي الْعُطْلَةِ,saya merapikan tempat tidur pada hari libur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-074,6,kalimat,أُصَلِّي فِي الصَّبَاحِ,saya salat pada pagi hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-075,6,kalimat,أُصَلِّي فِي الْمَسَاءِ,saya salat pada sore atau malam hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-076,6,kalimat,أُصَلِّي يَوْمَ الْجُمُعَةِ,saya salat pada hari Jumat,rutinitas_kontekstual,B3,usulan
+E06-NEW3-077,6,kalimat,أُصَلِّي كُلَّ يَوْمٍ,saya salat setiap hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-078,6,kalimat,أُصَلِّي بَعْدَ الدَّرْسِ,saya salat setelah pelajaran,rutinitas_kontekstual,B3,usulan
+E06-NEW3-079,6,kalimat,أُصَلِّي قَبْلَ النَّوْمِ,saya salat sebelum tidur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-080,6,kalimat,أُصَلِّي فِي الْعُطْلَةِ,saya salat pada hari libur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-081,6,kalimat,أَقْرَأُ الْكِتَابَ فِي الصَّبَاحِ,saya membaca buku pada pagi hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-082,6,kalimat,أَقْرَأُ الْكِتَابَ فِي الْمَسَاءِ,saya membaca buku pada sore atau malam hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-083,6,kalimat,أَقْرَأُ الْكِتَابَ يَوْمَ الْجُمُعَةِ,saya membaca buku pada hari Jumat,rutinitas_kontekstual,B3,usulan
+E06-NEW3-084,6,kalimat,أَقْرَأُ الْكِتَابَ كُلَّ يَوْمٍ,saya membaca buku setiap hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-085,6,kalimat,أَقْرَأُ الْكِتَابَ فِي وَقْتِ الْفَرَاغِ,saya membaca buku pada waktu luang,rutinitas_kontekstual,B3,usulan
+E06-NEW3-086,6,kalimat,أَقْرَأُ الْكِتَابَ بَعْدَ الدَّرْسِ,saya membaca buku setelah pelajaran,rutinitas_kontekstual,B3,usulan
+E06-NEW3-087,6,kalimat,أَقْرَأُ الْكِتَابَ قَبْلَ النَّوْمِ,saya membaca buku sebelum tidur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-088,6,kalimat,أَقْرَأُ الْكِتَابَ فِي الْعُطْلَةِ,saya membaca buku pada hari libur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-089,6,kalimat,أُرَاجِعُ الدَّرْسَ فِي الصَّبَاحِ,saya mengulang pelajaran pada pagi hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-090,6,kalimat,أُرَاجِعُ الدَّرْسَ فِي الْمَسَاءِ,saya mengulang pelajaran pada sore atau malam hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-091,6,kalimat,أُرَاجِعُ الدَّرْسَ يَوْمَ الْجُمُعَةِ,saya mengulang pelajaran pada hari Jumat,rutinitas_kontekstual,B3,usulan
+E06-NEW3-092,6,kalimat,أُرَاجِعُ الدَّرْسَ كُلَّ يَوْمٍ,saya mengulang pelajaran setiap hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-093,6,kalimat,أُرَاجِعُ الدَّرْسَ فِي وَقْتِ الْفَرَاغِ,saya mengulang pelajaran pada waktu luang,rutinitas_kontekstual,B3,usulan
+E06-NEW3-094,6,kalimat,أُرَاجِعُ الدَّرْسَ بَعْدَ الدَّرْسِ,saya mengulang pelajaran setelah pelajaran,rutinitas_kontekstual,B3,usulan
+E06-NEW3-095,6,kalimat,أُرَاجِعُ الدَّرْسَ قَبْلَ النَّوْمِ,saya mengulang pelajaran sebelum tidur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-096,6,kalimat,أُرَاجِعُ الدَّرْسَ فِي الْعُطْلَةِ,saya mengulang pelajaran pada hari libur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-097,6,kalimat,أَكْتُبُ الْوَاجِبَ فِي الصَّبَاحِ,saya mengerjakan tugas tertulis pada pagi hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-098,6,kalimat,أَكْتُبُ الْوَاجِبَ فِي الْمَسَاءِ,saya mengerjakan tugas tertulis pada sore atau malam hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-099,6,kalimat,أَكْتُبُ الْوَاجِبَ يَوْمَ الْجُمُعَةِ,saya mengerjakan tugas tertulis pada hari Jumat,rutinitas_kontekstual,B3,usulan
+E06-NEW3-100,6,kalimat,أَكْتُبُ الْوَاجِبَ كُلَّ يَوْمٍ,saya mengerjakan tugas tertulis setiap hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-101,6,kalimat,أَكْتُبُ الْوَاجِبَ فِي وَقْتِ الْفَرَاغِ,saya mengerjakan tugas tertulis pada waktu luang,rutinitas_kontekstual,B3,usulan
+E06-NEW3-102,6,kalimat,أَكْتُبُ الْوَاجِبَ بَعْدَ الدَّرْسِ,saya mengerjakan tugas tertulis setelah pelajaran,rutinitas_kontekstual,B3,usulan
+E06-NEW3-103,6,kalimat,أَكْتُبُ الْوَاجِبَ قَبْلَ النَّوْمِ,saya mengerjakan tugas tertulis sebelum tidur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-104,6,kalimat,أَكْتُبُ الْوَاجِبَ فِي الْعُطْلَةِ,saya mengerjakan tugas tertulis pada hari libur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-105,6,kalimat,أُسَاعِدُ أُسْرَتِي فِي الصَّبَاحِ,saya membantu keluarga pada pagi hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-106,6,kalimat,أُسَاعِدُ أُسْرَتِي فِي الْمَسَاءِ,saya membantu keluarga pada sore atau malam hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-107,6,kalimat,أُسَاعِدُ أُسْرَتِي يَوْمَ الْجُمُعَةِ,saya membantu keluarga pada hari Jumat,rutinitas_kontekstual,B3,usulan
+E06-NEW3-108,6,kalimat,أُسَاعِدُ أُسْرَتِي كُلَّ يَوْمٍ,saya membantu keluarga setiap hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-109,6,kalimat,أُسَاعِدُ أُسْرَتِي فِي وَقْتِ الْفَرَاغِ,saya membantu keluarga pada waktu luang,rutinitas_kontekstual,B3,usulan
+E06-NEW3-110,6,kalimat,أُسَاعِدُ أُسْرَتِي بَعْدَ الدَّرْسِ,saya membantu keluarga setelah pelajaran,rutinitas_kontekstual,B3,usulan
+E06-NEW3-111,6,kalimat,أُسَاعِدُ أُسْرَتِي قَبْلَ النَّوْمِ,saya membantu keluarga sebelum tidur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-112,6,kalimat,أُسَاعِدُ أُسْرَتِي فِي الْعُطْلَةِ,saya membantu keluarga pada hari libur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-113,6,kalimat,أَسْتَرِيحُ فِي الصَّبَاحِ,saya beristirahat pada pagi hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-114,6,kalimat,أَسْتَرِيحُ فِي الْمَسَاءِ,saya beristirahat pada sore atau malam hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-115,6,kalimat,أَسْتَرِيحُ يَوْمَ الْجُمُعَةِ,saya beristirahat pada hari Jumat,rutinitas_kontekstual,B3,usulan
+E06-NEW3-116,6,kalimat,أَسْتَرِيحُ كُلَّ يَوْمٍ,saya beristirahat setiap hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-117,6,kalimat,أَسْتَرِيحُ فِي وَقْتِ الْفَرَاغِ,saya beristirahat pada waktu luang,rutinitas_kontekstual,B3,usulan
+E06-NEW3-118,6,kalimat,أَسْتَرِيحُ بَعْدَ الدَّرْسِ,saya beristirahat setelah pelajaran,rutinitas_kontekstual,B3,usulan
+E06-NEW3-119,6,kalimat,أَسْتَرِيحُ قَبْلَ النَّوْمِ,saya beristirahat sebelum tidur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-120,6,kalimat,أَسْتَرِيحُ فِي الْعُطْلَةِ,saya beristirahat pada hari libur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-121,6,kalimat,أَمْشِي فِي الصَّبَاحِ,saya berjalan kaki pada pagi hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-122,6,kalimat,أَمْشِي فِي الْمَسَاءِ,saya berjalan kaki pada sore atau malam hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-123,6,kalimat,أَمْشِي يَوْمَ الْجُمُعَةِ,saya berjalan kaki pada hari Jumat,rutinitas_kontekstual,B3,usulan
+E06-NEW3-124,6,kalimat,أَمْشِي كُلَّ يَوْمٍ,saya berjalan kaki setiap hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-125,6,kalimat,أَمْشِي فِي وَقْتِ الْفَرَاغِ,saya berjalan kaki pada waktu luang,rutinitas_kontekstual,B3,usulan
+E06-NEW3-126,6,kalimat,أَمْشِي بَعْدَ الدَّرْسِ,saya berjalan kaki setelah pelajaran,rutinitas_kontekstual,B3,usulan
+E06-NEW3-127,6,kalimat,أَمْشِي قَبْلَ النَّوْمِ,saya berjalan kaki sebelum tidur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-128,6,kalimat,أَمْشِي فِي الْعُطْلَةِ,saya berjalan kaki pada hari libur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-129,6,kalimat,أَتَدَرَّبُ فِي الصَّبَاحِ,saya berlatih pada pagi hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-130,6,kalimat,أَتَدَرَّبُ فِي الْمَسَاءِ,saya berlatih pada sore atau malam hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-131,6,kalimat,أَتَدَرَّبُ يَوْمَ الْجُمُعَةِ,saya berlatih pada hari Jumat,rutinitas_kontekstual,B3,usulan
+E06-NEW3-132,6,kalimat,أَتَدَرَّبُ كُلَّ يَوْمٍ,saya berlatih setiap hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-133,6,kalimat,أَتَدَرَّبُ فِي وَقْتِ الْفَرَاغِ,saya berlatih pada waktu luang,rutinitas_kontekstual,B3,usulan
+E06-NEW3-134,6,kalimat,أَتَدَرَّبُ بَعْدَ الدَّرْسِ,saya berlatih setelah pelajaran,rutinitas_kontekstual,B3,usulan
+E06-NEW3-135,6,kalimat,أَتَدَرَّبُ قَبْلَ النَّوْمِ,saya berlatih sebelum tidur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-136,6,kalimat,أَتَدَرَّبُ فِي الْعُطْلَةِ,saya berlatih pada hari libur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-137,6,kalimat,أَشْرَبُ الْمَاءَ فِي الصَّبَاحِ,saya minum air pada pagi hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-138,6,kalimat,أَشْرَبُ الْمَاءَ فِي الْمَسَاءِ,saya minum air pada sore atau malam hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-139,6,kalimat,أَشْرَبُ الْمَاءَ يَوْمَ الْجُمُعَةِ,saya minum air pada hari Jumat,rutinitas_kontekstual,B3,usulan
+E06-NEW3-140,6,kalimat,أَشْرَبُ الْمَاءَ كُلَّ يَوْمٍ,saya minum air setiap hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-141,6,kalimat,أَشْرَبُ الْمَاءَ فِي وَقْتِ الْفَرَاغِ,saya minum air pada waktu luang,rutinitas_kontekstual,B3,usulan
+E06-NEW3-142,6,kalimat,أَشْرَبُ الْمَاءَ بَعْدَ الدَّرْسِ,saya minum air setelah pelajaran,rutinitas_kontekstual,B3,usulan
+E06-NEW3-143,6,kalimat,أَشْرَبُ الْمَاءَ قَبْلَ النَّوْمِ,saya minum air sebelum tidur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-144,6,kalimat,أَشْرَبُ الْمَاءَ فِي الْعُطْلَةِ,saya minum air pada hari libur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-145,6,kalimat,أُعِدُّ الطَّعَامَ فِي الصَّبَاحِ,saya menyiapkan makanan pada pagi hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-146,6,kalimat,أُعِدُّ الطَّعَامَ فِي الْمَسَاءِ,saya menyiapkan makanan pada sore atau malam hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-147,6,kalimat,أُعِدُّ الطَّعَامَ يَوْمَ الْجُمُعَةِ,saya menyiapkan makanan pada hari Jumat,rutinitas_kontekstual,B3,usulan
+E06-NEW3-148,6,kalimat,أُعِدُّ الطَّعَامَ كُلَّ يَوْمٍ,saya menyiapkan makanan setiap hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-149,6,kalimat,أُعِدُّ الطَّعَامَ فِي وَقْتِ الْفَرَاغِ,saya menyiapkan makanan pada waktu luang,rutinitas_kontekstual,B3,usulan
+E06-NEW3-150,6,kalimat,أُعِدُّ الطَّعَامَ بَعْدَ الدَّرْسِ,saya menyiapkan makanan setelah pelajaran,rutinitas_kontekstual,B3,usulan
+E06-NEW3-151,6,kalimat,أُعِدُّ الطَّعَامَ قَبْلَ النَّوْمِ,saya menyiapkan makanan sebelum tidur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-152,6,kalimat,أُعِدُّ الطَّعَامَ فِي الْعُطْلَةِ,saya menyiapkan makanan pada hari libur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-153,6,kalimat,أُرَتِّبُ غُرْفَتِي فِي الصَّبَاحِ,saya merapikan kamar pada pagi hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-154,6,kalimat,أُرَتِّبُ غُرْفَتِي فِي الْمَسَاءِ,saya merapikan kamar pada sore atau malam hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-155,6,kalimat,أُرَتِّبُ غُرْفَتِي يَوْمَ الْجُمُعَةِ,saya merapikan kamar pada hari Jumat,rutinitas_kontekstual,B3,usulan
+E06-NEW3-156,6,kalimat,أُرَتِّبُ غُرْفَتِي كُلَّ يَوْمٍ,saya merapikan kamar setiap hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-157,6,kalimat,أُرَتِّبُ غُرْفَتِي فِي وَقْتِ الْفَرَاغِ,saya merapikan kamar pada waktu luang,rutinitas_kontekstual,B3,usulan
+E06-NEW3-158,6,kalimat,أُرَتِّبُ غُرْفَتِي بَعْدَ الدَّرْسِ,saya merapikan kamar setelah pelajaran,rutinitas_kontekstual,B3,usulan
+E06-NEW3-159,6,kalimat,أُرَتِّبُ غُرْفَتِي قَبْلَ النَّوْمِ,saya merapikan kamar sebelum tidur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-160,6,kalimat,أُرَتِّبُ غُرْفَتِي فِي الْعُطْلَةِ,saya merapikan kamar pada hari libur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-161,6,kalimat,أَغْسِلُ يَدَيَّ فِي الصَّبَاحِ,saya mencuci kedua tangan pada pagi hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-162,6,kalimat,أَغْسِلُ يَدَيَّ فِي الْمَسَاءِ,saya mencuci kedua tangan pada sore atau malam hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-163,6,kalimat,أَغْسِلُ يَدَيَّ يَوْمَ الْجُمُعَةِ,saya mencuci kedua tangan pada hari Jumat,rutinitas_kontekstual,B3,usulan
+E06-NEW3-164,6,kalimat,أَغْسِلُ يَدَيَّ كُلَّ يَوْمٍ,saya mencuci kedua tangan setiap hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-165,6,kalimat,أَغْسِلُ يَدَيَّ فِي وَقْتِ الْفَرَاغِ,saya mencuci kedua tangan pada waktu luang,rutinitas_kontekstual,B3,usulan
+E06-NEW3-166,6,kalimat,أَغْسِلُ يَدَيَّ بَعْدَ الدَّرْسِ,saya mencuci kedua tangan setelah pelajaran,rutinitas_kontekstual,B3,usulan
+E06-NEW3-167,6,kalimat,أَغْسِلُ يَدَيَّ قَبْلَ النَّوْمِ,saya mencuci kedua tangan sebelum tidur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-168,6,kalimat,أَغْسِلُ يَدَيَّ فِي الْعُطْلَةِ,saya mencuci kedua tangan pada hari libur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-169,6,kalimat,أَكْتُبُ مُلَاحَظَاتِي فِي الصَّبَاحِ,saya menulis catatan saya pada pagi hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-170,6,kalimat,أَكْتُبُ مُلَاحَظَاتِي فِي الْمَسَاءِ,saya menulis catatan saya pada sore atau malam hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-171,6,kalimat,أَكْتُبُ مُلَاحَظَاتِي يَوْمَ الْجُمُعَةِ,saya menulis catatan saya pada hari Jumat,rutinitas_kontekstual,B3,usulan
+E06-NEW3-172,6,kalimat,أَكْتُبُ مُلَاحَظَاتِي كُلَّ يَوْمٍ,saya menulis catatan saya setiap hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-173,6,kalimat,أَكْتُبُ مُلَاحَظَاتِي فِي وَقْتِ الْفَرَاغِ,saya menulis catatan saya pada waktu luang,rutinitas_kontekstual,B3,usulan
+E06-NEW3-174,6,kalimat,أَكْتُبُ مُلَاحَظَاتِي بَعْدَ الدَّرْسِ,saya menulis catatan saya setelah pelajaran,rutinitas_kontekstual,B3,usulan
+E06-NEW3-175,6,kalimat,أَكْتُبُ مُلَاحَظَاتِي قَبْلَ النَّوْمِ,saya menulis catatan saya sebelum tidur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-176,6,kalimat,أَكْتُبُ مُلَاحَظَاتِي فِي الْعُطْلَةِ,saya menulis catatan saya pada hari libur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-177,6,kalimat,أَفْتَحُ الْكِتَابَ فِي الصَّبَاحِ,saya membuka buku pada pagi hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-178,6,kalimat,أَفْتَحُ الْكِتَابَ فِي الْمَسَاءِ,saya membuka buku pada sore atau malam hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-179,6,kalimat,أَفْتَحُ الْكِتَابَ يَوْمَ الْجُمُعَةِ,saya membuka buku pada hari Jumat,rutinitas_kontekstual,B3,usulan
+E06-NEW3-180,6,kalimat,أَفْتَحُ الْكِتَابَ كُلَّ يَوْمٍ,saya membuka buku setiap hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-181,6,kalimat,أَفْتَحُ الْكِتَابَ فِي وَقْتِ الْفَرَاغِ,saya membuka buku pada waktu luang,rutinitas_kontekstual,B3,usulan
+E06-NEW3-182,6,kalimat,أَفْتَحُ الْكِتَابَ بَعْدَ الدَّرْسِ,saya membuka buku setelah pelajaran,rutinitas_kontekstual,B3,usulan
+E06-NEW3-183,6,kalimat,أَفْتَحُ الْكِتَابَ قَبْلَ النَّوْمِ,saya membuka buku sebelum tidur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-184,6,kalimat,أَفْتَحُ الْكِتَابَ فِي الْعُطْلَةِ,saya membuka buku pada hari libur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-185,6,kalimat,أُغْلِقُ الْبَابَ فِي الصَّبَاحِ,saya menutup pintu pada pagi hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-186,6,kalimat,أُغْلِقُ الْبَابَ فِي الْمَسَاءِ,saya menutup pintu pada sore atau malam hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-187,6,kalimat,أُغْلِقُ الْبَابَ يَوْمَ الْجُمُعَةِ,saya menutup pintu pada hari Jumat,rutinitas_kontekstual,B3,usulan
+E06-NEW3-188,6,kalimat,أُغْلِقُ الْبَابَ كُلَّ يَوْمٍ,saya menutup pintu setiap hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-189,6,kalimat,أُغْلِقُ الْبَابَ فِي وَقْتِ الْفَرَاغِ,saya menutup pintu pada waktu luang,rutinitas_kontekstual,B3,usulan
+E06-NEW3-190,6,kalimat,أُغْلِقُ الْبَابَ بَعْدَ الدَّرْسِ,saya menutup pintu setelah pelajaran,rutinitas_kontekstual,B3,usulan
+E06-NEW3-191,6,kalimat,أُغْلِقُ الْبَابَ قَبْلَ النَّوْمِ,saya menutup pintu sebelum tidur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-192,6,kalimat,أُغْلِقُ الْبَابَ فِي الْعُطْلَةِ,saya menutup pintu pada hari libur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-193,6,kalimat,أَسْتَمِعُ إِلَى الدَّرْسِ فِي الصَّبَاحِ,saya menyimak pelajaran pada pagi hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-194,6,kalimat,أَسْتَمِعُ إِلَى الدَّرْسِ فِي الْمَسَاءِ,saya menyimak pelajaran pada sore atau malam hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-195,6,kalimat,أَسْتَمِعُ إِلَى الدَّرْسِ يَوْمَ الْجُمُعَةِ,saya menyimak pelajaran pada hari Jumat,rutinitas_kontekstual,B3,usulan
+E06-NEW3-196,6,kalimat,أَسْتَمِعُ إِلَى الدَّرْسِ كُلَّ يَوْمٍ,saya menyimak pelajaran setiap hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-197,6,kalimat,أَسْتَمِعُ إِلَى الدَّرْسِ فِي وَقْتِ الْفَرَاغِ,saya menyimak pelajaran pada waktu luang,rutinitas_kontekstual,B3,usulan
+E06-NEW3-198,6,kalimat,أَسْتَمِعُ إِلَى الدَّرْسِ بَعْدَ الدَّرْسِ,saya menyimak pelajaran setelah pelajaran,rutinitas_kontekstual,B3,usulan
+E06-NEW3-199,6,kalimat,أَسْتَمِعُ إِلَى الدَّرْسِ قَبْلَ النَّوْمِ,saya menyimak pelajaran sebelum tidur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-200,6,kalimat,أَسْتَمِعُ إِلَى الدَّرْسِ فِي الْعُطْلَةِ,saya menyimak pelajaran pada hari libur,rutinitas_kontekstual,B3,usulan
+E06-NEW3-201,6,kalimat,أَذْهَبُ إِلَى الْمَدْرَسَةِ فِي الصَّبَاحِ,saya pergi ke sekolah pada pagi hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-202,6,kalimat,أَذْهَبُ إِلَى الْمَدْرَسَةِ كُلَّ يَوْمٍ,saya pergi ke sekolah setiap hari,rutinitas_kontekstual,B3,usulan
+E06-NEW3-203,6,kalimat,أَذْهَبُ إِلَى الْمَدْرَسَةِ فِي وَقْتِ الْفَرَاغِ,saya pergi ke sekolah pada waktu luang,rutinitas_kontekstual,B3,usulan
+E06-NEW3-204,6,kalimat,أَذْهَبُ إِلَى الْمَدْرَسَةِ بَعْدَ الدَّرْسِ,saya pergi ke sekolah setelah pelajaran,rutinitas_kontekstual,B3,usulan
+E06-NEW3-205,6,kalimat,الْحَقِيبَةُ مُرَتَّبَةٌ,tas rapi,jadwal_deskriptif,B3,usulan
+E06-NEW3-206,6,kalimat,الْحَقِيبَةُ نَظِيفَةٌ,tas bersih,jadwal_deskriptif,B3,usulan
+E06-NEW3-207,6,kalimat,الْحَقِيبَةُ مُفِيدَةٌ,tas bermanfaat,jadwal_deskriptif,B3,usulan
+E06-NEW3-208,6,kalimat,الْحَقِيبَةُ جَدِيدَةٌ,tas baru,jadwal_deskriptif,B3,usulan
+E06-NEW3-209,6,kalimat,الْحَقِيبَةُ مُنَظَّمَةٌ,tas teratur,jadwal_deskriptif,B3,usulan
+E06-NEW3-210,6,kalimat,الْحَقِيبَةُ مُهِمَّةٌ,tas penting,jadwal_deskriptif,B3,usulan
+E06-NEW3-211,6,kalimat,الْحَقِيبَةُ مُنَاسِبَةٌ,tas sesuai,jadwal_deskriptif,B3,usulan
+E06-NEW3-212,6,kalimat,الْغُرْفَةُ مُنَظَّمَةٌ,kamar teratur,jadwal_deskriptif,B3,usulan
+E06-NEW3-213,6,kalimat,الْغُرْفَةُ مُنَاسِبَةٌ,kamar sesuai,jadwal_deskriptif,B3,usulan
+E06-NEW3-214,6,kalimat,الْوَجْبَةُ مُرَتَّبَةٌ,makanan rapi,jadwal_deskriptif,B3,usulan
+E06-NEW3-215,6,kalimat,الْوَجْبَةُ نَظِيفَةٌ,makanan bersih,jadwal_deskriptif,B3,usulan
+E06-NEW3-216,6,kalimat,الْوَجْبَةُ مُفِيدَةٌ,makanan bermanfaat,jadwal_deskriptif,B3,usulan
+E06-NEW3-217,6,kalimat,الْوَجْبَةُ جَدِيدَةٌ,makanan baru,jadwal_deskriptif,B3,usulan
+E06-NEW3-218,6,kalimat,الْوَجْبَةُ مُنَظَّمَةٌ,makanan teratur,jadwal_deskriptif,B3,usulan
+E06-NEW3-219,6,kalimat,الْوَجْبَةُ مُهِمَّةٌ,makanan penting,jadwal_deskriptif,B3,usulan
+E06-NEW3-220,6,kalimat,الْوَجْبَةُ مُنَاسِبَةٌ,makanan sesuai,jadwal_deskriptif,B3,usulan
+E06-NEW3-221,6,kalimat,الطَّاوِلَةُ مُنَظَّمَةٌ,meja teratur,jadwal_deskriptif,B3,usulan
+E06-NEW3-222,6,kalimat,الطَّاوِلَةُ مُنَاسِبَةٌ,meja sesuai,jadwal_deskriptif,B3,usulan
+E06-NEW3-223,6,kalimat,الْمَدْرَسَةُ مُنَظَّمَةٌ,sekolah teratur,jadwal_deskriptif,B3,usulan
+E06-NEW3-224,6,kalimat,الْمَدْرَسَةُ مُنَاسِبَةٌ,sekolah sesuai,jadwal_deskriptif,B3,usulan
+E06-NEW3-225,6,kalimat,السَّاعَةُ مُرَتَّبَةٌ,jam rapi,jadwal_deskriptif,B3,usulan
+E06-NEW3-226,6,kalimat,السَّاعَةُ نَظِيفَةٌ,jam bersih,jadwal_deskriptif,B3,usulan
+E06-NEW3-227,6,kalimat,السَّاعَةُ مُفِيدَةٌ,jam bermanfaat,jadwal_deskriptif,B3,usulan
+E06-NEW3-228,6,kalimat,السَّاعَةُ جَدِيدَةٌ,jam baru,jadwal_deskriptif,B3,usulan
+E06-NEW3-229,6,kalimat,السَّاعَةُ مُنَظَّمَةٌ,jam teratur,jadwal_deskriptif,B3,usulan
+E06-NEW3-230,6,kalimat,السَّاعَةُ مُهِمَّةٌ,jam penting,jadwal_deskriptif,B3,usulan
+E06-NEW3-231,6,kalimat,السَّاعَةُ مُنَاسِبَةٌ,jam sesuai,jadwal_deskriptif,B3,usulan
+E06-NEW3-232,6,kalimat,الْمُذَكِّرَةُ مُرَتَّبَةٌ,buku catatan rapi,jadwal_deskriptif,B3,usulan
+E06-NEW3-233,6,kalimat,الْمُذَكِّرَةُ نَظِيفَةٌ,buku catatan bersih,jadwal_deskriptif,B3,usulan
+E06-NEW3-234,6,kalimat,الْمُذَكِّرَةُ مُفِيدَةٌ,buku catatan bermanfaat,jadwal_deskriptif,B3,usulan
+E06-NEW3-235,6,kalimat,الْمُذَكِّرَةُ جَدِيدَةٌ,buku catatan baru,jadwal_deskriptif,B3,usulan
+E06-NEW3-236,6,kalimat,الْمُذَكِّرَةُ مُنَظَّمَةٌ,buku catatan teratur,jadwal_deskriptif,B3,usulan
+E06-NEW3-237,6,kalimat,الْمُذَكِّرَةُ مُهِمَّةٌ,buku catatan penting,jadwal_deskriptif,B3,usulan
+E06-NEW3-238,6,kalimat,الْمُذَكِّرَةُ مُنَاسِبَةٌ,buku catatan sesuai,jadwal_deskriptif,B3,usulan
+E06-NEW3-239,6,kalimat,الْحِصَّةُ مُرَتَّبَةٌ,jam pelajaran rapi,jadwal_deskriptif,B3,usulan
+E06-NEW3-240,6,kalimat,الْحِصَّةُ نَظِيفَةٌ,jam pelajaran bersih,jadwal_deskriptif,B3,usulan
+E06-NEW3-241,6,kalimat,الْحِصَّةُ مُفِيدَةٌ,jam pelajaran bermanfaat,jadwal_deskriptif,B3,usulan
+E06-NEW3-242,6,kalimat,الْحِصَّةُ جَدِيدَةٌ,jam pelajaran baru,jadwal_deskriptif,B3,usulan
+E06-NEW3-243,6,kalimat,الْحِصَّةُ مُنَظَّمَةٌ,jam pelajaran teratur,jadwal_deskriptif,B3,usulan
+E06-NEW3-244,6,kalimat,الْحِصَّةُ مُهِمَّةٌ,jam pelajaran penting,jadwal_deskriptif,B3,usulan
+E06-NEW3-245,6,kalimat,الْحِصَّةُ مُنَاسِبَةٌ,jam pelajaran sesuai,jadwal_deskriptif,B3,usulan
+E06-NEW3-246,6,kalimat,الْخُطَّةُ مُرَتَّبَةٌ,rencana rapi,jadwal_deskriptif,B3,usulan
+E06-NEW3-247,6,kalimat,الْخُطَّةُ نَظِيفَةٌ,rencana bersih,jadwal_deskriptif,B3,usulan
+E06-NEW3-248,6,kalimat,الْخُطَّةُ مُفِيدَةٌ,rencana bermanfaat,jadwal_deskriptif,B3,usulan
+E06-NEW3-249,6,kalimat,الْخُطَّةُ جَدِيدَةٌ,rencana baru,jadwal_deskriptif,B3,usulan
+E06-NEW3-250,6,kalimat,الْخُطَّةُ مُنَظَّمَةٌ,rencana teratur,jadwal_deskriptif,B3,usulan

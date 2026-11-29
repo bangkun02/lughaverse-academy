@@ -1,15 +1,16 @@
-"""Mini-game harian "Tantangan Kosakata".
+"""Logika mini-game (fungsi murni, mudah diuji).
 
-- Bank kata diambil dari materi mufradat di World yang sudah terbuka untuk siswa.
-- Setiap siswa mendapat 10 soal per hari. Soalnya sama sepanjang hari (diacak dengan benih
-  id siswa + tanggal), dan berganti keesokan harinya.
-- Dua jenis soal: Arab → arti Indonesia, dan Indonesia → kata Arab.
-- XP: 5 per jawaban benar, maksimal 50 XP per hari (lihat gamification.minigame_xp).
+- Tantangan Kosakata harian: 10 soal per hari, sama sepanjang hari per siswa.
+- Arabic Connect (cocokkan kata–arti), Kartu Memori, Susun Kalimat, Ketik Arab, dan Mendengar.
+- Kosakata hanya dari World yang sudah terbuka untuk siswa (materi buku + bank kosakata).
+- XP: 5 per jawaban benar, maksimal 50 XP per hari untuk semua mini-game (gamification.minigame_xp).
 """
 
 import random
 import re
 from datetime import date
+
+from lughaverse.arabic import normalize, same_text
 
 QUESTIONS_PER_DAY = 10
 WORDS_OF_THE_DAY = 3
@@ -64,18 +65,98 @@ def daily_questions(pool: list[dict], student_id: str, day: date,
     questions = []
     for i, word in enumerate(targets):
         kind = "ar_id" if i % 2 == 0 else "id_ar"
-        field = "id" if kind == "ar_id" else "ar"
-        # pengecoh: kata lain yang artinya juga berbeda, supaya tidak ada dua jawaban benar
-        distractors = [w for w in pool if w is not word and w["ar"] != word["ar"]
-                       and not similar_meaning(w["id"], word["id"])]
-        if len(distractors) < OPTIONS - 1:
-            continue
-        options = [w[field] for w in rng.sample(distractors, OPTIONS - 1)] + [word[field]]
-        rng.shuffle(options)
-        questions.append({
-            "jenis": kind,
-            "soal": word["ar"] if kind == "ar_id" else word["id"],
-            "pilihan": options,
-            "jawaban": options.index(word[field]),
-        })
+        q = choice_question(word, pool, rng, kind)
+        if q:
+            questions.append(q)
     return questions
+
+
+# ---------------------------------------------------------------- bantuan bersama
+
+def _compatible(a: dict, b: dict) -> bool:
+    """Dua kata boleh muncul bersama dalam satu soal/ronde: kata Arab dan artinya berbeda jelas."""
+    return (normalize(a["ar"]) != normalize(b["ar"]) and a["id"].strip().lower() != b["id"].strip().lower()
+            and not similar_meaning(a["id"], b["id"]))
+
+
+def pick_distinct(pool: list[dict], rng: random.Random, n: int, max_words: int = 2,
+                  exclude: list[dict] | None = None) -> list[dict]:
+    """Pilih n kata yang saling berbeda jelas (tidak ada dua jawaban benar dalam satu ronde)."""
+    chosen = list(exclude or [])
+    candidates = [w for w in pool if len(w["ar"].split()) <= max_words]
+    rng.shuffle(candidates)
+    result = []
+    for w in candidates:
+        if all(_compatible(w, c) for c in chosen):
+            chosen.append(w)
+            result.append(w)
+            if len(result) == n:
+                break
+    return result
+
+
+def choice_question(word: dict, pool: list[dict], rng: random.Random, kind: str = "ar_id") -> dict | None:
+    """Soal pilihan 4 opsi. kind 'ar_id': soal Arab, pilihan arti; 'id_ar': sebaliknya."""
+    field = "id" if kind == "ar_id" else "ar"
+    distractors = pick_distinct(pool, rng, OPTIONS - 1, max_words=4, exclude=[word])
+    if len(distractors) < OPTIONS - 1:
+        return None
+    options = [w[field] for w in distractors] + [word[field]]
+    rng.shuffle(options)
+    return {"jenis": kind, "soal": word["ar"] if kind == "ar_id" else word["id"],
+            "pilihan": options, "jawaban": options.index(word[field])}
+
+
+# ---------------------------------------------------------------- permainan
+
+def connect_round(pool: list[dict], rng: random.Random, n: int = 5) -> dict:
+    """Arabic Connect: n pasangan kata–arti; kolom arti diacak."""
+    pairs = pick_distinct(pool, rng, n)
+    right = list(range(len(pairs)))
+    rng.shuffle(right)
+    return {"pairs": pairs, "right": right}
+
+
+def memory_round(pool: list[dict], rng: random.Random, n: int = 6) -> list[dict]:
+    """Kartu Memori: 2n kartu tertutup (n kartu Arab + n kartu arti), diacak."""
+    pairs = pick_distinct(pool, rng, n)
+    cards = [c for i, p in enumerate(pairs)
+             for c in ({"pair": i, "side": "ar", "text": p["ar"]}, {"pair": i, "side": "id", "text": p["id"]})]
+    rng.shuffle(cards)
+    return cards
+
+
+def sentence_round(sentences: list[dict], rng: random.Random, n: int = 5) -> list[dict]:
+    """Susun Kalimat: n kalimat dengan urutan kata diacak (diusahakan berbeda dari aslinya)."""
+    picked = rng.sample(sentences, min(n, len(sentences)))
+    items = []
+    for s in picked:
+        words = s["ar"].split()
+        shuffled = list(words)
+        for _ in range(10):
+            rng.shuffle(shuffled)
+            if shuffled != words:
+                break
+        items.append({"ar": s["ar"], "id": s["id"], "kata": shuffled})
+    return items
+
+
+def typing_round(pool: list[dict], rng: random.Random, n: int = 5) -> list[dict]:
+    """Ketik Arab: n arti Indonesia; jawaban diterima = semua kata Arab di bank dengan arti sama."""
+    targets = pick_distinct(pool, rng, n, max_words=1) or pick_distinct(pool, rng, n, max_words=2)
+    items = []
+    for t in targets:
+        accepted = sorted({w["ar"] for w in pool if w["id"].strip().lower() == t["id"].strip().lower()})
+        items.append({"id": t["id"], "ar": t["ar"], "diterima": accepted})
+    return items
+
+
+def check_typed(answer: str, accepted: list[str]) -> bool:
+    """Harakat tidak wajib; variasi alif/hamzah di awal disamakan (lihat arabic.normalize)."""
+    return bool(answer.strip()) and any(same_text(answer, a) for a in accepted)
+
+
+def listening_round(pool: list[dict], rng: random.Random, n: int = 5) -> list[dict]:
+    """Mendengar: n ungkapan Arab (diputar sebagai suara), pilih artinya."""
+    targets = pick_distinct(pool, rng, n, max_words=3)
+    return [q for q in (choice_question(w, pool, rng, "ar_id") for w in targets) if q]

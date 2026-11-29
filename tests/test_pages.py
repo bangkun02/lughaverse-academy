@@ -151,6 +151,11 @@ def _app(page: str, activity_id: str | None = None):
             world.render()
             return
 
+        if page.startswith("mg_"):                 # mini-game tertentu dari menu permainan
+            st.session_state.setdefault("mg_game", page[3:])
+            minigame.render()
+            return
+
         if page.startswith("minigame"):
             if page == "minigame_capped":   # sudah dapat 40 XP mini-game hari ini
                 st.session_state.fake_data = {"activity_log": [{"xp_delta": 40}]}
@@ -316,3 +321,80 @@ def test_minigame_wrong_answers_give_no_xp():
 def test_journal_empty_state():
     at = _app("jurnal").run()
     assert not at.exception
+
+
+# ---------------------------------------------------------------- mini-game baru
+
+def _last_rpc(at):
+    return [x for x in at.session_state["fake_log"] if x[0] == "rpc"][-1][2]
+
+
+def test_arabic_connect_round_with_one_mistake():
+    at = _app("mg_connect").run()
+    assert not at.exception
+    state = at.session_state["mg_connect"]
+    rid, n = state["rid"], len(state["pairs"])
+    at.button(key=f"cl_{rid}_0").click().run()
+    at.button(key=f"cr_{rid}_1").click().run()           # salah pasang
+    assert any("Belum cocok" in e.value for e in at.error)
+    for i in range(n):
+        at.button(key=f"cl_{rid}_{i}").click().run()
+        at.button(key=f"cr_{rid}_{i}").click().run()
+    assert not at.exception
+    rpc = _last_rpc(at)
+    assert rpc["p_title"].startswith("Arabic Connect") and rpc["p_xp"] == (n - 1) * 5
+
+
+def test_memory_cards_perfect_game():
+    at = _app("mg_memori").run()
+    state = at.session_state["mg_memori"]
+    rid, cards = state["rid"], state["cards"]
+    for p in range(len(cards) // 2):
+        a, b = [i for i, c in enumerate(cards) if c["pair"] == p]
+        at.button(key=f"card_{rid}_{a}").click().run()
+        at.button(key=f"card_{rid}_{b}").click().run()
+    assert not at.exception
+    assert _last_rpc(at)["p_xp"] == len(cards) // 2 * 5   # 6 pasangan × 5 XP
+
+
+def test_susun_kalimat_all_correct():
+    at = _app("mg_susun").run()
+    state = at.session_state["mg_susun"]
+    rid = state["rid"]
+    for idx, item in enumerate(state["items"]):
+        used = set()
+        for word in item["ar"].split():
+            k = next(k for k, w in enumerate(item["kata"]) if w == word and k not in used)
+            used.add(k)
+            at.button(key=f"w_{rid}_{idx}_{k}").click().run()
+        at.button(key=f"check_{rid}").click().run()
+        assert any("Benar" in s.value for s in at.success)
+        at.button(key=f"next_susun_{rid}").click().run()
+    assert not at.exception
+    assert _last_rpc(at)["p_xp"] == len(state["items"]) * 5
+
+
+def test_ketik_arab_accepts_answers():
+    at = _app("mg_ketik").run()
+    state = at.session_state["mg_ketik"]
+    rid = state["rid"]
+    for idx, item in enumerate(state["items"]):
+        at.text_input(key=f"ketik_{rid}_{idx}").input(item["ar"]).run()
+        at.button(key=f"check_ketik_{rid}").click().run()
+        assert any("Benar" in s.value for s in at.success)
+        at.button(key=f"next_ketik_{rid}").click().run()
+    assert not at.exception
+    assert _last_rpc(at)["p_xp"] == len(state["items"]) * 5
+
+
+def test_mendengar_round():
+    at = _app("mg_dengar").run()
+    assert not at.exception
+    state = at.session_state["mg_dengar"]
+    rid = state["rid"]
+    for i, q in enumerate(state["items"]):
+        at.button(key=f"lopt_{rid}_{i}_{q['jawaban']}").click().run()
+        at.button(key=f"next_dengar_{rid}").click().run()
+    assert not at.exception
+    rpc = _last_rpc(at)
+    assert rpc["p_title"].startswith("Mendengar") and rpc["p_xp"] == len(state["items"]) * 5
