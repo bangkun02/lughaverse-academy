@@ -1,4 +1,11 @@
-"""Login, pendaftaran, logout, dan profil pengguna yang sedang login."""
+"""Login, pendaftaran, logout, profil pengguna, dan login yang tetap tersimpan (cookie).
+
+Login tersimpan: setelah masuk dengan "Ingat saya", refresh token Supabase disimpan di cookie
+browser selama 30 hari. Saat halaman dibuka ulang, token itu dipakai untuk memulihkan sesi.
+Refresh token Supabase sekali pakai, jadi setiap kali token diperbarui, cookie ikut diperbarui.
+"""
+
+import re
 
 import streamlit as st
 
@@ -6,6 +13,70 @@ from lughaverse.db import user_client
 from lughaverse.notify import notify_admin_new_teacher
 
 MIN_PASSWORD = 8
+COOKIE_NAME = "lv_rt"
+COOKIE_MAX_AGE = 30 * 24 * 3600
+_SAFE_TOKEN = re.compile(r"^[A-Za-z0-9_\-.]{4,1024}$")
+
+
+# ---------------------------------------------------------------- cookie & sesi
+
+def _write_cookie(token: str | None) -> None:
+    """Menulis (atau menghapus, jika token None) cookie login lewat JavaScript di browser."""
+    if token is not None and not _SAFE_TOKEN.match(token):
+        return
+    value, max_age = (token, COOKIE_MAX_AGE) if token else ("", 0)
+    st.html(
+        f"<script>document.cookie = '{COOKIE_NAME}={value}; Max-Age={max_age}; Path=/; "
+        "SameSite=Lax; Secure';</script>",
+        unsafe_allow_javascript=True,
+    )
+
+
+def _read_cookie() -> str | None:
+    return st.context.cookies.get(COOKIE_NAME)
+
+
+def restore_session():
+    """Dipanggil di awal setiap pemuatan halaman.
+
+    - Pemuatan pertama di tab ini: pulihkan login dari cookie (jika ada).
+    - Setiap pemuatan: perbarui token jika hampir kedaluwarsa (token berlaku ±1 jam).
+    Mengembalikan sesi Supabase, atau None jika tidak login.
+    """
+    client = user_client()
+    if not st.session_state.get("cookie_checked"):
+        st.session_state.cookie_checked = True
+        token = _read_cookie()
+        if token:
+            try:
+                res = client.auth.refresh_session(token)
+                if res.session is not None:
+                    st.session_state.remember = True
+                else:
+                    st.session_state.cookie_action = "clear"
+            except Exception:
+                # token sudah dipakai, kedaluwarsa, atau akun keluar dari perangkat lain
+                st.session_state.cookie_action = "clear"
+
+    try:
+        session = client.auth.get_session()
+    except Exception:
+        session = None
+    if session is None:
+        st.session_state.pop("profile", None)
+    return session
+
+
+def sync_cookie(session) -> None:
+    """Dipanggil setelah restore_session(): simpan refresh token terbaru, atau hapus cookie."""
+    if st.session_state.pop("cookie_action", None) == "clear":
+        _write_cookie(None)
+        st.session_state.pop("rt_written", None)
+        return
+    if (session is not None and st.session_state.get("remember")
+            and session.refresh_token != st.session_state.get("rt_written")):
+        _write_cookie(session.refresh_token)
+        st.session_state.rt_written = session.refresh_token
 
 
 def _friendly_error(exc: Exception) -> str:
@@ -35,13 +106,16 @@ def _friendly_error(exc: Exception) -> str:
     return "Terjadi kesalahan. Coba lagi beberapa saat lagi."
 
 
-def sign_in(email: str, password: str) -> str | None:
+def sign_in(email: str, password: str, remember: bool = True) -> str | None:
     """Mengembalikan pesan kesalahan, atau None jika berhasil."""
     try:
         user_client().auth.sign_in_with_password({"email": email.strip(), "password": password})
     except Exception as exc:
         return _friendly_error(exc)
     st.session_state.pop("profile", None)
+    st.session_state.remember = remember
+    if not remember:
+        st.session_state.cookie_action = "clear"   # hapus login tersimpan lama di perangkat ini
     return None
 
 
@@ -77,16 +151,20 @@ def sign_up(
     if as_teacher:
         notify_admin_new_teacher(full_name.strip(), email.strip(), school_name, note)
     st.session_state.pop("profile", None)
+    st.session_state.remember = True
     return None
 
 
 def sign_out() -> None:
+    """Keluar: sesi dicabut di Supabase dan cookie login di perangkat ini dihapus."""
     try:
         user_client().auth.sign_out()
     except Exception:
         pass
-    for key in ("profile", "sb_client", "profile_error", "auth_error_detail"):
+    for key in ("profile", "sb_client", "profile_error", "auth_error_detail", "remember", "rt_written"):
         st.session_state.pop(key, None)
+    st.session_state.cookie_checked = True        # jangan pulihkan dari cookie lama
+    st.session_state.cookie_action = "clear"
 
 
 def current_profile(refresh: bool = False) -> dict | None:

@@ -66,7 +66,9 @@ def main() -> None:
         setup_needed(missing)
         return
 
+    session = auth.restore_session()        # pulihkan login dari cookie & perbarui token
     profile = auth.current_profile()
+    auth.sync_cookie(session)               # simpan/hapus cookie login di browser
     if profile is None and st.session_state.get("profile_error"):
         st.title("Lughaverse Academy")
         st.error(st.session_state.profile_error)

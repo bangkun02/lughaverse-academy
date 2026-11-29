@@ -30,8 +30,11 @@ def render() -> None:
             with st.form("form_masuk"):
                 email = st.text_input("Email")
                 password = st.text_input("Kata sandi", type="password")
+                remember = st.checkbox("Ingat saya di perangkat ini", value=True,
+                                       help="Tetap masuk selama 30 hari walaupun halaman ditutup. "
+                                            "Jangan dicentang di komputer bersama (lab, warnet).")
                 if st.form_submit_button("Masuk", type="primary", width="stretch"):
-                    error = auth.sign_in(email, password)
+                    error = auth.sign_in(email, password, remember=remember)
                     if error:
                         _show_error(error)
                     else:

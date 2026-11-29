@@ -5,7 +5,7 @@
 """
 
 import streamlit as st
-from supabase import Client, create_client
+from supabase import Client, ClientOptions, create_client
 
 REQUIRED_SECRETS = ("SUPABASE_URL", "SUPABASE_ANON_KEY", "SUPABASE_SERVICE_ROLE_KEY")
 
@@ -34,8 +34,11 @@ def supabase_url() -> str:
 
 def user_client() -> Client:
     if "sb_client" not in st.session_state:
+        # Token TIDAK diperbarui otomatis di latar belakang: pembaruan terjadi saat halaman
+        # berjalan, sehingga refresh token baru langsung bisa disimpan ke cookie (lihat auth.py).
         st.session_state.sb_client = create_client(
-            supabase_url(), secret("SUPABASE_ANON_KEY").strip()
+            supabase_url(), secret("SUPABASE_ANON_KEY").strip(),
+            options=ClientOptions(auto_refresh_token=False, persist_session=False),
         )
     return st.session_state.sb_client
 
