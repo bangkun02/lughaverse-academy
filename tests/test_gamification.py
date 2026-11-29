@@ -23,6 +23,13 @@ def test_rewards():
     assert g.dinar_for_xp(55) == 5
 
 
+def test_attempt_xp_prevents_farming():
+    assert g.attempt_xp(4, None) == 60          # pertama kali: 4×10 + 20
+    assert g.attempt_xp(4, 4) == 0              # mengulang dengan hasil sama
+    assert g.attempt_xp(6, 4) == 20             # hanya selisih peningkatan
+    assert g.attempt_xp(2, 4) == 0              # lebih buruk tidak mengurangi XP
+
+
 def test_minigame_daily_cap():
     assert g.minigame_xp(4, 0) == 20
     assert g.minigame_xp(10, 40) == 10

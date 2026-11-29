@@ -54,6 +54,17 @@ def activity_xp(correct: int) -> int:
     return max(correct, 0) * XP_PER_CORRECT + XP_COMPLETION_BONUS
 
 
+def attempt_xp(correct: int, previous_best_correct: int | None) -> int:
+    """XP untuk satu percobaan latihan, supaya XP tidak bisa 'dipanen' dengan mengulang soal yang sama.
+
+    - Percobaan pertama: XP penuh (benar × 10 + bonus 20).
+    - Percobaan ulang: hanya XP untuk jawaban benar yang MELEBIHI rekor sebelumnya, tanpa bonus.
+    """
+    if previous_best_correct is None:
+        return activity_xp(correct)
+    return max(0, correct - previous_best_correct) * XP_PER_CORRECT
+
+
 def kalam_xp(score: float) -> int:
     """XP kalām = skor ÷ 2, maksimal 50."""
     return min(KALAM_MAX_XP, max(0, round(score / 2)))

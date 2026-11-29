@@ -1,14 +1,15 @@
-"""Halaman untuk siswa: beranda, peta World, dan kelas."""
+"""Halaman untuk siswa: beranda, peta World, jurnal, dan kelas."""
 
-from datetime import date
+from datetime import date, datetime
 
 import streamlit as st
 
 from lughaverse import gamification as g
-from lughaverse import ui
+from lughaverse import nav, ui
 from lughaverse.auth import current_profile
 from lughaverse.content import load_world, load_worlds
 from lughaverse.db import user_client
+from views.world import world_status_map
 
 STATUS_LABEL = {
     "selesai": ("✅", "Selesai"),
@@ -83,28 +84,57 @@ def peta_world() -> None:
     st.title("🗺️ Peta World")
 
     worlds = _worlds()
-    activities = {
-        w["id"]: [a["id"] for a in ((_world(w["id"]) or {}).get("latihan") or [])]
-        for w in worlds
-    }
-    rows = (user_client().table("attempts").select("activity_id, score")
-            .eq("student_id", profile["id"]).execute().data)
-    best: dict[str, float] = {}
-    for r in rows:
-        best[r["activity_id"]] = max(best.get(r["activity_id"], 0), float(r["score"]))
-
-    statuses = g.world_statuses([w["id"] for w in worlds], activities, best)
+    statuses, best = world_status_map(profile["id"])
 
     cols = st.columns(3)
     for i, w in enumerate(worlds):
-        icon, label = STATUS_LABEL[statuses[w["id"]]]
+        status = statuses[w["id"]]
+        icon, label = STATUS_LABEL[status]
+        acts = [a["id"] for a in ((_world(w["id"]) or {}).get("latihan") or [])]
+        done = sum(1 for a in acts if best.get(a, 0) >= g.UNLOCK_MIN_SCORE)
         with cols[i % 3], st.container(border=True):
             st.caption(f"World {w['id']:02d} · {icon} {label}")
             ui.arabic(w["judul_ar"], size="1.9rem", center=True)
             st.markdown(f"**{w['judul_id']}**")
             st.markdown(f"<span class='lv-muted'>{w['kompetensi']}</span>", unsafe_allow_html=True)
-            if not activities[w["id"]]:
+            if not acts:
                 st.caption("Materi segera hadir.")
+            else:
+                st.progress(done / len(acts), text=f"{done}/{len(acts)} latihan selesai")
+                if st.button("Masuk", key=f"world_{w['id']}", disabled=status == "terkunci",
+                             type="primary", width="stretch"):
+                    nav.go("world", world_id=w["id"])
+
+
+# ---------------------------------------------------------------- Jurnal
+
+KIND_ICON = {"materi": "📚", "latihan": "📝", "kalam": "🗣️", "minigame": "🎮",
+             "naik_level": "⭐", "karakter": "🧑"}
+
+
+def jurnal() -> None:
+    profile = current_profile()
+    st.title("📔 Jurnal Belajar")
+
+    rows = (user_client().table("activity_log")
+            .select("kind, title, xp_delta, dinar_delta, created_at")
+            .eq("student_id", profile["id"]).order("created_at", desc=True).limit(100).execute().data)
+    if not rows:
+        st.caption("Belum ada aktivitas. Mulai dari Peta World!")
+        return
+
+    current_day = None
+    for r in rows:
+        stamp = datetime.fromisoformat(r["created_at"].replace("Z", "+00:00")).astimezone(g.WIB)
+        if stamp.date() != current_day:
+            current_day = stamp.date()
+            st.markdown(f"##### {current_day.strftime('%d-%m-%Y')}")
+        reward = " · ".join(x for x in (
+            f"+{r['xp_delta']} XP" if r["xp_delta"] else "",
+            f"+{r['dinar_delta']} Dinar" if r["dinar_delta"] else "") if x)
+        st.markdown(f"{KIND_ICON.get(r['kind'], '•')} {stamp.strftime('%H:%M')} — {r['title']}"
+                    + (f"  \n<span class='lv-muted'>{reward}</span>" if reward else ""),
+                    unsafe_allow_html=True)
 
 
 # ---------------------------------------------------------------- Kelas

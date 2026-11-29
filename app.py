@@ -7,8 +7,8 @@ import streamlit as st
 
 st.set_page_config(page_title="Lughaverse Academy", page_icon="🌙", layout="wide")
 
-from lughaverse import auth, db, ui  # noqa: E402  (set_page_config harus dipanggil paling awal)
-from views import admin, auth_page, guru, siswa  # noqa: E402
+from lughaverse import auth, db, nav, ui  # noqa: E402  (set_page_config harus dipanggil paling awal)
+from views import admin, auth_page, guru, latihan, siswa, world  # noqa: E402
 
 ROLE_LABEL = {"siswa": "Siswa", "guru_menunggu": "Guru (menunggu)", "guru": "Guru", "admin": "Admin"}
 
@@ -24,11 +24,16 @@ def setup_needed(missing: list[str]) -> None:
 
 def pages_for(role: str) -> list:
     if role == "siswa":
-        return [
-            st.Page(siswa.beranda, title="Beranda", icon=":material/home:", url_path="beranda", default=True),
-            st.Page(siswa.peta_world, title="Peta World", icon=":material/map:", url_path="peta"),
-            st.Page(siswa.kelas, title="Kelasku", icon=":material/groups:", url_path="kelas"),
-        ]
+        nav.PAGES.update(
+            beranda=st.Page(siswa.beranda, title="Beranda", icon=":material/home:",
+                            url_path="beranda", default=True),
+            peta=st.Page(siswa.peta_world, title="Peta World", icon=":material/map:", url_path="peta"),
+            jurnal=st.Page(siswa.jurnal, title="Jurnal", icon=":material/menu_book:", url_path="jurnal"),
+            kelas=st.Page(siswa.kelas, title="Kelasku", icon=":material/groups:", url_path="kelas"),
+            world=st.Page(world.render, title="World", url_path="world", visibility="hidden"),
+            latihan=st.Page(latihan.render, title="Latihan", url_path="latihan", visibility="hidden"),
+        )
+        return list(nav.PAGES.values())
     if role == "guru":
         return [st.Page(guru.kelas, title="Kelas Saya", icon=":material/groups:", url_path="kelas", default=True)]
     if role == "admin":

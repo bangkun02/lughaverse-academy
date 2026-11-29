@@ -22,6 +22,14 @@ _CSS = """
   margin-bottom: 0.8rem;
 }
 .lv-muted { opacity: 0.7; font-size: 0.9rem; }
+/* Pilihan jawaban di halaman latihan: font Arab yang lebih besar */
+.st-key-lv-soal [data-testid="stWidgetLabel"] p,
+.st-key-lv-soal [role="radiogroup"] p,
+.st-key-lv-soal [data-baseweb="tag"] span,
+.st-key-lv-soal li span {
+  font-family: 'Amiri', 'Noto Naskh Arabic', serif;
+  font-size: 1.3rem;
+}
 </style>
 """
 
@@ -43,6 +51,10 @@ def arabic(text: str, size: str = "1.6rem", center: bool = False) -> None:
         f'<div class="{cls}" style="font-size:{size}">{html.escape(text)}</div>',
         unsafe_allow_html=True,
     )
+
+
+def has_arabic(text: str) -> bool:
+    return any("؀" <= ch <= "ۿ" for ch in text)
 
 
 def arabic_inline(text: str, size: str = "1.3rem") -> str:
