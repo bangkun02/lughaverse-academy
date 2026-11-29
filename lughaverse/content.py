@@ -26,6 +26,17 @@ def load_world(world_id: int, content_dir: Path = CONTENT_DIR) -> dict | None:
     return _read_yaml(path) if path.exists() else None
 
 
+def all_activities(content_dir: Path = CONTENT_DIR) -> list[dict]:
+    """Semua latihan dari semua World: [{id, world_id, maharah, judul}] sesuai urutan World."""
+    result = []
+    for w in load_worlds(content_dir):
+        world = load_world(w["id"], content_dir) or {}
+        for act in world.get("latihan") or []:
+            result.append({"id": act["id"], "world_id": w["id"], "maharah": act["maharah"],
+                           "judul": act["judul"]})
+    return result
+
+
 def validate_world(world: dict) -> list[str]:
     """Mengembalikan daftar masalah di file World. Daftar kosong = file siap dipakai."""
     errors: list[str] = []

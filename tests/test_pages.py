@@ -30,7 +30,9 @@ def _app(page: str, activity_id: str | None = None):
                 return self
 
             def execute(self):
-                return Result([self.inserted] if self.inserted else [])
+                if self.inserted:
+                    return Result([self.inserted])
+                return Result(st.session_state.get("fake_data", {}).get(self.table, []))
 
         class Storage:
             def __init__(self, log):
@@ -68,12 +70,13 @@ def _app(page: str, activity_id: str | None = None):
                    "xp": 0, "dinar": 0, "current_streak": 0, "last_active_date": None}
 
         import lughaverse.auth as auth
+        import views.guru as guru
         import views.kalam as kalam
         import views.latihan as latihan
         import views.siswa as siswa
         import views.world as world
         auth.current_profile = lambda refresh=False: profile
-        for mod in (world, latihan, siswa, kalam):
+        for mod in (world, latihan, siswa, kalam, guru):
             mod.current_profile = auth.current_profile
             mod.user_client = lambda: fake
         latihan.service_client = lambda: fake
@@ -105,6 +108,34 @@ def _app(page: str, activity_id: str | None = None):
                 recording = type("Rec", (), {"getvalue": lambda s: buf.getvalue()})()
                 act = latihan._find_activity(1, "w01-kalam-01")
                 kalam._submit_recording(recording, act["soal"][0], act, 1, profile)
+            return
+
+        if page == "dashboard":
+            st.session_state.fake_data = {
+                "classes": [{"id": 7, "name": "X IPA 1", "join_code": "ABC123"}],
+                "class_members": [{"student_id": "s1"}, {"student_id": "s2"}],
+                "profiles": [
+                    {"id": "s1", "full_name": "Budi", "xp": 350, "dinar": 35, "current_streak": 2,
+                     "last_active_date": "2026-11-29"},
+                    {"id": "s2", "full_name": "Aisyah", "xp": 40, "dinar": 4, "current_streak": 1,
+                     "last_active_date": None},
+                ],
+                "attempts": [
+                    {"student_id": "s1", "activity_id": "w01-kitabah-01", "world_id": 1,
+                     "maharah": "kitabah", "score": 90, "completed_at": "2026-11-29T01:00:00+00:00"},
+                    {"student_id": "s2", "activity_id": "w01-kitabah-01", "world_id": 1,
+                     "maharah": "kitabah", "score": 40, "completed_at": "2026-11-28T01:00:00+00:00"},
+                ],
+                "kalam_submissions": [
+                    {"id": 1, "activity_id": "w01-kalam-01", "audio_path": "s1/x.ogg",
+                     "transcript": "اسمي بودي", "rubric_scores": {"skor": {"isi": 3}},
+                     "total_score": 75, "feedback": "Bagus", "status": "dinilai",
+                     "created_at": "2026-11-29T02:00:00+00:00"},
+                ],
+                "activity_log": [{"title": "Latihan", "xp_delta": 60,
+                                  "created_at": "2026-11-29T01:00:00+00:00"}],
+            }
+            guru.dashboard()
             return
 
         {"world": world.render, "latihan": latihan.render, "jurnal": siswa.jurnal}[page]()
@@ -180,6 +211,19 @@ def test_kalam_submission_uploads_grades_and_rewards():
     rpc = next(x for x in log if x[0] == "rpc")[2]
     assert rpc["p_kind"] == "kalam" and rpc["p_xp"] == 44
     assert at.session_state["kalam_flash"][0] == "success"
+
+
+def test_teacher_dashboard_shows_class_recap():
+    at = _app("dashboard").run()
+    assert not at.exception
+    metrics = {m.label: m.value for m in at.metric}
+    assert metrics["Jumlah siswa"] == "2"
+    assert metrics["Rata-rata skor"] == "65.0"                    # (90 + 40) / 2
+    table = at.dataframe[0].value
+    assert list(table["Nama"]) == ["Aisyah", "Budi"]
+    assert list(table["Kitābah"]) == [40.0, 90.0]
+    assert len(at.get("download_button")) == 1
+    assert any("Keluarkan" in b.label for b in at.button)       # detail siswa tampil
 
 
 def test_journal_empty_state():

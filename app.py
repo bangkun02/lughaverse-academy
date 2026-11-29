@@ -35,7 +35,11 @@ def pages_for(role: str) -> list:
         )
         return list(nav.PAGES.values())
     if role == "guru":
-        return [st.Page(guru.kelas, title="Kelas Saya", icon=":material/groups:", url_path="kelas", default=True)]
+        return [
+            st.Page(guru.dashboard, title="Dashboard", icon=":material/monitoring:",
+                    url_path="dashboard", default=True),
+            st.Page(guru.kelas, title="Kelas Saya", icon=":material/groups:", url_path="kelas"),
+        ]
     if role == "admin":
         return [st.Page(admin.pengajuan_guru, title="Pengajuan Guru", icon=":material/how_to_reg:",
                         url_path="pengajuan-guru", default=True)]
