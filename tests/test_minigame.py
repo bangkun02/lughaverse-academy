@@ -38,6 +38,27 @@ def test_questions_have_one_correct_unique_answer():
             assert by_id[q["soal"]] == correct
 
 
+def test_similar_meanings_are_detected():
+    assert minigame.similar_meaning("guru (lk)", "guru (pr)")
+    assert minigame.similar_meaning("taman", "taman yang indah")
+    assert minigame.similar_meaning("paman (saudara ayah)", "paman (saudara ibu)")
+    assert minigame.similar_meaning("saya - namaku", "saya")
+    assert not minigame.similar_meaning("bahasa Arab", "bahasa Inggris")
+    assert not minigame.similar_meaning("fisika", "laboratorium fisika")
+
+
+def test_all_worlds_never_offer_two_correct_answers():
+    from lughaverse.content import load_worlds
+    worlds = {w["id"]: load_world(w["id"]) for w in load_worlds()}
+    pool = minigame.vocab_pool(worlds, list(worlds))
+    for student in ("a", "b", "c", "d", "e"):
+        for q in minigame.daily_questions(pool, student, DAY):
+            answer = q["pilihan"][q["jawaban"]]
+            if q["jenis"] == "ar_id":
+                others = [p for p in q["pilihan"] if p != answer]
+                assert not any(minigame.similar_meaning(answer, o) for o in others), q
+
+
 def test_too_small_pool_gives_no_questions():
     pool = minigame.vocab_pool(WORLDS, [1])[:3]
     assert minigame.daily_questions(pool, "s", DAY) == []

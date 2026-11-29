@@ -8,6 +8,7 @@
 """
 
 import random
+import re
 from datetime import date
 
 QUESTIONS_PER_DAY = 10
@@ -27,6 +28,18 @@ def vocab_pool(worlds: dict[int, dict], open_world_ids: list[int]) -> list[dict]
                     seen.add(k["ar"])
                     pool.append({"ar": k["ar"], "id": k["id"], "world_id": wid})
     return pool
+
+
+def _meaning_base(meaning: str) -> str:
+    """Inti arti tanpa keterangan: 'paman (saudara ayah)' → 'paman', 'saya - namaku' → 'saya'."""
+    return re.split(r"[(\-–]", meaning)[0].strip().lower()
+
+
+def similar_meaning(a: str, b: str) -> bool:
+    """True jika dua arti terlalu mirip untuk dijadikan pengecoh satu sama lain,
+    misalnya 'guru (lk)' dan 'guru', atau 'taman' dan 'taman yang indah'."""
+    ka, kb = _meaning_base(a), _meaning_base(b)
+    return ka == kb or ka.startswith(kb + " ") or kb.startswith(ka + " ")
 
 
 def words_of_the_day(pool: list[dict], day: date, k: int = WORDS_OF_THE_DAY) -> list[dict]:
@@ -53,7 +66,10 @@ def daily_questions(pool: list[dict], student_id: str, day: date,
         kind = "ar_id" if i % 2 == 0 else "id_ar"
         field = "id" if kind == "ar_id" else "ar"
         # pengecoh: kata lain yang artinya juga berbeda, supaya tidak ada dua jawaban benar
-        distractors = [w for w in pool if w is not word and w["id"] != word["id"] and w["ar"] != word["ar"]]
+        distractors = [w for w in pool if w is not word and w["ar"] != word["ar"]
+                       and not similar_meaning(w["id"], word["id"])]
+        if len(distractors) < OPTIONS - 1:
+            continue
         options = [w[field] for w in rng.sample(distractors, OPTIONS - 1)] + [word[field]]
         rng.shuffle(options)
         questions.append({
