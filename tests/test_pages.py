@@ -139,6 +139,15 @@ def _app(page: str, activity_id: str | None = None):
             guru.dashboard()
             return
 
+        if page.startswith("world02"):
+            st.session_state.world_id = 2
+            if page == "world02_unlocked":   # semua latihan World 01 sudah lulus
+                from lughaverse.content import load_world
+                st.session_state.fake_data = {"attempts": [
+                    {"activity_id": a["id"], "score": 80} for a in load_world(1)["latihan"]]}
+            world.render()
+            return
+
         if page.startswith("minigame"):
             if page == "minigame_capped":   # sudah dapat 40 XP mini-game hari ini
                 st.session_state.fake_data = {"activity_log": [{"xp_delta": 40}]}
@@ -158,6 +167,21 @@ def test_world_page_shows_materials_and_exercises():
     assert any("Hiwār 1" in t for t in titles)
     labels = [b.label for b in at.button]
     assert labels.count("Kerjakan") == 6
+
+
+def test_world02_locked_until_world01_done():
+    at = _app("world02_locked").run()
+    assert not at.exception
+    assert any("terkunci" in w.value for w in at.warning)
+
+
+def test_world02_opens_after_world01_and_shows_content():
+    at = _app("world02_unlocked").run()
+    assert not at.exception
+    titles = [e.label for e in at.expander]
+    assert any("anggota keluarga" in t for t in titles)
+    assert any("حُرُوْفُ الْجَرِّ" in t for t in titles)
+    assert [b.label for b in at.button].count("Kerjakan") == 6
 
 
 def test_submitting_exercise_grades_and_saves():

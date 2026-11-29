@@ -1,0 +1,306 @@
+# World 02 — الْأُسْرَةُ (Keluarga)
+# Sumber: Buku Siswa Bahasa Arab MA Kelas X, Kemenag RI 2025, hal. 29–65.
+#
+# STATUS PEMERIKSAAN
+#   Teks Arab disalin dari gambar halaman buku. Harakat perlu diperiksa guru.
+#   Latihan bertanda `perlu_dicek: true` memakai kunci jawaban yang DIDUGA dari teks,
+#   karena buku tidak mencantumkan kuncinya (jawabannya ada di audio).
+#   Soal bertanda `sumber: tambahan` tidak ada di buku; disusun dari contoh/teks buku.
+
+id: 2
+
+materi:
+  - id: w02-mufradat-usrah
+    jenis: mufradat
+    judul: Kosakata anggota keluarga
+    halaman: "37–38, 51"
+    media: w02_hal037_a.mp4
+    kata:
+      - { ar: "جَدٌّ", id: "kakek" }
+      - { ar: "جَدَّةٌ", id: "nenek" }
+      - { ar: "أَبٌ", id: "ayah" }
+      - { ar: "أُمٌّ", id: "ibu" }
+      - { ar: "عَمٌّ", id: "paman (saudara ayah)" }
+      - { ar: "عَمَّةٌ", id: "bibi (saudara ayah)" }
+      - { ar: "خَالٌ", id: "paman (saudara ibu)" }
+      - { ar: "خَالَةٌ", id: "bibi (saudara ibu)" }
+      - { ar: "أَخٌ", id: "saudara laki-laki" }
+      - { ar: "أُخْتٌ", id: "saudara perempuan" }
+      - { ar: "اِبْنُ عَمٍّ", id: "sepupu laki-laki (anak paman dari ayah)" }
+      - { ar: "بِنْتُ عَمٍّ", id: "sepupu perempuan (anak paman dari ayah)" }
+      - { ar: "اِبْنُ خَالٍ", id: "sepupu laki-laki (anak paman dari ibu)" }
+      - { ar: "بِنْتُ خَالٍ", id: "sepupu perempuan (anak paman dari ibu)" }
+      - { ar: "زَوْجٌ", id: "suami" }
+      - { ar: "زَوْجَةٌ", id: "istri" }
+      - { ar: "اِبْنٌ", id: "anak laki-laki" }
+      - { ar: "بِنْتٌ", id: "anak perempuan" }
+      - { ar: "حَفِيْدٌ", id: "cucu laki-laki" }
+      - { ar: "حَفِيْدَةٌ", id: "cucu perempuan" }
+
+  - id: w02-mufradat-bait
+    jenis: mufradat
+    judul: Kosakata rumah
+    halaman: "39–40"
+    media: w02_hal039_a.mp4
+    kata:
+      - { ar: "اَلْبَيْتُ", id: "rumah" }
+      - { ar: "غُرْفَةُ الِاسْتِقْبَالِ", id: "ruang tamu" }
+      - { ar: "غُرْفَةُ الْجُلُوْسِ", id: "ruang keluarga" }
+      - { ar: "غُرْفَةُ الْأَكْلِ", id: "ruang makan" }
+      - { ar: "غُرْفَةُ الْمَكْتَبِ", id: "ruang belajar/kerja" }
+      - { ar: "غُرْفَةُ النَّوْمِ", id: "kamar tidur" }
+      - { ar: "مَطْبَخٌ", id: "dapur" }
+      - { ar: "حَمَّامٌ", id: "kamar mandi" }
+      - { ar: "حَدِيْقَةٌ جَمِيْلَةٌ", id: "taman yang indah" }
+      - { ar: "شُبَّاكٌ", id: "jendela" }
+      - { ar: "سَرِيْرٌ", id: "tempat tidur" }
+      - { ar: "خِزَانَةٌ", id: "lemari" }
+      - { ar: "طَاوِلَةٌ", id: "meja" }
+      - { ar: "كُرْسِيٌّ", id: "kursi" }
+      - { ar: "جِهَازُ تِلْفِزْيُوْنٍ جَدِيْدٌ", id: "televisi baru" }
+      - { ar: "جِهَازُ كُمْبِيُوْتَرٍ قَدِيْمٌ", id: "komputer lama" }
+      - { ar: "مِصْبَاحٌ صَغِيْرٌ", id: "lampu kecil" }
+
+  - id: w02-hiwar-1
+    jenis: hiwar
+    judul: "Hiwār 1 — Foto keluarga Musa"
+    halaman: "36–37"
+    baris:
+      - { nama: "هَارُوْنُ", teks: "السَّلَامُ عَلَيْكُمْ" }
+      - { nama: "مُوْسَى", teks: "وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللّٰهِ. أَهْلًا وَسَهْلًا" }
+      - { nama: "هَارُوْنُ", teks: "أَهْلًا بِكَ" }
+      - { nama: "مُوْسَى", teks: "تَفَضَّلْ، اِجْلِسْ، مِنْ فَضْلِكَ" }
+      - { nama: "هَارُوْنُ", teks: "شُكْرًا" }
+      - { nama: "مُوْسَى", teks: "أَنَا مَسْرُوْرٌ بِزِيَارَتِكَ" }
+      - { nama: "هَارُوْنُ", teks: "يَا لَهَا مِنْ صُوْرَةٍ رَائِعَةٍ! هَلْ هٰذِهِ صُوْرَةُ أُسْرَتِكَ؟" }
+      - { nama: "مُوْسَى", teks: "نَعَمْ، هٰذِهِ صُوْرَةُ أُسْرَتِي" }
+      - { nama: "هَارُوْنُ", teks: "مَنْ هٰؤُلَاءِ؟" }
+      - { nama: "مُوْسَى", teks: "هٰذَا أَبِي، اسْمُهُ إِبْرَاهِيْمُ، هٰذِهِ أُمِّي اسْمُهَا رُقَيَّةُ" }
+      - { nama: "هَارُوْنُ", teks: "وَمَنْ هٰذِهِ؟" }
+      - { nama: "مُوْسَى", teks: "هٰذِهِ أُخْتِي، اسْمُهَا حَفْصَةُ. وَهٰذَا أَخِي اسْمُهُ صَالِحٌ" }
+      - { nama: "هَارُوْنُ", teks: "هَلْ هٰذِهِ صُوْرَتُكَ؟" }
+      - { nama: "مُوْسَى", teks: "نَعَمْ، هٰذِهِ صُوْرَتِي" }
+
+  - id: w02-hiwar-2
+    jenis: hiwar
+    judul: "Hiwār 2 — Rumah Mahmudah"
+    halaman: "37"
+    baris:
+      - { nama: "مَحْمُوْدَةُ", teks: "اُنْظُرِي إِلَى هٰذِهِ الصُّوْرَةِ" }
+      - { nama: "كَامِلَةُ", teks: "بَيْتُكِ كَبِيْرٌ وَجَمِيْلٌ" }
+      - { nama: "مَحْمُوْدَةُ", teks: "وَهٰذِهِ صُوْرَةُ أُسْرَتِي" }
+      - { nama: "كَامِلَةُ", teks: "أَنْتِ تَجْلِسِيْنَ فِي غُرْفَةِ الْجُلُوْسِ" }
+      - { nama: "مَحْمُوْدَةُ", teks: "صَحِيْحٌ! وَهٰذِهِ غُرْفَةُ الْأَكْلِ. نَحْنُ نَأْكُلُ فِيْهَا" }
+      - { nama: "كَامِلَةُ", teks: "وَهٰذِهِ غُرْفَةُ الْمَكْتَبِ، أَلَيْسَ كَذٰلِكَ؟" }
+      - { nama: "مَحْمُوْدَةُ", teks: "بَلَى، أَقْرَأُ وَأَكْتُبُ وَأَدْرُسُ هُنَا. وَهٰذَا مَطْبَخٌ، هُنَا تَطْبُخُ أُمِّي الطَّعَامَ" }
+      - { nama: "كَامِلَةُ", teks: "عَلَى فِكْرَةٍ، أَيْنَ غُرَفُ النَّوْمِ؟" }
+      - { nama: "مَحْمُوْدَةُ", teks: "غُرَفُ النَّوْمِ فِي الطَّابِقِ الْعُلْوِيِّ" }
+
+  - id: w02-tarakib-mudzakkar
+    jenis: tarakib
+    judul: "الْمُذَكَّرُ وَالْمُؤَنَّثُ وَاسْمُ الْإِشَارَةِ"
+    halaman: "51–52"
+    penjelasan: >
+      Mudzakkar adalah isim yang menunjukkan laki-laki (جَدٌّ، أَبٌ، أَخٌ).
+      Muannats adalah isim yang menunjukkan perempuan, umumnya ditandai ta' marbuthah (جَدَّةٌ، عَمَّةٌ)
+      atau alif maqshurah (حُسْنَى، زُلْفَى). Ada juga muannats tanpa tanda, seperti أُمٌّ، زَيْنَبُ، هِنْدٌ.
+      Isim isyarah dan ḍamīr mengikuti jenisnya: هٰذَا/ذٰلِكَ dan هُوَ untuk mudzakkar,
+      هٰذِهِ/تِلْكَ dan هِيَ untuk muannats.
+    tabel:
+      kolom: ["Mudzakkar", "Muannats", "Keterangan"]
+      baris:
+        - ["هٰذَا", "هٰذِهِ", "ini (dekat)"]
+        - ["ذٰلِكَ", "تِلْكَ", "itu (jauh)"]
+        - ["هُوَ", "هِيَ", "dia"]
+        - ["اِسْمُهُ", "اِسْمُهَا", "namanya"]
+        - ["هٰذَا أَبِي", "هٰذِهِ أُمِّي", "ini ayahku / ini ibuku"]
+        - ["طَالِبٌ نَشِيْطٌ", "طَالِبَةٌ نَشِيْطَةٌ", "siswa yang rajin"]
+        - ["بَيْتٌ صَغِيْرٌ", "غُرْفَةٌ نَظِيْفَةٌ", "rumah kecil / kamar bersih"]
+
+  - id: w02-tarakib-jar
+    jenis: tarakib
+    judul: "حُرُوْفُ الْجَرِّ (kata depan)"
+    halaman: "53–54"
+    penjelasan: >
+      Huruf jar adalah kata depan. Isim sesudahnya dibaca majrur (kasrah), misalnya إِلَى الْمَدْرَسَةِ.
+    tabel:
+      kolom: ["Huruf jar", "Arti", "Contoh"]
+      baris:
+        - ["إِلَى", "ke, kepada, sampai", "أَنَا أَذْهَبُ إِلَى الْمَدْرَسَةِ"]
+        - ["بِـ", "di, dengan, karena", "زُلْفَى طَالِبَةٌ بِالْجَامِعَةِ"]
+        - ["فِيْ", "di, di dalam, pada", "أُسْرَتِي تَسْكُنُ فِي بَيْتٍ كَبِيْرٍ"]
+        - ["عَنْ", "dari, tentang", "بَيْتِي بَعِيْدٌ عَنِ الْمَدِيْنَةِ"]
+        - ["عَلَى", "di atas, kepada", "عَلَى الرَّفِّ كُتُبُ الْقِصَّةِ"]
+        - ["مِنْ", "dari, termasuk", "بَيْتِي قَرِيْبٌ مِنَ الْمَدْرَسَةِ"]
+        - ["لِـ", "untuk, kepunyaan", "لِكُلِّ غُرْفَةِ النَّوْمِ سَرِيْرٌ صَغِيْرٌ"]
+        - ["كَـ", "seperti", "آلَاتٌ مَطْبَخِيَّةٌ كَالْحَلَّةِ وَالْغَلَّايَةِ"]
+        - ["عِنْدَ", "mempunyai, di, pada", "عِنْدِي بَيْتٌ بَسِيْطٌ وَنَظِيْفٌ"]
+        - ["مَعَ", "bersama", "أَنَا أَطْبُخُ الطَّعَامَ مَعَ أُمِّي"]
+
+latihan:
+  # ------------------------------------------------------------- ISTIMA'
+  - id: w02-istima-01
+    maharah: istima
+    judul: "Benar atau salah — rumahku"
+    halaman: "44"
+    media: w02_hal044_a.mp3
+    perintah: "عَيِّنِ الصَّحِيْحَ أَوِ الْخَطَأَ حَسْبَ مَا تَسْتَمِعُ مِنَ الْجُمَلِ"
+    perintah_id: Dengarkan audio, lalu tentukan apakah pernyataan berikut benar atau salah.
+    perlu_dicek: true
+    soal:
+      - { id: q1, tipe: benar_salah, pertanyaan: "اَلْبَيْتُ صَغِيْرٌ وَجَمِيْلٌ", jawaban: false }
+      - { id: q2, tipe: benar_salah, pertanyaan: "أُخْتِي تَطْبُخُ الطَّعَامَ فِي الْمَطْبَخِ", jawaban: false }
+      - { id: q3, tipe: benar_salah, pertanyaan: "أَقْرَأُ الدَّرْسَ فِي غُرْفَةِ الْمَكْتَبِ", jawaban: true }
+
+  # ------------------------------------------------------------- KALAM
+  - id: w02-kalam-01
+    maharah: kalam
+    judul: Ceritakan keluargamu
+    halaman: "50"
+    soal:
+      - id: q1
+        tipe: rekam_suara
+        perintah: "تَكَلَّمْ عَنْ أُسْرَتِكَ فِي سِتِّ جُمَلٍ أَوْ أَكْثَرَ"
+        perintah_id: >
+          Ceritakan keluargamu dalam bahasa Arab, minimal 6 kalimat: siapa saja anggota keluargamu,
+          nama mereka, pekerjaan atau sekolahnya, dan sifat mereka. Kamu boleh melihat foto keluargamu.
+        konteks_untuk_ai: >
+          Siswa kelas X MA menceritakan keluarganya (الأسرة). Kosakata dan struktur yang dipelajari:
+          هذا أبي، هذه أمي، اسمه، اسمها، أخي، أختي، جد، جدة، عم، خال، mudzakkar–muannats,
+          isim isyarah هذا/هذه, ḍamīr هو/هي, dan huruf jar.
+        kosakata_target: ["هٰذَا أَبِي", "هٰذِهِ أُمِّي", "اِسْمُهُ", "اِسْمُهَا", "أَخِي", "أُخْتِي"]
+        min_kalimat: 6
+
+  # ------------------------------------------------------------- QIRA'AH
+  - id: w02-qiraah-01
+    maharah: qiraah
+    judul: "Bacaan (1) — الْأُسْرَةُ السَّعِيْدَةُ"
+    halaman: "55–56"
+    teks: >
+      هٰذِهِ أُسْرَةُ السَّيِّدِ حَسَنٍ. السَّيِّدُ حَسَنٌ لَهُ زَوْجَةٌ وَهِيَ السَّيِّدَةُ مَرْيَمُ. السَّيِّدُ حَسَنٌ وَالسَّيِّدَةُ
+      مَرْيَمُ لَهُمَا بِنْتٌ وَاحِدَةٌ وَابْنَانِ اثْنَانِ. الْبِنْتُ اسْمُهَا زُلْفَى وَالِابْنَانِ هُمَا زَكَرِيَّا وَيَحْيَى.
+      السَّيِّدُ حَسَنٌ مُدَرِّسٌ بِالْمَدْرَسَةِ الثَّانَوِيَّةِ الْحُكُوْمِيَّةِ. هُوَ أَبٌ مُطَاعٌ. وَالسَّيِّدَةُ مَرْيَمُ رَبَّةُ الْبَيْتِ.
+      هِيَ أُمٌّ بَسِيْطَةٌ عَطُوْفَةٌ.
+      زُلْفَى طَالِبَةٌ بِالْجَامِعَةِ، هِيَ ابْنَةٌ مُطِيْعَةٌ. أَمَّا أَخُوْهَا زَكَرِيَّا تِلْمِيْذٌ فِي الْمَدْرَسَةِ الْمُتَوَسِّطَةِ.
+      وَيَحْيَى تِلْمِيْذٌ فِي الْمَدْرَسَةِ الِابْتِدَائِيَّةِ. هُمَا وَلَدَانِ نَشِيْطَانِ.
+      وَالْأُسْرَةُ فَضْلٌ مِنَ اللّٰهِ. السَّيِّدُ حَسَنٌ يَرْحَمُ زَوْجَتَهُ وَأَوْلَادَهُ. وَالْأَوْلَادُ يُكْرِمُوْنَ وَالِدَيْهِمْ.
+      هُمْ يَتَحَابُّوْنَ وَيَتَعَامَلُوْنَ مُعَامَلَةً حَسَنَةً.
+    perintah_id: Baca teks, lalu kerjakan soal di bawahnya.
+    soal:
+      - id: q1
+        tipe: pilihan_ganda
+        pertanyaan: "مَنْ رَئِيْسُ هٰذِهِ الْأُسْرَةِ؟"
+        pilihan: ["السَّيِّدُ حَسَنٌ", "السَّيِّدَةُ مَرْيَمُ", "زَكَرِيَّا", "يَحْيَى"]
+        jawaban: 0
+      - id: q2
+        tipe: pilihan_ganda
+        pertanyaan: "مَا اسْمُ بِنْتِ السَّيِّدِ حَسَنٍ وَالسَّيِّدَةِ مَرْيَمَ؟"
+        pilihan: ["زُلْفَى", "مَرْيَمُ", "حَفْصَةُ", "رُقَيَّةُ"]
+        jawaban: 0
+      - id: q3
+        tipe: pilihan_ganda
+        pertanyaan: "مَنْ هِيَ زُلْفَى؟"
+        pilihan: ["طَالِبَةٌ بِالْجَامِعَةِ", "رَبَّةُ الْبَيْتِ", "تِلْمِيْذَةٌ فِي الْمَدْرَسَةِ الِابْتِدَائِيَّةِ", "مُدَرِّسَةٌ"]
+        jawaban: 0
+      - id: q4
+        tipe: pilihan_ganda
+        pertanyaan: "وَمَنْ هُوَ يَحْيَى؟"
+        pilihan:
+          - "تِلْمِيْذٌ فِي الْمَدْرَسَةِ الِابْتِدَائِيَّةِ"
+          - "تِلْمِيْذٌ فِي الْمَدْرَسَةِ الْمُتَوَسِّطَةِ"
+          - "طَالِبٌ بِالْجَامِعَةِ"
+          - "مُدَرِّسٌ بِالْمَدْرَسَةِ الثَّانَوِيَّةِ"
+        jawaban: 0
+      - { id: q5, tipe: benar_salah, pertanyaan: "السَّيِّدُ حَسَنٌ زَوْجُ السَّيِّدَةِ مَرْيَمَ", jawaban: true }
+      - { id: q6, tipe: benar_salah, pertanyaan: "السَّيِّدَةُ مَرْيَمُ مُدَرِّسَةٌ بِالْمَدْرَسَةِ الثَّانَوِيَّةِ", jawaban: false, sumber: tambahan }
+      - { id: q7, tipe: benar_salah, pertanyaan: "زَكَرِيَّا تِلْمِيْذٌ فِي الْمَدْرَسَةِ الِابْتِدَائِيَّةِ", jawaban: false, sumber: tambahan }
+
+  - id: w02-qiraah-02
+    maharah: qiraah
+    judul: "Bacaan (2) — Keluarga Hafizh"
+    halaman: "56–57"
+    teks: >
+      أَنَا حَافِظٌ. هٰذِهِ أُسْرَتِي. السَّيِّدُ سَعِيْدٌ وَالِدِي وَالسَّيِّدَةُ فَرْحَانَةُ وَالِدَتِي. هُمَا وَالِدَايَ.
+      السَّيِّدَةُ مَيْمُوْنَةُ جَدَّتِي وَالسَّيِّدُ تَوْفِيْقٌ جَدِّي. أَنَا ابْنُ السَّيِّدِ سَعِيْدٍ وَالسَّيِّدَةِ فَرْحَانَةَ.
+      وَرُقَيَّةُ بِنْتُهُمَا. رُقَيَّةُ أُخْتِي وَأَنَا أَخُوْهَا.
+      السَّيِّدَةُ لَيْلِيَّةُ أُخْتُ السَّيِّدِ سَعِيْدٍ. فَرِيْحَةُ ابْنَةُ السَّيِّدَةِ لَيْلِيَّةَ وَالسَّيِّدِ عُمَرَ، وَمُحَمَّدٌ مَسْرُوْرٌ ابْنُهُمَا.
+      أَبِي خَالُ مَسْرُوْرٍ وَفَرِيْحَةَ. وَالسَّيِّدَةُ لَيْلِيَّةُ عَمَّتِي وَعَمَّةُ رُقَيَّةَ.
+      أَنَا حَفِيْدُ السَّيِّدَةِ مَيْمُوْنَةَ وَالسَّيِّدِ تَوْفِيْقٍ. وَرُقَيَّةُ حَفِيْدَتُهُمَا. أَنَا وَرُقَيَّةُ وَفَرِيْحَةُ وَمُحَمَّدٌ مَسْرُوْرٌ
+      أَحْفَادُهُمَا. فَرِيْحَةُ ابْنَةُ عَمَّتِي، وَمُحَمَّدٌ مَسْرُوْرٌ ابْنُهَا.
+      نَحْنُ أَبْنَاءٌ مُطِيْعُوْنَ. نَفْعَلُ مَا يَأْمُرُ بِنَا الْوَالِدَانِ وَلَا نُخَالِفُهُمَا. نُكْرِمُ وَالِدَيْنَا وَنُحْسِنُ إِلَيْهِمَا.
+      وَإِذَا تَكَلَّمْنَا مَعَهُمَا لَا نَرْفَعُ أَصْوَاتَنَا أَمَامَهُمَا. وَنَسْتَأْذِنُ عِنْدَ الْغِيَابِ مِنَ الْبَيْتِ.
+      وَهٰذِهِ هِيَ مِنْ آدَابِ الْوَلَدِ مَعَ الْوَالِدِ.
+    perintah_id: Baca teks dengan teliti (perhatikan hubungan kekerabatannya), lalu jawab soal.
+    soal:
+      - id: q1
+        tipe: pilihan_ganda
+        pertanyaan: "مَنْ أَبُو حَافِظٍ؟"
+        pilihan: ["السَّيِّدُ سَعِيْدٌ", "السَّيِّدُ تَوْفِيْقٌ", "السَّيِّدُ عُمَرُ", "مُحَمَّدٌ مَسْرُوْرٌ"]
+        jawaban: 0
+      - id: q2
+        tipe: pilihan_ganda
+        pertanyaan: "مَنْ أُمُّ فَرِيْحَةَ؟"
+        pilihan: ["السَّيِّدَةُ لَيْلِيَّةُ", "السَّيِّدَةُ فَرْحَانَةُ", "السَّيِّدَةُ مَيْمُوْنَةُ", "رُقَيَّةُ"]
+        jawaban: 0
+      - id: q3
+        tipe: pilihan_ganda
+        pertanyaan: "مَا اسْمُ جَدِّ رُقَيَّةَ؟"
+        pilihan: ["السَّيِّدُ تَوْفِيْقٌ", "السَّيِّدُ سَعِيْدٌ", "السَّيِّدُ عُمَرُ", "حَافِظٌ"]
+        jawaban: 0
+      - id: q4
+        tipe: pilihan_ganda
+        pertanyaan: "مَنْ عَمَّةُ رُقَيَّةَ؟"
+        pilihan: ["السَّيِّدَةُ لَيْلِيَّةُ", "السَّيِّدَةُ فَرْحَانَةُ", "فَرِيْحَةُ", "السَّيِّدَةُ مَيْمُوْنَةُ"]
+        jawaban: 0
+      - id: q5
+        tipe: pilihan_ganda
+        pertanyaan: "مَا اسْمُ خَالِ مُحَمَّدٍ مَسْرُوْرٍ؟"
+        pilihan: ["السَّيِّدُ سَعِيْدٌ", "السَّيِّدُ عُمَرُ", "السَّيِّدُ تَوْفِيْقٌ", "حَافِظٌ"]
+        jawaban: 0
+      - id: q6
+        tipe: pilihan_ganda
+        pertanyaan: "مَنْ هِيَ السَّيِّدَةُ مَيْمُوْنَةُ؟"
+        pilihan: ["جَدَّةُ حَافِظٍ", "أُمُّ حَافِظٍ", "عَمَّةُ حَافِظٍ", "أُخْتُ حَافِظٍ"]
+        jawaban: 0
+      - id: q7
+        tipe: pilihan_ganda
+        pertanyaan: "كَيْفَ يُكْرِمُ الْوَلَدُ الْوَالِدَ؟"
+        pilihan:
+          - "يَفْعَلُ مَا يَأْمُرُ بِهِ الْوَالِدَانِ وَلَا يُخَالِفُهُمَا"
+          - "يَرْفَعُ صَوْتَهُ أَمَامَهُمَا"
+          - "يَخْرُجُ مِنَ الْبَيْتِ بِلَا اسْتِئْذَانٍ"
+          - "يَلْعَبُ طُوْلَ الْيَوْمِ"
+        jawaban: 0
+
+  # ------------------------------------------------------------- KITABAH
+  - id: w02-kitabah-01
+    maharah: kitabah
+    judul: "Isim isyarah dan ḍamīr yang tepat"
+    halaman: "52–53"
+    perintah: "اِخْتَرِ الصَّحِيْحَ مِمَّا بَيْنَ الْقَوْسَيْنِ"
+    perintah_id: Pilih kata yang tepat untuk mengisi bagian kosong.
+    soal:
+      - { id: q1, tipe: pilihan_ganda, pertanyaan: "(......) هٰذِهِ؟ هٰذِهِ صُوْرَتِي", pilihan: ["مَنْ", "مَا", "أَيْنَ"], jawaban: 1 }
+      - { id: q2, tipe: pilihan_ganda, pertanyaan: "أَيْنَ بَيْتُكَ؟ (......) فِي سُوْرَابَايَا", pilihan: ["هُوَ", "هِيَ", "أَنَا"], jawaban: 0 }
+      - { id: q3, tipe: pilihan_ganda, pertanyaan: "هَلْ أَنْتِ مُدَرِّسَةٌ؟ لَا، (......) مُوَظَّفَةٌ", pilihan: ["هِيَ", "أَنْتِ", "أَنَا"], jawaban: 2 }
+      - { id: q4, tipe: pilihan_ganda, pertanyaan: "(......) زُلْفَى، هِيَ صَدِيْقَتِي", pilihan: ["هٰذِهِ", "هٰذَا", "أَنَا"], jawaban: 0 }
+      - { id: q5, tipe: pilihan_ganda, pertanyaan: "عَلِيٌّ مُدَرِّسٌ مُجْتَهِدٌ، كِتَابُ(......) كَثِيْرٌ", pilihan: ["ـهَا", "ـهُ", "ـكَ", "ـيْ"], jawaban: 1 }
+      - { id: q6, tipe: pilihan_ganda, pertanyaan: "أُمِّي مُوَظَّفَةٌ، إِدَارَتُ(......) جَمِيْلَةٌ", pilihan: ["ـهَا", "ـهُ", "ـكَ", "ـيْ"], jawaban: 0 }
+      - { id: q7, tipe: pilihan_ganda, pertanyaan: "مَا اسْمُكِ؟ اِسْمُ(......) فَرِيْدَةُ", pilihan: ["ـهَا", "ـهُ", "ـكِ", "ـيْ"], jawaban: 3 }
+      - { id: q8, tipe: pilihan_ganda, pertanyaan: "هٰذِهِ زَمِيْلَتِي، اِسْمُ(......) سِيْنْتَا", pilihan: ["ـهَا", "ـهُ", "ـكَ", "ـيْ"], jawaban: 0 }
+
+  - id: w02-kitabah-02
+    maharah: kitabah
+    judul: "Huruf jar yang tepat"
+    halaman: "53–55"
+    perintah: "اِمْلَأِ الْفَرَاغَ بِأَدَاةِ جَرٍّ مُنَاسِبَةٍ"
+    perintah_id: Pilih huruf jar yang tepat untuk mengisi bagian kosong.
+    soal:
+      - { id: q1, tipe: pilihan_ganda, pertanyaan: "أَنَا أَذْهَبُ (......) الْمَدْرَسَةِ", pilihan: ["إِلَى", "عَنْ", "عَلَى", "كَـ"], jawaban: 0 }
+      - { id: q2, tipe: pilihan_ganda, pertanyaan: "بَيْتِي بَعِيْدٌ (......) الْمَدِيْنَةِ", pilihan: ["فِيْ", "عَنْ", "لِـ", "مَعَ"], jawaban: 1 }
+      - { id: q3, tipe: pilihan_ganda, pertanyaan: "بَيْتِي قَرِيْبٌ (......) الْمَدْرَسَةِ", pilihan: ["مِنَ", "عَلَى", "بِـ", "إِلَى"], jawaban: 0 }
+      - { id: q4, tipe: pilihan_ganda, pertanyaan: "أُسْرَتِي تَسْكُنُ (......) بَيْتٍ كَبِيْرٍ", pilihan: ["عَلَى", "عَنْ", "فِيْ", "كَـ"], jawaban: 2 }
+      - { id: q5, tipe: pilihan_ganda, pertanyaan: "(......) الرَّفِّ كُتُبُ الْقِصَّةِ كَثِيْرَةٌ", pilihan: ["عَلَى", "مِنْ", "عَنْ", "إِلَى"], jawaban: 0 }
+      - { id: q6, tipe: pilihan_ganda, pertanyaan: "أَنَا أَطْبُخُ الطَّعَامَ (......) أُمِّي فِي الْمَطْبَخِ", pilihan: ["مَعَ", "عَنْ", "عَلَى", "كَـ"], jawaban: 0 }
+      - { id: q7, tipe: pilihan_ganda, pertanyaan: "هَلْ (......)كَ كِتَابٌ؟ نَعَمْ، عِنْدِي كِتَابٌ", pilihan: ["عِنْدَ", "إِلَى", "عَنْ", "فِيْ"], jawaban: 0 }
+      - { id: q8, tipe: pilihan_ganda, pertanyaan: "زُلْفَى طَالِبَةٌ (......)الْجَامِعَةِ", pilihan: ["بِـ", "عَنْ", "إِلَى", "كَـ"], jawaban: 0 }
