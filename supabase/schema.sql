@@ -393,6 +393,37 @@ create policy "jurnal: lihat milik sendiri, siswa di kelas, atau admin"
   using (student_id = auth.uid() or public.teaches_student(student_id) or public.is_admin());
 
 -- ---------------------------------------------------------------------
+-- 5a. IZIN AKSES TABEL (GRANT)
+--     Proyek Supabase baru tidak otomatis memberi izin ke tabel yang dibuat lewat SQL.
+--     Tanpa ini muncul error 42501 "permission denied". RLS di atas tetap membatasi barisnya.
+-- ---------------------------------------------------------------------
+
+grant usage on schema public to anon, authenticated, service_role;
+
+grant select on table
+  public.profiles, public.teacher_requests, public.classes, public.class_members,
+  public.attempts, public.kalam_submissions, public.activity_log
+to authenticated;
+
+-- anon hanya dipakai untuk mengecek apakah tabel sudah ada; RLS tidak memberi baris apa pun ke anon
+grant select on table public.profiles to anon;
+
+grant insert, update, delete on table public.classes to authenticated;
+grant delete on table public.class_members to authenticated;
+grant insert on table public.attempts, public.kalam_submissions to authenticated;
+
+grant usage, select on all sequences in schema public to authenticated, service_role;
+grant all on all tables in schema public to service_role;
+
+grant execute on function public.my_role() to authenticated;
+grant execute on function public.is_admin() to authenticated;
+grant execute on function public.teaches_student(uuid) to authenticated;
+grant execute on function public.review_teacher_request(bigint, boolean, text) to authenticated;
+grant execute on function public.join_class(text) to authenticated;
+grant execute on function public.record_activity(uuid, text, text, text, integer, integer, jsonb)
+  to service_role;
+
+-- ---------------------------------------------------------------------
 -- 6. PENYIMPANAN FILE (Supabase Storage)
 --    media-buku    : audio/video dari buku Kemenag (bisa diputar semua pengguna login)
 --    rekaman-kalam : rekaman suara siswa, disimpan di folder <id_siswa>/...
