@@ -28,6 +28,7 @@ create table public.profiles (
 create table public.teacher_requests (
   id          bigint generated always as identity primary key,
   user_id     uuid not null references public.profiles (id) on delete cascade,
+  email       text,                              -- untuk email hasil persetujuan ke guru
   school_name text,
   note        text,
   status      text not null default 'menunggu'
@@ -161,8 +162,9 @@ begin
   );
 
   if requested = 'guru' then
-    insert into public.teacher_requests (user_id, school_name, note)
+    insert into public.teacher_requests (user_id, email, school_name, note)
     values (new.id,
+            new.email,
             new.raw_user_meta_data ->> 'school_name',
             new.raw_user_meta_data ->> 'note');
   end if;
