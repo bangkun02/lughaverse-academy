@@ -1,6 +1,9 @@
 # Kunci rahasia — jangan pernah di-upload ke GitHub
-.streamlit/secrets.toml
-.env
+# (termasuk salah nama seperti secrets.toml.toml atau secrets.toml.txt dari Windows)
+.streamlit/secrets*
+!.streamlit/secrets.toml.example
+*.env
+.env*
 
 # Media buku (±89 MB) — disimpan di Supabase Storage
 assets/
