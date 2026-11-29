@@ -15,21 +15,33 @@ def _app(page: str, activity_id: str | None = None):
 
         class Query:
             def __init__(self, log, table):
-                self.log, self.table = log, table
+                self.log, self.table, self.inserted = log, table, None
 
             def __getattr__(self, name):          # select, eq, order, limit, neq, ...
                 return lambda *a, **k: self
 
             def insert(self, row):
                 self.log.append(("insert", self.table, row))
+                self.inserted = dict(row, id=len(self.log))
+                return self
+
+            def update(self, values):
+                self.log.append(("update", self.table, values))
                 return self
 
             def execute(self):
-                return Result([])
+                return Result([self.inserted] if self.inserted else [])
 
         class Storage:
+            def __init__(self, log):
+                self.log = log
+
             def from_(self, bucket):
+                self.bucket = bucket
                 return self
+
+            def upload(self, path, data, options):
+                self.log.append(("upload", self.bucket, path, options))
 
             def create_signed_url(self, path, ttl):
                 raise RuntimeError("belum diunggah")
@@ -37,7 +49,7 @@ def _app(page: str, activity_id: str | None = None):
         class FakeClient:
             def __init__(self):
                 self.log = st.session_state.setdefault("fake_log", [])
-                self.storage = Storage()
+                self.storage = Storage(self.log)
 
             def table(self, name):
                 return Query(self.log, name)
@@ -56,18 +68,45 @@ def _app(page: str, activity_id: str | None = None):
                    "xp": 0, "dinar": 0, "current_streak": 0, "last_active_date": None}
 
         import lughaverse.auth as auth
+        import views.kalam as kalam
         import views.latihan as latihan
         import views.siswa as siswa
         import views.world as world
         auth.current_profile = lambda refresh=False: profile
-        for mod in (world, latihan, siswa):
+        for mod in (world, latihan, siswa, kalam):
             mod.current_profile = auth.current_profile
             mod.user_client = lambda: fake
         latihan.service_client = lambda: fake
+        kalam.service_client = lambda: fake
 
         st.session_state.setdefault("world_id", 1)
         if activity_id:
             st.session_state.setdefault("activity_id", activity_id)
+
+        if page == "kalam_submit":
+            # Kirim satu rekaman dengan penilai AI tiruan (sekali saja; st.rerun memicu run ulang)
+            import io
+            import wave
+
+            import lughaverse.kalam_ai as kalam_ai
+            kalam_ai.groq_ready = lambda: True
+            kalam_ai.assess = lambda audio, name, q: kalam_ai.KalamResult(
+                transcript="اسمي أحمد أنا من باندونج", scores={"isi": 4, "kosakata": 4,
+                                                             "tarakib": 3, "kelengkapan": 3},
+                total=87.5, feedback="Bagus!", corrections=[], sentence_count=6)
+            if not st.session_state.get("sent"):
+                st.session_state.sent = True
+                buf = io.BytesIO()
+                with wave.open(buf, "wb") as w:
+                    w.setnchannels(1)
+                    w.setsampwidth(2)
+                    w.setframerate(16000)
+                    w.writeframes(b"\x00\x01" * 16000 * 5)
+                recording = type("Rec", (), {"getvalue": lambda s: buf.getvalue()})()
+                act = latihan._find_activity(1, "w01-kalam-01")
+                kalam._submit_recording(recording, act["soal"][0], act, 1, profile)
+            return
+
         {"world": world.render, "latihan": latihan.render, "jurnal": siswa.jurnal}[page]()
 
     return AppTest.from_function(script, args=(page, activity_id), default_timeout=30)
@@ -113,10 +152,34 @@ def test_unanswered_questions_are_reported():
         x[0] == "insert" for x in at.session_state["fake_log"])
 
 
-def test_kalam_page_shows_coming_soon():
+def test_kalam_page_without_groq_key_still_allows_recording():
     at = _app("latihan", "w01-kalam-01").run()
     assert not at.exception
-    assert any("sedang disiapkan" in i.value for i in at.info)
+    assert any("belum aktif" in i.value for i in at.info)
+
+
+def test_kalam_submission_uploads_grades_and_rewards():
+    at = _app("kalam_submit").run()
+    assert not at.exception
+    log = at.session_state["fake_log"]
+
+    upload = next(x for x in log if x[0] == "upload")
+    assert upload[1] == "rekaman-kalam"
+    assert upload[2].startswith("u1/w01-kalam-01_q1_")          # folder milik siswa sendiri
+
+    sub = next(x for x in log if x[0] == "insert" and x[1] == "kalam_submissions")[2]
+    assert sub["status"] == "diproses"
+
+    attempt = next(x for x in log if x[0] == "insert" and x[1] == "attempts")[2]
+    assert attempt["maharah"] == "kalam" and attempt["score"] == 87.5
+    assert attempt["xp_earned"] == 44                           # round(87.5 / 2)
+
+    graded = next(x for x in log if x[0] == "update" and x[1] == "kalam_submissions")[2]
+    assert graded["status"] == "dinilai" and graded["total_score"] == 87.5
+
+    rpc = next(x for x in log if x[0] == "rpc")[2]
+    assert rpc["p_kind"] == "kalam" and rpc["p_xp"] == 44
+    assert at.session_state["kalam_flash"][0] == "success"
 
 
 def test_journal_empty_state():

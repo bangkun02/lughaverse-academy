@@ -1,0 +1,40 @@
+# Rubrik penilaian kalām (dipakai AI). Setiap aspek diberi skor 1–4.
+# Skor akhir = jumlah skor ÷ (4 × jumlah aspek) × 100.
+# Catatan: AI menilai dari TRANSKRIP suara, jadi makhraj dan tajwid tidak ikut dinilai.
+
+aspek:
+  - id: isi
+    nama: Kesesuaian isi
+    deskripsi: Jawaban sesuai dengan perintah tugas dan tema World.
+    level:
+      4: Seluruh isi sesuai tugas dan semua poin yang diminta disebutkan.
+      3: Sebagian besar isi sesuai tugas, ada 1 poin yang terlewat.
+      2: Hanya sebagian isi yang sesuai tugas, beberapa poin terlewat.
+      1: Isi tidak sesuai tugas atau hampir tidak ada.
+
+  - id: kosakata
+    nama: Kosakata
+    deskripsi: Memakai kosakata World dengan tepat.
+    level:
+      4: Banyak memakai kosakata target dengan tepat.
+      3: Memakai beberapa kosakata target, sebagian besar tepat.
+      2: Sedikit memakai kosakata target atau sering keliru.
+      1: Hampir tidak memakai kosakata bahasa Arab yang relevan.
+
+  - id: tarakib
+    nama: Tarākīb
+    deskripsi: Susunan kalimat dan qawā'id World benar.
+    level:
+      4: Hampir semua kalimat tersusun benar.
+      3: Sebagian besar kalimat benar, ada sedikit kesalahan.
+      2: Banyak kalimat yang susunannya keliru.
+      1: Kalimat hampir tidak bisa dipahami.
+
+  - id: kelengkapan
+    nama: Kelengkapan
+    deskripsi: Jumlah kalimat memenuhi target minimal pada tugas.
+    level:
+      4: Jumlah kalimat memenuhi atau melebihi target.
+      3: Kurang 1–2 kalimat dari target.
+      2: Hanya sekitar separuh dari target.
+      1: Hanya 1–2 kalimat.

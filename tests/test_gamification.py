@@ -30,6 +30,13 @@ def test_attempt_xp_prevents_farming():
     assert g.attempt_xp(2, 4) == 0              # lebih buruk tidak mengurangi XP
 
 
+def test_kalam_attempt_xp():
+    assert g.kalam_attempt_xp(80, None) == 40
+    assert g.kalam_attempt_xp(80, 80) == 0
+    assert g.kalam_attempt_xp(100, 80) == 10
+    assert g.kalam_attempt_xp(50, 80) == 0
+
+
 def test_minigame_daily_cap():
     assert g.minigame_xp(4, 0) == 20
     assert g.minigame_xp(10, 40) == 10

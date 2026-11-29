@@ -70,6 +70,13 @@ def kalam_xp(score: float) -> int:
     return min(KALAM_MAX_XP, max(0, round(score / 2)))
 
 
+def kalam_attempt_xp(score: float, previous_best_score: float | None) -> int:
+    """XP kalām: penuh pada penilaian pertama, lalu hanya selisih jika rekor skor terlampaui."""
+    if previous_best_score is None:
+        return kalam_xp(score)
+    return max(0, kalam_xp(score) - kalam_xp(previous_best_score))
+
+
 def minigame_xp(correct: int, xp_already_today: int) -> int:
     """XP mini-game, dibatasi 50 XP per hari."""
     remaining = max(0, MINIGAME_DAILY_XP_CAP - xp_already_today)

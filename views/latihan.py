@@ -10,6 +10,7 @@ from lughaverse.auth import current_profile
 from lughaverse.content import load_world
 from lughaverse.db import service_client, user_client
 from lughaverse.grading import grade_activity
+from views import kalam
 from views.world import show_media
 
 BENAR_SALAH = ["صَحِيْحٌ (Benar)", "خَطَأٌ (Salah)"]
@@ -193,10 +194,7 @@ def render() -> None:
             ui.arabic(activity["teks"], size="1.45rem")
 
     if activity["maharah"] == "kalam":
-        for q in activity["soal"]:
-            ui.arabic(q.get("perintah", ""), size="1.5rem")
-            st.write(q.get("perintah_id", ""))
-        st.info("🎙️ Fitur rekam suara dan penilaian kalām oleh AI sedang disiapkan.")
+        kalam.render(activity, world_id)
         return
 
     state = st.session_state.get("latihan_state")
