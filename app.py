@@ -43,8 +43,12 @@ def pages_for(role: str) -> list:
             st.Page(guru.kelas, title="Kelas Saya", icon=":material/groups:", url_path="kelas"),
         ]
     if role == "admin":
-        return [st.Page(admin.pengajuan_guru, title="Pengajuan Guru", icon=":material/how_to_reg:",
-                        url_path="pengajuan-guru", default=True)]
+        return [
+            st.Page(admin.pengajuan_guru, title="Pengajuan Guru", icon=":material/how_to_reg:",
+                    url_path="pengajuan-guru", default=True),
+            st.Page(admin.kelola_akun, title="Kelola Akun", icon=":material/manage_accounts:",
+                    url_path="kelola-akun"),
+        ]
     # guru_menunggu
     return [st.Page(guru.menunggu, title="Status Akun", icon=":material/hourglass_top:",
                     url_path="status", default=True)]
