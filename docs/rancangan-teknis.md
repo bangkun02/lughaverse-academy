@@ -213,7 +213,7 @@ Tipe soal yang didukung:
 | Dinar | 1 Dinar per 10 XP yang didapat |
 | Level | Level 2 di 100 XP, level 3 di 300 XP, level 4 di 600 XP, dan seterusnya (tiap level butuh 100 XP lebih banyak dari level sebelumnya) |
 | Streak | Bertambah jika siswa menyelesaikan minimal 1 latihan, kalām, atau mini-game dalam satu hari (WIB). Kembali ke 1 jika ada hari yang terlewat |
-| Buka World | World berikutnya terbuka setelah keempat maharah di World sebelumnya selesai dengan skor ≥ 60 |
+| Buka World | World berikutnya terbuka jika **nilai World ≥ 75**: rata-rata skor terbaik semua latihan wajib di World sebelumnya (latihan yang belum dikerjakan = 0; latihan tambahan tidak dihitung). Diubah dari aturan lama "setiap latihan ≥ 60" pada 29 Nov 2026 |
 
 XP dan Dinar **bukan nilai akademik**. Nilai akademik dilihat guru dari skor latihan dan kalām.
 
@@ -275,7 +275,7 @@ GMAIL_APP_PASSWORD = "..."         # App Password 16 huruf, BUKAN sandi Gmail as
 ## 8. Keputusan tambahan (disetujui 29 November 2026)
 
 1. **Akun siswa**: siswa mendaftar sendiri dengan email dan kata sandi, lalu bergabung ke kelas memakai **kode kelas** dari guru.
-2. **Buka World**: berurutan, World berikutnya terbuka setelah World sebelumnya selesai (skor ≥ 60).
+2. **Buka World**: berurutan, World berikutnya terbuka jika nilai World sebelumnya ≥ 75 (rata-rata latihan wajib).
 3. **Streak**: minimal 1 latihan, kalām, atau mini-game per hari, dihitung dengan zona waktu WIB.
 4. **Dinar**: untuk sementara hanya dikumpulkan. Kegunaannya (misalnya toko kostum karakter) ditentukan kemudian.
 5. **Tugas kalām**: berbicara bebas berdasarkan gambar atau tema, mengikuti contoh di buku (hal 17 dan 26).

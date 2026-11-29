@@ -90,8 +90,8 @@ def peta_world() -> None:
     for i, w in enumerate(worlds):
         status = statuses[w["id"]]
         icon, label = STATUS_LABEL[status]
-        acts = required_activity_ids(_world(w["id"]))   # progres hanya dari latihan wajib
-        done = sum(1 for a in acts if best.get(a, 0) >= g.UNLOCK_MIN_SCORE)
+        acts = required_activity_ids(_world(w["id"]))   # nilai World hanya dari latihan wajib
+        score = g.world_score(acts, best)
         with cols[i % 3], st.container(border=True):
             st.caption(f"World {w['id']:02d} · {icon} {label}")
             ui.arabic(w["judul_ar"], size="1.9rem", center=True)
@@ -100,7 +100,8 @@ def peta_world() -> None:
             if not acts:
                 st.caption("Materi segera hadir.")
             else:
-                st.progress(done / len(acts), text=f"{done}/{len(acts)} latihan selesai")
+                st.progress(min(score / 100, 1.0),
+                            text=f"Nilai World {score:g} · lulus jika ≥ {g.WORLD_PASS_SCORE}")
                 if st.button("Masuk", key=f"world_{w['id']}", disabled=status == "terkunci",
                              type="primary", width="stretch"):
                     nav.go("world", world_id=w["id"])

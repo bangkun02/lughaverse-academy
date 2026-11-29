@@ -148,7 +148,9 @@ def dashboard() -> None:
                 "Rata-rata": st.column_config.NumberColumn(format="%.1f"),
             },
         )
-        st.caption(f"Skor = skor terbaik tiap latihan. Latihan dihitung selesai jika skor ≥ {g.UNLOCK_MIN_SCORE}. "
+        st.caption(f"Nilai W01–W06 = rata-rata skor terbaik semua latihan wajib di World itu (belum dikerjakan = 0); "
+                   f"World berikutnya terbuka jika nilai World ≥ {g.WORLD_PASS_SCORE}. "
+                   f"Latihan selesai = latihan dengan skor terbaik ≥ {g.WORLD_PASS_SCORE}. "
                    "XP dan level hanya untuk motivasi, bukan nilai akademik.")
         st.download_button("⬇️ Unduh rekap (CSV)", df.to_csv(index=False).encode("utf-8-sig"),
                            file_name=f"rekap_{names[class_id].split(' (')[0]}.csv", mime="text/csv")

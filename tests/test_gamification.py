@@ -60,10 +60,20 @@ def test_world_statuses_unlock_in_order():
     worlds = [1, 2, 3]
     acts = {1: ["w01-a", "w01-b"], 2: ["w02-a"], 3: ["w03-a"]}
     assert g.world_statuses(worlds, acts, {}) == {1: "terbuka", 2: "terkunci", 3: "terkunci"}
-    assert g.world_statuses(worlds, acts, {"w01-a": 80, "w01-b": 59}) == {
+    # rata-rata (80 + 69) / 2 = 74.5 < 75 → belum selesai
+    assert g.world_statuses(worlds, acts, {"w01-a": 80, "w01-b": 69}) == {
         1: "terbuka", 2: "terkunci", 3: "terkunci"}
-    assert g.world_statuses(worlds, acts, {"w01-a": 80, "w01-b": 60}) == {
+    # rata-rata (90 + 60) / 2 = 75 → selesai, walaupun satu latihan di bawah 75
+    assert g.world_statuses(worlds, acts, {"w01-a": 90, "w01-b": 60}) == {
         1: "selesai", 2: "terbuka", 3: "terkunci"}
+    # latihan yang belum dikerjakan dihitung 0: (100 + 0) / 2 = 50
+    assert g.world_statuses(worlds, acts, {"w01-a": 100})[1] == "terbuka"
+
+
+def test_world_score():
+    assert g.WORLD_PASS_SCORE == 75
+    assert g.world_score(["a", "b", "c"], {"a": 90, "b": 75}) == 55.0
+    assert g.world_score([], {"a": 90}) == 0.0
 
 
 def test_world_without_activities_never_completes():

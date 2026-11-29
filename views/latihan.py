@@ -153,10 +153,13 @@ def _show_result(activity: dict, state: dict) -> None:
         st.success(f"+{rewards['xp']} XP · +{rewards['dinar']} Dinar")
     elif not rewards["first_time"]:
         st.info("Tidak ada XP tambahan karena skor belum melampaui rekor sebelumnya.")
-    if result.score >= g.UNLOCK_MIN_SCORE:
-        st.caption("✅ Latihan ini dihitung selesai untuk membuka World berikutnya.")
+    if activity.get("opsional"):
+        st.caption("⭐ Latihan tambahan: tidak memengaruhi nilai World.")
+    elif result.score >= g.WORLD_PASS_SCORE:
+        st.caption(f"✅ Skor ≥ {g.WORLD_PASS_SCORE}. Skor terbaik latihan ini ikut dihitung dalam nilai World.")
     else:
-        st.caption(f"Butuh skor minimal {g.UNLOCK_MIN_SCORE} agar latihan dihitung selesai. Ayo coba lagi!")
+        st.caption(f"World berikutnya terbuka jika rata-rata skor semua latihan wajib di World ini ≥ "
+                   f"{g.WORLD_PASS_SCORE}. Ulangi latihan ini untuk menaikkan skor terbaikmu.")
 
     with st.expander("Lihat pembahasan", expanded=True):
         for n, q in enumerate(activity["soal"], 1):

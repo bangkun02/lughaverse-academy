@@ -61,6 +61,9 @@ def student_rows(
         }
         for m in MAHARAH:
             row[MAHARAH_LABEL[m]] = _avg([sc for aid, sc in sb.items() if maharah_of[aid] == m])
+        for wid in world_ids:   # nilai World = rata-rata skor terbaik latihan wajib (yang belum = 0)
+            if by_world.get(wid):
+                row[f"Nilai W{wid:02d}"] = g.world_score(by_world[wid], sb)
         rows.append(row)
     return sorted(rows, key=lambda r: r["Nama"].lower())
 

@@ -29,7 +29,9 @@ def test_student_rows():
     assert [r["Nama"] for r in rows] == ["aisyah", "Budi"]          # urut abjad tanpa peduli huruf besar
     budi = rows[1]
     assert budi["Level"] == 3 and budi["Streak"] == 3
-    assert budi["World selesai"] == 1 and budi["Latihan selesai"] == 2
+    assert budi["World selesai"] == 1                # rata-rata W01 (90 + 70) / 2 = 80 ≥ 75
+    assert budi["Latihan selesai"] == 1              # hanya 90 yang ≥ 75
+    assert budi["Nilai W01"] == 80.0 and budi["Nilai W02"] == 0.0
     assert budi["Rata-rata"] == 80.0                                 # latihan yang sudah dihapus diabaikan
     assert budi["Istimā'"] == 90.0 and budi["Kalām"] == 70.0 and budi["Qirā'ah"] is None
     assert budi["Terakhir latihan"] == "2026-11-29"
@@ -53,4 +55,4 @@ def test_activity_rows():
 def test_class_summary():
     rows = reports.student_rows(STUDENTS, ATTEMPTS, ACTS, [1, 2], TODAY)
     s = reports.class_summary(rows, TODAY, {x["id"]: x["last_active_date"] for x in STUDENTS})
-    assert s == {"siswa": 2, "aktif_hari_ini": 1, "rata_rata": 80.0, "latihan_selesai": 1.0}
+    assert s == {"siswa": 2, "aktif_hari_ini": 1, "rata_rata": 80.0, "latihan_selesai": 0.5}

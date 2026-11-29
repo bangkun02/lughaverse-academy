@@ -13,7 +13,8 @@ MINIGAME_XP_PER_CORRECT = 5
 MINIGAME_DAILY_XP_CAP = 50
 XP_PER_DINAR = 10
 LEVEL_STEP = 100
-UNLOCK_MIN_SCORE = 60
+WORLD_PASS_SCORE = 75    # nilai World minimal (rata-rata latihan wajib) untuk membuka World berikutnya
+UNLOCK_MIN_SCORE = WORLD_PASS_SCORE   # batas "tuntas" per latihan (penanda ✅), disamakan agar tidak membingungkan
 
 WIB = timezone(timedelta(hours=7))  # Indonesia tidak memakai jam musim panas
 
@@ -102,6 +103,13 @@ def displayed_streak(current_streak: int, last_active: date | None, today: date)
 
 # ---------- Buka-kunci World ----------
 
+def world_score(activity_ids: list[str], best_scores: dict[str, float]) -> float:
+    """Nilai World = rata-rata skor terbaik semua latihan wajib; latihan belum dikerjakan = 0."""
+    if not activity_ids:
+        return 0.0
+    return round(sum(best_scores.get(aid, 0) for aid in activity_ids) / len(activity_ids), 1)
+
+
 def world_statuses(
     world_ids: list[int],
     activities_by_world: dict[int, list[str]],
@@ -110,7 +118,7 @@ def world_statuses(
     """Status tiap World: 'selesai', 'terbuka', atau 'terkunci'.
 
     - World pertama selalu terbuka.
-    - World selesai jika SEMUA latihannya punya skor terbaik ≥ 60.
+    - World selesai jika nilai World (rata-rata skor terbaik semua latihan wajib) ≥ 75.
     - World berikutnya terbuka hanya jika World sebelumnya selesai.
     - World tanpa latihan (materi belum diisi) tidak pernah dianggap selesai.
     """
@@ -118,9 +126,7 @@ def world_statuses(
     previous_done = True
     for wid in world_ids:
         activities = activities_by_world.get(wid, [])
-        done = bool(activities) and all(
-            best_scores.get(aid, 0) >= UNLOCK_MIN_SCORE for aid in activities
-        )
+        done = bool(activities) and world_score(activities, best_scores) >= WORLD_PASS_SCORE
         if not previous_done:
             statuses[wid] = "terkunci"
         else:

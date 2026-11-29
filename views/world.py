@@ -124,14 +124,25 @@ def render() -> None:
     st.caption(f"🎯 Tujuan: {world_meta['kompetensi']}")
 
     if statuses.get(world_id) == "terkunci":
-        st.warning("World ini masih terkunci. Selesaikan semua latihan di World sebelumnya "
-                   f"dengan skor minimal {g.UNLOCK_MIN_SCORE}.")
+        st.warning("World ini masih terkunci. Capai nilai World minimal "
+                   f"{g.WORLD_PASS_SCORE} di World sebelumnya (rata-rata skor terbaik semua latihan wajib).")
         return
 
     world = _world(world_id)
     if not world:
         st.info("Materi World ini sedang disiapkan.")
         return
+
+    required = required_activity_ids(world)
+    score = g.world_score(required, best)
+    done_count = sum(1 for a in required if a in best)
+    if statuses.get(world_id) == "selesai":
+        st.success(f"🏆 Nilai World {score:g} — World ini sudah lulus (minimal {g.WORLD_PASS_SCORE}).")
+    else:
+        st.info(f"📊 Nilai World saat ini **{score:g}** dari minimal **{g.WORLD_PASS_SCORE}** · "
+                f"{done_count}/{len(required)} latihan wajib sudah dikerjakan. "
+                "Nilai World = rata-rata skor terbaik semua latihan wajib (yang belum dikerjakan dihitung 0). "
+                "Ulangi latihan untuk menaikkan skor terbaikmu.")
 
     tab_materi, tab_latihan = st.tabs(["📚 Materi", "📝 Latihan"])
 
