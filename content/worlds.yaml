@@ -1,0 +1,51 @@
+# Daftar 6 World Lughaverse Academy.
+# Urutan di file ini = urutan buka-kunci World.
+# Sumber: Buku Siswa Bahasa Arab MA Kelas X (Kemenag RI, 2025).
+
+- id: 1
+  slug: taaruf
+  judul_ar: "التَّعَارُفُ"
+  judul_id: Perkenalan
+  kompetensi: Memperkenalkan diri, bertanya nama, asal, dan identitas
+  halaman_buku: "2-27"
+  tarakib: ["الضمائر", "أدوات الاستفهام"]
+
+- id: 2
+  slug: usrah
+  judul_ar: "الْأُسْرَةُ"
+  judul_id: Keluarga
+  kompetensi: Mengenalkan anggota keluarga dan hubungan kekerabatan
+  halaman_buku: "29-65"
+  tarakib: ["المذكر والمؤنث", "حروف الجر"]
+
+- id: 3
+  slug: madrasah
+  judul_ar: "الْمَدْرَسَةُ"
+  judul_id: Sekolah
+  kompetensi: Menjelaskan lingkungan, fasilitas, dan kegiatan sekolah
+  halaman_buku: "67-99"
+  tarakib: ["المفرد والمثنى والجمع", "حروف العطف"]
+
+- id: 4
+  slug: hiwayah
+  judul_ar: "الْهِوَايَةُ"
+  judul_id: Hobi
+  kompetensi: Mengungkapkan kegemaran dan aktivitas yang disukai
+  halaman_buku: "105-132"
+  tarakib: ["أقسام الكلمة", "تقسيم الفعل"]
+
+- id: 5
+  slug: mihnah
+  judul_ar: "الْمِهْنَةُ"
+  judul_id: Profesi
+  kompetensi: Mengenal pekerjaan dan mengomunikasikan informasi profesi
+  halaman_buku: "134-167"
+  tarakib: ["الجملة الاسمية", "الجملة الفعلية"]
+
+- id: 6
+  slug: hayah-yaumiyyah
+  judul_ar: "الْحَيَاةُ الْيَوْمِيَّةُ"
+  judul_id: Kehidupan sehari-hari
+  kompetensi: Menceritakan rutinitas, waktu, dan aktivitas harian
+  halaman_buku: "169-194"
+  tarakib: ["العدد والمعدود", "الأرقام"]

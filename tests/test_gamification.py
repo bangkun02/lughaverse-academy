@@ -1,0 +1,56 @@
+from datetime import date, datetime, timezone
+
+from lughaverse import gamification as g
+
+
+def test_level_thresholds():
+    assert [g.xp_for_level(n) for n in (1, 2, 3, 4, 5)] == [0, 100, 300, 600, 1000]
+    assert g.level_from_xp(0) == 1
+    assert g.level_from_xp(99) == 1
+    assert g.level_from_xp(100) == 2
+    assert g.level_from_xp(599) == 3
+    assert g.level_from_xp(600) == 4
+
+
+def test_level_progress():
+    assert g.level_progress(150) == (2, 50, 200)
+
+
+def test_rewards():
+    assert g.activity_xp(3) == 50
+    assert g.kalam_xp(100) == 50
+    assert g.kalam_xp(75) == 38
+    assert g.dinar_for_xp(55) == 5
+
+
+def test_minigame_daily_cap():
+    assert g.minigame_xp(4, 0) == 20
+    assert g.minigame_xp(10, 40) == 10
+    assert g.minigame_xp(10, 60) == 0
+
+
+def test_today_wib_crosses_midnight():
+    # 18:30 UTC = 01:30 WIB keesokan harinya
+    assert g.today_wib(datetime(2026, 11, 29, 18, 30, tzinfo=timezone.utc)) == date(2026, 11, 30)
+
+
+def test_displayed_streak():
+    today = date(2026, 11, 29)
+    assert g.displayed_streak(5, date(2026, 11, 29), today) == 5
+    assert g.displayed_streak(5, date(2026, 11, 28), today) == 5
+    assert g.displayed_streak(5, date(2026, 11, 27), today) == 0
+    assert g.displayed_streak(0, None, today) == 0
+
+
+def test_world_statuses_unlock_in_order():
+    worlds = [1, 2, 3]
+    acts = {1: ["w01-a", "w01-b"], 2: ["w02-a"], 3: ["w03-a"]}
+    assert g.world_statuses(worlds, acts, {}) == {1: "terbuka", 2: "terkunci", 3: "terkunci"}
+    assert g.world_statuses(worlds, acts, {"w01-a": 80, "w01-b": 59}) == {
+        1: "terbuka", 2: "terkunci", 3: "terkunci"}
+    assert g.world_statuses(worlds, acts, {"w01-a": 80, "w01-b": 60}) == {
+        1: "selesai", 2: "terbuka", 3: "terkunci"}
+
+
+def test_world_without_activities_never_completes():
+    assert g.world_statuses([1, 2], {}, {}) == {1: "terbuka", 2: "terkunci"}

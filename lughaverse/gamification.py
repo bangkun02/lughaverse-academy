@@ -1,0 +1,111 @@
+"""Aturan gamifikasi: XP, level, Dinar, streak, dan buka-kunci World.
+
+Angka-angka di bawah mengikuti docs/rancangan-teknis.md bagian 5.
+XP dan Dinar hanya untuk motivasi, bukan nilai akademik.
+"""
+
+from datetime import date, datetime, timedelta, timezone
+
+XP_PER_CORRECT = 10
+XP_COMPLETION_BONUS = 20
+KALAM_MAX_XP = 50
+MINIGAME_XP_PER_CORRECT = 5
+MINIGAME_DAILY_XP_CAP = 50
+XP_PER_DINAR = 10
+LEVEL_STEP = 100
+UNLOCK_MIN_SCORE = 60
+
+WIB = timezone(timedelta(hours=7))  # Indonesia tidak memakai jam musim panas
+
+
+def today_wib(now: datetime | None = None) -> date:
+    """Tanggal hari ini menurut WIB (dipakai untuk streak)."""
+    now = now or datetime.now(timezone.utc)
+    return now.astimezone(WIB).date()
+
+
+# ---------- Level ----------
+
+def xp_for_level(level: int) -> int:
+    """XP minimum untuk mencapai `level`. Level 1 = 0, 2 = 100, 3 = 300, 4 = 600, ..."""
+    if level < 1:
+        raise ValueError("Level dimulai dari 1")
+    return LEVEL_STEP * (level - 1) * level // 2
+
+
+def level_from_xp(xp: int) -> int:
+    level = 1
+    while xp >= xp_for_level(level + 1):
+        level += 1
+    return level
+
+
+def level_progress(xp: int) -> tuple[int, int, int]:
+    """(level, XP yang sudah terkumpul di level ini, XP yang dibutuhkan untuk naik level)."""
+    level = level_from_xp(xp)
+    start = xp_for_level(level)
+    return level, xp - start, xp_for_level(level + 1) - start
+
+
+# ---------- XP dan Dinar ----------
+
+def activity_xp(correct: int) -> int:
+    """XP untuk menyelesaikan satu latihan otomatis."""
+    return max(correct, 0) * XP_PER_CORRECT + XP_COMPLETION_BONUS
+
+
+def kalam_xp(score: float) -> int:
+    """XP kalām = skor ÷ 2, maksimal 50."""
+    return min(KALAM_MAX_XP, max(0, round(score / 2)))
+
+
+def minigame_xp(correct: int, xp_already_today: int) -> int:
+    """XP mini-game, dibatasi 50 XP per hari."""
+    remaining = max(0, MINIGAME_DAILY_XP_CAP - xp_already_today)
+    return min(max(correct, 0) * MINIGAME_XP_PER_CORRECT, remaining)
+
+
+def dinar_for_xp(xp: int) -> int:
+    """1 Dinar untuk setiap 10 XP yang didapat dari satu aktivitas."""
+    return max(xp, 0) // XP_PER_DINAR
+
+
+# ---------- Streak ----------
+
+def displayed_streak(current_streak: int, last_active: date | None, today: date) -> int:
+    """Streak yang ditampilkan. Database hanya memperbarui streak saat siswa beraktivitas,
+    jadi jika kemarin dan hari ini tidak ada aktivitas, streak dianggap sudah putus (0)."""
+    if last_active is None:
+        return 0
+    if last_active >= today - timedelta(days=1):
+        return current_streak
+    return 0
+
+
+# ---------- Buka-kunci World ----------
+
+def world_statuses(
+    world_ids: list[int],
+    activities_by_world: dict[int, list[str]],
+    best_scores: dict[str, float],
+) -> dict[int, str]:
+    """Status tiap World: 'selesai', 'terbuka', atau 'terkunci'.
+
+    - World pertama selalu terbuka.
+    - World selesai jika SEMUA latihannya punya skor terbaik ≥ 60.
+    - World berikutnya terbuka hanya jika World sebelumnya selesai.
+    - World tanpa latihan (materi belum diisi) tidak pernah dianggap selesai.
+    """
+    statuses: dict[int, str] = {}
+    previous_done = True
+    for wid in world_ids:
+        activities = activities_by_world.get(wid, [])
+        done = bool(activities) and all(
+            best_scores.get(aid, 0) >= UNLOCK_MIN_SCORE for aid in activities
+        )
+        if not previous_done:
+            statuses[wid] = "terkunci"
+        else:
+            statuses[wid] = "selesai" if done else "terbuka"
+        previous_done = previous_done and done
+    return statuses

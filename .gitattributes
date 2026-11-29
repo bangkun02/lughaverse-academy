@@ -1,0 +1,2 @@
+# Simpan semua file teks dengan akhiran baris LF (standar Linux, dipakai Streamlit Cloud)
+* text=auto eol=lf
