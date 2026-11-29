@@ -64,6 +64,27 @@ Dilakukan setelah kode pertama ada di GitHub.
    dengan kunci asli dari langkah 1–3.
 4. **Deploy**. Website akan punya alamat seperti `https://lughaverse-academy.streamlit.app`.
 
+## 5a. Unggah media buku ke Supabase (sekali saja)
+
+Video dan audio buku (folder `assets/audio/istima/`, 31 file, ±89 MB) diunggah dengan skrip:
+
+1. Di laptop, salin `.streamlit/secrets.toml.example` menjadi `.streamlit/secrets.toml`.
+2. Isi `SUPABASE_URL` dan `SUPABASE_SERVICE_ROLE_KEY` (sama dengan isi Secrets di Streamlit Cloud).
+   File ini tidak ikut ter-upload ke GitHub.
+3. Dari folder proyek, lihat dulu rencananya:
+
+   ```powershell
+   python scripts/upload_media.py --cek
+   ```
+
+4. Jika sudah sesuai, unggah:
+
+   ```powershell
+   python scripts/upload_media.py
+   ```
+
+Skrip aman dijalankan berulang kali: file yang sudah ada dengan ukuran sama dilewati.
+
 ## 6. Admin pertama
 
 Setelah website berjalan:
