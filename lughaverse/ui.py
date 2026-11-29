@@ -22,6 +22,11 @@ _CSS = """
   margin-bottom: 0.8rem;
 }
 .lv-muted { opacity: 0.7; font-size: 0.9rem; }
+/* Tombol pilihan mini-game */
+.st-key-lv-game button p {
+  font-family: 'Amiri', 'Noto Naskh Arabic', serif;
+  font-size: 1.4rem;
+}
 /* Pilihan jawaban di halaman latihan: font Arab yang lebih besar */
 .st-key-lv-soal [data-testid="stWidgetLabel"] p,
 .st-key-lv-soal [role="radiogroup"] p,

@@ -73,14 +73,15 @@ def _app(page: str, activity_id: str | None = None):
         import views.guru as guru
         import views.kalam as kalam
         import views.latihan as latihan
+        import views.minigame as minigame
         import views.siswa as siswa
         import views.world as world
         auth.current_profile = lambda refresh=False: profile
-        for mod in (world, latihan, siswa, kalam, guru):
+        for mod in (world, latihan, siswa, kalam, guru, minigame):
             mod.current_profile = auth.current_profile
             mod.user_client = lambda: fake
-        latihan.service_client = lambda: fake
-        kalam.service_client = lambda: fake
+        for mod in (latihan, kalam, minigame):
+            mod.service_client = lambda: fake
 
         st.session_state.setdefault("world_id", 1)
         if activity_id:
@@ -136,6 +137,12 @@ def _app(page: str, activity_id: str | None = None):
                                   "created_at": "2026-11-29T01:00:00+00:00"}],
             }
             guru.dashboard()
+            return
+
+        if page.startswith("minigame"):
+            if page == "minigame_capped":   # sudah dapat 40 XP mini-game hari ini
+                st.session_state.fake_data = {"activity_log": [{"xp_delta": 40}]}
+            minigame.render()
             return
 
         {"world": world.render, "latihan": latihan.render, "jurnal": siswa.jurnal}[page]()
@@ -224,6 +231,43 @@ def test_teacher_dashboard_shows_class_recap():
     assert list(table["Kitābah"]) == [40.0, 90.0]
     assert len(at.get("download_button")) == 1
     assert any("Keluarkan" in b.label for b in at.button)       # detail siswa tampil
+
+
+def _play_minigame(page: str, answer_correctly: bool):
+    at = _app(page).run()
+    assert not at.exception
+    assert any("Kosakata hari ini" in m.value for m in at.markdown)
+    at.button(key=next(b.key for b in at.button if b.label == "Mulai")).click().run()
+    for i in range(10):
+        q = at.session_state["minigame_state"]["questions"][i]
+        choice = q["jawaban"] if answer_correctly else (q["jawaban"] + 1) % 4
+        at.button(key=f"opt_{i}_{choice}").click().run()
+        assert not at.exception
+        at.button(key=f"next_{i}").click().run()
+    return at
+
+
+def test_minigame_full_round_awards_capped_xp():
+    at = _play_minigame("minigame", answer_correctly=True)
+    rpc = next(x for x in at.session_state["fake_log"] if x[0] == "rpc")[2]
+    assert rpc["p_kind"] == "minigame"
+    assert rpc["p_xp"] == 50 and rpc["p_dinar"] == 5          # 10 × 5 XP, batas harian 50
+    assert any(m.value == "10 / 10 benar" for m in at.metric)
+
+
+def test_minigame_respects_daily_cap():
+    at = _play_minigame("minigame_capped", answer_correctly=True)
+    rpc = next(x for x in at.session_state["fake_log"] if x[0] == "rpc")[2]
+    assert rpc["p_xp"] == 10                                    # sisa kuota 50 − 40
+
+
+def test_minigame_wrong_answers_give_no_xp():
+    at = _play_minigame("minigame", answer_correctly=False)
+    rpc = next(x for x in at.session_state["fake_log"] if x[0] == "rpc")[2]
+    assert rpc["p_xp"] == 0
+    infos = [i.value for i in at.info]
+    assert any("Belum ada jawaban yang benar" in v for v in infos)
+    assert not any("Batas 50 XP" in v for v in infos)
 
 
 def test_journal_empty_state():

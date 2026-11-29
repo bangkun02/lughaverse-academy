@@ -8,7 +8,7 @@ import streamlit as st
 st.set_page_config(page_title="Lughaverse Academy", page_icon="🌙", layout="wide")
 
 from lughaverse import auth, db, nav, ui  # noqa: E402  (set_page_config harus dipanggil paling awal)
-from views import admin, auth_page, guru, latihan, siswa, world  # noqa: E402
+from views import admin, auth_page, guru, latihan, minigame, siswa, world  # noqa: E402
 
 ROLE_LABEL = {"siswa": "Siswa", "guru_menunggu": "Guru (menunggu)", "guru": "Guru", "admin": "Admin"}
 
@@ -28,6 +28,8 @@ def pages_for(role: str) -> list:
             beranda=st.Page(siswa.beranda, title="Beranda", icon=":material/home:",
                             url_path="beranda", default=True),
             peta=st.Page(siswa.peta_world, title="Peta World", icon=":material/map:", url_path="peta"),
+            minigame=st.Page(minigame.render, title="Mini-game", icon=":material/sports_esports:",
+                             url_path="minigame"),
             jurnal=st.Page(siswa.jurnal, title="Jurnal", icon=":material/menu_book:", url_path="jurnal"),
             kelas=st.Page(siswa.kelas, title="Kelasku", icon=":material/groups:", url_path="kelas"),
             world=st.Page(world.render, title="World", url_path="world", visibility="hidden"),
