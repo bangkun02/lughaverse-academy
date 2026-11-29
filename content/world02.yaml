@@ -153,6 +153,55 @@ latihan:
       - { id: q2, tipe: benar_salah, pertanyaan: "أُخْتِي تَطْبُخُ الطَّعَامَ فِي الْمَطْبَخِ", jawaban: false }
       - { id: q3, tipe: benar_salah, pertanyaan: "أَقْرَأُ الدَّرْسَ فِي غُرْفَةِ الْمَكْتَبِ", jawaban: true }
 
+  - id: w02-istima-02
+    maharah: istima
+    opsional: true
+    judul: "Anggota keluarga Farhan"
+    halaman: "43"
+    media: w02_hal043_a.mp4
+    perintah: "اِسْتَمِعْ ثُمَّ اخْتَرِ الْإِجَابَةَ الصَّحِيْحَةَ"
+    perintah_id: Dengarkan audio tentang keluarga Farhan, lalu pilih jawaban yang benar.
+    # Soal disusun dari transkrip audio (Groq Whisper, 29 Nov 2026).
+    soal:
+      - { id: q1, tipe: pilihan_ganda, pertanyaan: "مَنْ عَبْدُ اللّٰهِ؟", pilihan: ["جَدُّ فَرْحَانَ، مُحَاضِرٌ مُجِدٌّ", "أَبُو فَرْحَانَ، طَبِيْبٌ", "أَخُو فَرْحَانَ، طَالِبٌ", "عَمُّ فَرْحَانَ، مُدَرِّسٌ"], jawaban: 0, sumber: tambahan }
+      - { id: q2, tipe: pilihan_ganda, pertanyaan: "مَاذَا تُحِبُّ الْجَدَّةُ زَيْنَبُ؟", pilihan: ["الرَّسْمَ", "الطَّبْخَ", "الْقِرَاءَةَ", "الرِّيَاضَةَ"], jawaban: 0, sumber: tambahan }
+      - { id: q3, tipe: pilihan_ganda, pertanyaan: "أَيْنَ يَعْمَلُ الْأَبُ إِلْهَامُ؟", pilihan: ["فِي مُسْتَشْفَى الْحُكُوْمَةِ", "فِي الْجَامِعَةِ", "فِي الْمَدْرَسَةِ", "فِي الْبَيْتِ"], jawaban: 0, sumber: tambahan }
+      - { id: q4, tipe: pilihan_ganda, pertanyaan: "مَنْ رَبَّةُ الْبَيْتِ؟", pilihan: ["الْأُمُّ زَهْرَةُ", "الْجَدَّةُ زَيْنَبُ", "الْأُخْتُ فَرِيْحَةُ", "الْعَمَّةُ"], jawaban: 0, sumber: tambahan }
+      - { id: q5, tipe: pilihan_ganda, pertanyaan: "مَاذَا تُحِبُّ فَرِيْحَةُ؟", pilihan: ["كِتَابَةَ الْقِصَّةِ", "كُرَةَ الْقَدَمِ", "الطَّبْخَ", "الرَّسْمَ"], jawaban: 0, sumber: tambahan }
+      - { id: q6, tipe: pilihan_ganda, pertanyaan: "مَاذَا يُحِبُّ فَرْحَانُ؟", pilihan: ["كُرَةَ الْقَدَمِ", "الْقِرَاءَةَ", "كِتَابَةَ الْقِصَّةِ", "الرِّيَاضَةَ الْبَدَنِيَّةَ"], jawaban: 0, sumber: tambahan }
+
+  - id: w02-istima-03
+    maharah: istima
+    opsional: true
+    judul: "Di mana mereka?"
+    halaman: "40"
+    media: w02_hal040_a.mp3
+    perintah: "اِسْتَمِعْ ثُمَّ اخْتَرِ الْمَكَانَ الْمُنَاسِبَ"
+    perintah_id: Dengarkan kalimat-kalimatnya, lalu pilih tempat yang tepat.
+    # Soal disusun dari transkrip audio (Groq Whisper, 29 Nov 2026).
+    soal:
+      - { id: q1, tipe: pilihan_ganda, pertanyaan: "أَيْنَ يَقْرَأُ أَخِي الْقُرْآنَ؟", pilihan: ["فِي غُرْفَةِ الْمَكْتَبِ", "فِي غُرْفَةِ النَّوْمِ", "فِي الْمَطْبَخِ", "فِي الْحَدِيْقَةِ"], jawaban: 0, sumber: tambahan }
+      - { id: q2, tipe: pilihan_ganda, pertanyaan: "أَيْنَ يَأْكُلُ جَدِّي الرُّزَّ؟", pilihan: ["فِي غُرْفَةِ الْأَكْلِ", "فِي غُرْفَةِ الْجُلُوْسِ", "فِي الْحَمَّامِ", "فِي غُرْفَةِ الِاسْتِقْبَالِ"], jawaban: 0, sumber: tambahan }
+      - { id: q3, tipe: pilihan_ganda, pertanyaan: "أَيْنَ تُشَاهِدُ جَدَّتِي التِّلْفَازَ؟", pilihan: ["فِي غُرْفَةِ الْجُلُوْسِ", "فِي الْمَطْبَخِ", "فِي غُرْفَةِ الْمَكْتَبِ", "فِي الْحَدِيْقَةِ"], jawaban: 0, sumber: tambahan }
+      - { id: q4, tipe: pilihan_ganda, pertanyaan: "أَيْنَ تَقْرَأُ أُخْتِي الْقِصَّةَ؟", pilihan: ["فِي الْحَدِيْقَةِ", "فِي غُرْفَةِ النَّوْمِ", "فِي غُرْفَةِ الْأَكْلِ", "فِي الْمَطْبَخِ"], jawaban: 0, sumber: tambahan }
+      - { id: q5, tipe: pilihan_ganda, pertanyaan: "مَاذَا يَفْعَلُ أَبِي؟", pilihan: ["يَكْتُبُ عَلَى الْحَاسُوْبِ", "يَطْبُخُ الطَّعَامَ", "يُشَاهِدُ التِّلْفَازَ", "يَقْرَأُ الْقِصَّةَ"], jawaban: 0, sumber: tambahan }
+
+  - id: w02-istima-04
+    maharah: istima
+    opsional: true
+    judul: "Fī al-bait — rumah dan kamarku"
+    halaman: "43–44"
+    media: w02_hal043_b.mp3
+    perintah: "اِسْتَمِعْ ثُمَّ أَجِبْ"
+    perintah_id: Dengarkan audio tentang rumah, lalu jawab soalnya.
+    # Soal disusun dari transkrip audio (Groq Whisper, 29 Nov 2026).
+    soal:
+      - { id: q1, tipe: pilihan_ganda, pertanyaan: "كَيْفَ الْبَيْتُ؟", pilihan: ["كَبِيْرٌ وَجَمِيْلٌ وَنَظِيْفٌ", "صَغِيْرٌ وَقَدِيْمٌ", "كَبِيْرٌ وَلٰكِنْ قَدِيْمٌ", "صَغِيْرٌ وَنَظِيْفٌ"], jawaban: 0, sumber: tambahan }
+      - { id: q2, tipe: pilihan_ganda, pertanyaan: "مَاذَا أَمَامَ الْبَيْتِ؟", pilihan: ["حَدِيْقَةٌ جَمِيْلَةٌ", "مَسْجِدٌ كَبِيْرٌ", "مَدْرَسَةٌ", "مَطْبَخٌ"], jawaban: 0, sumber: tambahan }
+      - { id: q3, tipe: pilihan_ganda, pertanyaan: "مَا عَمَلُ الْأُمِّ؟", pilihan: ["طَبِيْبَةٌ", "مُعَلِّمَةٌ", "طَالِبَةٌ", "رَبَّةُ الْبَيْتِ"], jawaban: 0, sumber: tambahan }
+      - { id: q4, tipe: benar_salah, pertanyaan: "الْكُرْسِيُّ فِي غُرْفَتِي جَدِيْدٌ", jawaban: false, sumber: tambahan }
+      - { id: q5, tipe: benar_salah, pertanyaan: "فِي غُرْفَتِي جِهَازُ تِلْفِزْيُوْنٍ جَدِيْدٌ", jawaban: true, sumber: tambahan }
+
   # ------------------------------------------------------------- KALAM
   - id: w02-kalam-01
     maharah: kalam

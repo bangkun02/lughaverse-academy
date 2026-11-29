@@ -34,7 +34,8 @@ def student_rows(
     best = best_scores(attempts)
     by_world: dict[int, list[str]] = {}
     for act in activities:
-        by_world.setdefault(act["world_id"], []).append(act["id"])
+        if not act.get("opsional"):   # latihan tambahan tidak menentukan World selesai
+            by_world.setdefault(act["world_id"], []).append(act["id"])
     maharah_of = {act["id"]: act["maharah"] for act in activities}
     last_attempt: dict[str, str] = {}
     for a in attempts:

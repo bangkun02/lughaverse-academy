@@ -82,6 +82,9 @@ def _app(page: str, activity_id: str | None = None):
             mod.user_client = lambda: fake
         for mod in (latihan, kalam, minigame):
             mod.service_client = lambda: fake
+        # Uji tidak boleh bergantung pada kunci Groq asli di laptop.
+        import lughaverse.kalam_ai as kalam_ai_mod
+        kalam_ai_mod.groq_ready = lambda: False
 
         st.session_state.setdefault("world_id", 1)
         if activity_id:
@@ -166,7 +169,8 @@ def test_world_page_shows_materials_and_exercises():
     assert any("Kosakata" in t for t in titles)
     assert any("Hiwār 1" in t for t in titles)
     labels = [b.label for b in at.button]
-    assert labels.count("Kerjakan") == 6
+    assert labels.count("Kerjakan") == 7          # 6 latihan wajib + 1 latihan tambahan
+    assert any("latihan tambahan" in m.value for m in at.markdown)
 
 
 def test_world02_locked_until_world01_done():
@@ -181,15 +185,20 @@ def test_world02_opens_after_world01_and_shows_content():
     titles = [e.label for e in at.expander]
     assert any("anggota keluarga" in t for t in titles)
     assert any("حُرُوْفُ الْجَرِّ" in t for t in titles)
-    assert [b.label for b in at.button].count("Kerjakan") == 6
+    assert [b.label for b in at.button].count("Kerjakan") == 9   # 6 wajib + 3 tambahan
 
 
 def test_submitting_exercise_grades_and_saves():
     at = _app("latihan", "w01-kitabah-01").run()
     assert not at.exception
     assert len(at.radio) == 10
-    for r in at.radio:          # pilih opsi pertama di semua soal
-        r.set_value(r.options[0])
+    # Urutan pilihan diacak, jadi jawaban dipilih berdasarkan teks:
+    # soal 1–4 dijawab benar, soal 5–10 dijawab salah → 4/10.
+    from lughaverse.content import load_world
+    soal = next(a for a in load_world(1)["latihan"] if a["id"] == "w01-kitabah-01")["soal"]
+    for i, (r, q) in enumerate(zip(at.radio, soal)):
+        correct = q["pilihan"][q["jawaban"]]
+        r.set_value(correct if i < 4 else next(o for o in r.options if o != correct))
     at.button[-1].click().run()  # tombol "Kirim jawaban"
     assert not at.exception
 
@@ -198,12 +207,22 @@ def test_submitting_exercise_grades_and_saves():
     rpcs = [x for x in log if x[0] == "rpc" and x[1] == "record_activity"]
     assert len(inserts) == 1 and len(rpcs) >= 1
     row = inserts[0][2]
-    # Kunci w01-kitabah-01: pilihan pertama benar di soal 1, 5, 8, 10 → 4/10
     assert row["score"] == 40.0
     assert row["xp_earned"] == 60           # 4 × 10 + bonus 20 (percobaan pertama)
     assert row["dinar_earned"] == 6
     assert rpcs[0][2]["p_xp"] == 60
     assert any("Skor" in m.label for m in at.metric)
+
+
+def test_choices_are_shuffled_and_scoped_per_activity():
+    orders = set()
+    for _ in range(5):
+        at = _app("latihan", "w01-istima-01").run()
+        assert not at.exception
+        orders.add(tuple(at.radio[0].options))
+        assert "order_w01-istima-01_q1" in at.session_state      # kunci memuat id latihan
+        assert "order_q1" not in at.session_state
+    assert len(orders) > 1          # urutan berbeda antar-sesi (jawaban tidak selalu di posisi pertama)
 
 
 def test_unanswered_questions_are_reported():

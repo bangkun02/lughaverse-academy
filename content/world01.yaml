@@ -159,6 +159,21 @@ latihan:
         pilihan: ["إِلَى اللِّقَاءِ", "أَهْلًا بِكِ", "اِسْمِي مَيْسَرَةُ", "مَسَاءُ النُّوْرِ"]
         jawaban: 0
 
+  - id: w01-istima-02
+    maharah: istima
+    opsional: true
+    judul: "Ahmad dan siswa baru"
+    halaman: "11–12"
+    media: w01_hal011_istima1.mp3
+    perintah: "اِسْتَمِعْ ثُمَّ اخْتَرِ الْإِجَابَةَ الصَّحِيْحَةَ"
+    perintah_id: Dengarkan audio, lalu pilih jawaban yang benar.
+    # Soal disusun dari transkrip audio (Groq Whisper, 29 Nov 2026).
+    soal:
+      - { id: q1, tipe: pilihan_ganda, pertanyaan: "مِنْ أَيْنَ أَحْمَدُ؟", pilihan: ["مِنْ مَدِيْنَةِ مَاكَاسَرْ", "مِنْ سُوْرَابَايَا", "مِنْ جُمْبَانْجْ", "مِنْ مَالَانْجْ"], jawaban: 0, sumber: tambahan }
+      - { id: q2, tipe: pilihan_ganda, pertanyaan: "مَا اسْمُ الطَّالِبِ الْجَدِيْدِ؟", pilihan: ["أَغُوسْ", "أَحْمَدُ", "خَالِدٌ", "سَالِمٌ"], jawaban: 0, sumber: tambahan }
+      - { id: q3, tipe: pilihan_ganda, pertanyaan: "مِنْ أَيْنَ الطَّالِبُ الْجَدِيْدُ؟", pilihan: ["مِنْ سُوْرَابَايَا", "مِنْ مَاكَاسَرْ", "مِنْ بَانْدُوْنْج", "مِنْ جَاكَرْتَا"], jawaban: 0, sumber: tambahan }
+      - { id: q4, tipe: pilihan_ganda, pertanyaan: "مَتَى الْتَقَى أَحْمَدُ بِالطَّالِبِ الْجَدِيْدِ؟", pilihan: ["الْيَوْمَ", "أَمْسِ", "غَدًا", "يَوْمَ الْجُمُعَةِ"], jawaban: 0, sumber: tambahan }
+
   # ------------------------------------------------------------- KALAM
   - id: w01-kalam-01
     maharah: kalam

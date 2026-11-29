@@ -36,15 +36,27 @@ def _previous_best_correct(student_id: str, activity_id: str, total: int) -> int
 
 # ---------------------------------------------------------------- input soal
 
-def _question_input(q: dict, n: int):
+def _qkey(prefix: str, activity_id: str, q: dict) -> str:
+    """Kunci session_state per soal; memuat id latihan karena banyak latihan memiliki soal q1, q2, ..."""
+    return f"{prefix}{activity_id}_{q['id']}"
+
+
+def _question_input(q: dict, n: int, activity_id: str):
     """Menampilkan satu soal dan mengembalikan jawaban siswa."""
-    key = f"ans_{q['id']}"
+    key = _qkey("ans_", activity_id, q)
     qtype = q["tipe"]
     if q.get("pertanyaan"):
         ui.arabic(q["pertanyaan"], size="1.5rem")
 
     if qtype == "pilihan_ganda":
-        choice = st.radio(f"Soal {n}", q["pilihan"], index=None, key=key)
+        # Urutan pilihan diacak sekali per sesi: di file materi jawaban sering ditulis di urutan
+        # pertama, jadi tanpa pengacakan siswa bisa menebak polanya.
+        order_key = _qkey("order_", activity_id, q)
+        if order_key not in st.session_state:
+            shuffled = list(q["pilihan"])
+            random.shuffle(shuffled)
+            st.session_state[order_key] = shuffled
+        choice = st.radio(f"Soal {n}", st.session_state[order_key], index=None, key=key)
         return None if choice is None else q["pilihan"].index(choice)
 
     if qtype == "benar_salah":
@@ -56,7 +68,7 @@ def _question_input(q: dict, n: int):
 
     if qtype == "susun_kata":
         # urutan kata diacak sekali per sesi, supaya tidak berubah saat halaman dimuat ulang
-        shuffle_key = f"shuffle_{q['id']}"
+        shuffle_key = _qkey("shuffle_", activity_id, q)
         if shuffle_key not in st.session_state:
             words = list(q["kata"])
             random.shuffle(words)
@@ -159,8 +171,8 @@ def _show_result(activity: dict, state: dict) -> None:
     left, right = st.columns(2)
     if left.button("Ulangi latihan", width="stretch"):
         for q in activity["soal"]:
-            st.session_state.pop(f"ans_{q['id']}", None)
-            st.session_state.pop(f"shuffle_{q['id']}", None)
+            for prefix in ("ans_", "shuffle_", "order_"):
+                st.session_state.pop(_qkey(prefix, activity["id"], q), None)
         st.session_state.pop("latihan_state", None)
         st.rerun()
     if right.button("Kembali ke World", type="primary", width="stretch"):
@@ -206,7 +218,7 @@ def render() -> None:
         answers = {}
         for n, q in enumerate(activity["soal"], 1):
             with st.container(border=True):
-                answers[q["id"]] = _question_input(q, n)
+                answers[q["id"]] = _question_input(q, n, activity["id"])
         submitted = st.form_submit_button("Kirim jawaban", type="primary", width="stretch")
 
     if submitted:

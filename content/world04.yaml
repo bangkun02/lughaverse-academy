@@ -205,6 +205,22 @@ latihan:
           - "تَلْعَبُ مَعَ صَدِيْقَاتِهَا"
         jawaban: 0
 
+  - id: w04-istima-03
+    maharah: istima
+    opsional: true
+    judul: "Hobi Ahmad Mujahid"
+    halaman: "124"
+    media: w04_hal124_a.mp3
+    perintah: "سَتَسْتَمِعُ عِبَارَةً، أَجِبِ الْأَسْئِلَةَ"
+    perintah_id: Dengarkan audio, lalu pilih jawaban yang benar.
+    # Pertanyaan dari buku hal. 124; kunci dari transkrip audio (Groq Whisper, 29 Nov 2026).
+    soal:
+      - { id: q1, tipe: pilihan_ganda, pertanyaan: "مَا هِوَايَةُ أَحْمَدَ مُجَاهِدٍ؟", pilihan: ["الْقِرَاءَةُ", "الرِّيَاضَةُ", "الطَّبْخُ", "الرَّسْمُ"], jawaban: 0 }
+      - { id: q2, tipe: pilihan_ganda, pertanyaan: "مَاذَا يَقْرَأُ أَحْمَدُ مُجَاهِدٌ؟", pilihan: ["الْكُتُبَ وَالْكُتُبَ الْإِلِكْتُرُوْنِيَّةَ", "الْجَرَائِدَ فَقَطْ", "الْمَجَلَّاتِ الرِّيَاضِيَّةَ", "كُتُبَ الطَّبْخِ"], jawaban: 0 }
+      - { id: q3, tipe: pilihan_ganda, pertanyaan: "مَتَى يَقْرَأُ أَحْمَدُ مُجَاهِدٌ؟", pilihan: ["فِي أَوْقَاتِ الْفَرَاغِ", "فِي وَقْتِ الدَّرْسِ", "بَعْدَ صَلَاةِ الْفَجْرِ فَقَطْ", "يَوْمَ الْأَحَدِ فَقَطْ"], jawaban: 0 }
+      - { id: q4, tipe: pilihan_ganda, pertanyaan: "أَيْنَ يَقْرَأُ أَحْمَدُ مُجَاهِدٌ؟", pilihan: ["فِي الْمَكْتَبَةِ", "فِي الْمَطْبَخِ", "فِي الْمَلْعَبِ", "فِي الْمَقْصِفِ"], jawaban: 0 }
+      - { id: q5, tipe: pilihan_ganda, pertanyaan: "أَيُّ كِتَابٍ يُفَضِّلُ أَحْمَدُ مُجَاهِدٌ؟", pilihan: ["الْقِصَّةَ الْخَيَالِيَّةَ", "كِتَابَ التَّارِيْخِ", "كِتَابَ الرِّيَاضِيَّاتِ", "كِتَابَ الْفِقْهِ"], jawaban: 0 }
+
   # ------------------------------------------------------------- KALAM
   - id: w04-kalam-01
     maharah: kalam

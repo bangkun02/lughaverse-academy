@@ -26,14 +26,20 @@ def load_world(world_id: int, content_dir: Path = CONTENT_DIR) -> dict | None:
     return _read_yaml(path) if path.exists() else None
 
 
+def required_activity_ids(world: dict | None) -> list[str]:
+    """Latihan wajib di satu World (yang menentukan buka-kunci World berikutnya).
+    Latihan bertanda `opsional: true` adalah latihan tambahan: tetap memberi XP, tetapi tidak wajib."""
+    return [a["id"] for a in ((world or {}).get("latihan") or []) if not a.get("opsional")]
+
+
 def all_activities(content_dir: Path = CONTENT_DIR) -> list[dict]:
-    """Semua latihan dari semua World: [{id, world_id, maharah, judul}] sesuai urutan World."""
+    """Semua latihan dari semua World: [{id, world_id, maharah, judul, opsional}] sesuai urutan World."""
     result = []
     for w in load_worlds(content_dir):
         world = load_world(w["id"], content_dir) or {}
         for act in world.get("latihan") or []:
             result.append({"id": act["id"], "world_id": w["id"], "maharah": act["maharah"],
-                           "judul": act["judul"]})
+                           "judul": act["judul"], "opsional": bool(act.get("opsional"))})
     return result
 
 

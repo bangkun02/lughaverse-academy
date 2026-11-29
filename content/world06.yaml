@@ -222,6 +222,7 @@ latihan:
 
   - id: w06-istima-03
     maharah: istima
+    opsional: true
     judul: "Menyimak dialog Mahmud dan Bagus"
     halaman: "178–179"
     media: w06_hal176_a.mp4   # di buku link-nya tertukar dengan hiwār 3

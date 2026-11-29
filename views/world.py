@@ -7,7 +7,7 @@ import streamlit as st
 from lughaverse import gamification as g
 from lughaverse import nav, ui
 from lughaverse.auth import current_profile
-from lughaverse.content import load_world, load_worlds
+from lughaverse.content import load_world, load_worlds, required_activity_ids
 from lughaverse.db import user_client
 
 MAHARAH_ORDER = [
@@ -61,8 +61,7 @@ def best_scores(student_id: str) -> dict[str, float]:
 
 def world_status_map(student_id: str) -> tuple[dict[int, str], dict[str, float]]:
     worlds = _worlds()
-    activities = {w["id"]: [a["id"] for a in ((_world(w["id"]) or {}).get("latihan") or [])]
-                  for w in worlds}
+    activities = {w["id"]: required_activity_ids(_world(w["id"])) for w in worlds}
     best = best_scores(student_id)
     return g.world_statuses([w["id"] for w in worlds], activities, best), best
 
@@ -152,7 +151,8 @@ def render() -> None:
                 score = best.get(a["id"])
                 with st.container(border=True):
                     left, mid, right = st.columns([4, 2, 1.4])
-                    left.markdown(f"**{a['judul']}**  \n<span class='lv-muted'>{len(a['soal'])} soal</span>",
+                    extra = " · ⭐ latihan tambahan (tidak wajib)" if a.get("opsional") else ""
+                    left.markdown(f"**{a['judul']}**  \n<span class='lv-muted'>{len(a['soal'])} soal{extra}</span>",
                                   unsafe_allow_html=True)
                     if score is None:
                         mid.markdown("Belum dikerjakan")

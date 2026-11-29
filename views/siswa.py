@@ -7,7 +7,7 @@ import streamlit as st
 from lughaverse import gamification as g
 from lughaverse import nav, ui
 from lughaverse.auth import current_profile
-from lughaverse.content import load_world, load_worlds
+from lughaverse.content import load_world, load_worlds, required_activity_ids
 from lughaverse.db import user_client
 from views.world import world_status_map
 
@@ -90,7 +90,7 @@ def peta_world() -> None:
     for i, w in enumerate(worlds):
         status = statuses[w["id"]]
         icon, label = STATUS_LABEL[status]
-        acts = [a["id"] for a in ((_world(w["id"]) or {}).get("latihan") or [])]
+        acts = required_activity_ids(_world(w["id"]))   # progres hanya dari latihan wajib
         done = sum(1 for a in acts if best.get(a, 0) >= g.UNLOCK_MIN_SCORE)
         with cols[i % 3], st.container(border=True):
             st.caption(f"World {w['id']:02d} · {icon} {label}")

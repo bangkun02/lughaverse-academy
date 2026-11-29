@@ -37,6 +37,12 @@ def test_student_rows():
     assert aisyah["Streak"] == 0 and aisyah["Rata-rata"] is None and aisyah["Terakhir latihan"] == "-"
 
 
+def test_optional_activities_do_not_block_world_completion():
+    acts = ACTS + [{"id": "w01-x", "world_id": 1, "maharah": "istima", "judul": "X", "opsional": True}]
+    rows = reports.student_rows(STUDENTS, ATTEMPTS, acts, [1, 2], TODAY)
+    assert rows[1]["World selesai"] == 1                              # Budi tetap menyelesaikan World 01
+
+
 def test_activity_rows():
     rows = reports.activity_rows(["s1", "s2"], ATTEMPTS, ACTS)
     a = rows[0]
