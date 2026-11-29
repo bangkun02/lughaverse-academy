@@ -131,10 +131,13 @@ Jenis file dicek dari isi file (bukan hanya nama).
 | w04_hal124_b.mp3 | Listening Hobi 2 | audio |
 | w05_hal141_hiwar.mp4 | HIWAR MIHNAH | video |
 | w06_hal175_a.mp4 | daily activity 1 | video |
-| w06_hal176_a.mp4 | daily activity 3 | video |
+| w06_hal176_a.mp4 | daily activity 3 — **isinya dialog Mahmud & Bagus (latihan istimā' hal. 178)** | video |
 | w06_hal177_a.mp4 | Vocab Daily Activity | video |
-| w06_hal178_a.mp4 | daily activity 2 | video |
+| w06_hal178_a.mp4 | daily activity 2 — **isinya hiwār 3 (Luthfi terlambat, hal. 176)** | video |
 | w06_hal179_hiwar2.mp3 | latihan 2 daily activity | audio |
+
+**Catatan (dicek dengan transkrip Groq Whisper, 29 Nov 2026):** di buku, link audio hal. 176 dan
+hal. 178 tertukar. Hiwār 2 World 06 (ibu dan anak) tidak memiliki audio.
 
 Pola umum: file **video** berisi penyajian kosakata dan hiwār (cocok untuk bagian materi),
 file **audio** berisi latihan istimā' (cocok untuk soal istimā' di aplikasi).

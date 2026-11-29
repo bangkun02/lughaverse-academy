@@ -4,8 +4,8 @@
 # STATUS PEMERIKSAAN
 #   Teks Arab disalin dari gambar halaman buku. Harakat perlu diperiksa guru.
 #   - Kosakata "أَغْتَسِلُ فِي الْحَمَّامِ": di buku tertulis أَغْسِلُ; di sini memakai أَغْتَسِلُ (mandi). Mohon dicek.
-#   - Istimā' 02 memakai audio "latihan 2 daily activity" (hal. 179–180). Kuncinya diambil dari
-#     bacaan "أعمالي اليومية" karena pertanyaannya sama-sama tentang kegiatan harian; ditandai `perlu_dicek`.
+#   - Istimā' 02 memakai audio "latihan 2 daily activity" (hal. 179–180). Kuncinya sudah dicocokkan
+#     dengan transkrip audio (Groq Whisper); isi audionya berbeda dari bacaan "أعمالي اليومية".
 #   - Soal bertanda `sumber: tambahan` tidak ada di buku; disusun dari teks buku.
 
 id: 6
@@ -82,7 +82,7 @@ materi:
     jenis: hiwar
     judul: "Hiwār 3 — Luthfi terlambat"
     halaman: "176"
-    media: w06_hal176_a.mp4
+    media: w06_hal178_a.mp4   # di buku link-nya tertukar; isi audio ini = hiwār 3 (dicek dengan transkrip)
     baris:
       - { nama: "لُطْفِي", teks: "السَّلَامُ عَلَيْكُمْ" }
       - { nama: "الْمُدَرِّسُ", teks: "عَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللّٰهِ" }
@@ -152,12 +152,12 @@ latihan:
   # ------------------------------------------------------------- ISTIMA'
   - id: w06-istima-01
     maharah: istima
-    judul: "Menyimak hiwār 1–3"
+    judul: "Menyimak hiwār 1 dan 3"
     halaman: "175–176"
     media: w06_hal175_a.mp4
     perintah: "اِسْتَمِعْ إِلَى الْحِوَارِ ثُمَّ اخْتَرِ الْإِجَابَةَ الصَّحِيْحَةَ"
     perintah_id: >
-      Dengarkan hiwār 1 dan 2 (video di atas) dan hiwār 3 (ada di tab Materi), lalu pilih jawaban yang benar.
+      Dengarkan hiwār 1 (video di atas) dan hiwār 3 (ada di tab Materi), lalu pilih jawaban yang benar.
     soal:
       - id: q1
         tipe: pilihan_ganda
@@ -171,8 +171,8 @@ latihan:
         jawaban: 0
       - id: q3
         tipe: pilihan_ganda
-        pertanyaan: "مَاذَا تَعْمَلُ الْبِنْتُ؟"
-        pilihan: ["تُرَتِّبُ غُرْفَتَهَا ثُمَّ تُسَاعِدُ أُمَّهَا", "تُذَاكِرُ دُرُوْسَهَا", "تَنَامُ فِي غُرْفَتِهَا", "تَلْعَبُ مَعَ صَدِيْقَاتِهَا"]
+        pertanyaan: "هَلْ يَذْهَبُ الِابْنُ إِلَى الْمَدْرَسَةِ مَعَ أَبِيْهِ؟"
+        pilihan: ["لَا، يَذْهَبُ بِنَفْسِهِ", "نَعَمْ، يَذْهَبُ مَعَ أَبِيْهِ", "نَعَمْ، يَذْهَبُ مَعَ أُمِّهِ", "لَا، يَذْهَبُ مَعَ أُخْتِهِ"]
         jawaban: 0
       - id: q4
         tipe: pilihan_ganda
@@ -192,22 +192,22 @@ latihan:
     media: w06_hal179_hiwar2.mp3
     perintah: "اِسْتَمِعِ النَّصَّ ثُمَّ أَجِبْ عَلَى الْأَسْئِلَةِ"
     perintah_id: Dengarkan audio, lalu pilih jawaban yang benar.
-    perlu_dicek: true
+    # Kunci sudah dicocokkan dengan transkrip audio (Groq Whisper, 29 Nov 2026).
     soal:
       - id: q1
         tipe: pilihan_ganda
         pertanyaan: "فِي أَيَّةِ السَّاعَةِ أَسْتَيْقِظُ مِنَ النَّوْمِ؟"
-        pilihan: ["فِي السَّاعَةِ الثَّالِثَةِ وَالنِّصْفِ", "فِي السَّاعَةِ الْخَامِسَةِ", "فِي السَّاعَةِ السَّادِسَةِ", "فِي السَّاعَةِ الرَّابِعَةِ وَالنِّصْفِ"]
+        pilihan: ["فِي السَّاعَةِ الرَّابِعَةِ تَمَامًا", "فِي السَّاعَةِ الثَّالِثَةِ وَالنِّصْفِ", "فِي السَّاعَةِ الْخَامِسَةِ", "فِي السَّاعَةِ السَّادِسَةِ"]
         jawaban: 0
       - id: q2
         tipe: pilihan_ganda
         pertanyaan: "مَعَ مَنْ أُصَلِّي الصُّبْحَ؟"
-        pilihan: ["جَمَاعَةً فِي الْمَسْجِدِ", "وَحْدِي فِي الْبَيْتِ", "مَعَ أُمِّي فِي الْمَطْبَخِ", "فِي الْمَدْرَسَةِ"]
+        pilihan: ["مَعَ أَبِي وَأَخِي فِي الْمَسْجِدِ", "وَحْدِي فِي الْبَيْتِ", "مَعَ أُمِّي فِي الْمَطْبَخِ", "مَعَ أَصْدِقَائِي فِي الْمَدْرَسَةِ"]
         jawaban: 0
       - id: q3
         tipe: pilihan_ganda
         pertanyaan: "مَاذَا أَفْعَلُ بَعْدَ صَلَاةِ الصُّبْحِ؟"
-        pilihan: ["أَرْجِعُ إِلَى الْبَيْتِ ثُمَّ أَقْرَأُ الْقُرْآنَ", "أَذْهَبُ إِلَى الْمَدْرَسَةِ", "أَنَامُ قَلِيْلًا", "أَلْعَبُ فِي الْمَلْعَبِ"]
+        pilihan: ["أَقْرَأُ الْقُرْآنَ وَأَكْنُسُ سَاحَةَ الْبَيْتِ", "أَذْهَبُ إِلَى الْمَدْرَسَةِ", "أَنَامُ قَلِيْلًا", "أَلْعَبُ فِي الْمَلْعَبِ"]
         jawaban: 0
       - id: q4
         tipe: pilihan_ganda
@@ -219,6 +219,39 @@ latihan:
         pertanyaan: "كَيْفَ أَذْهَبُ إِلَى الْمَدْرَسَةِ؟"
         pilihan: ["مَاشِيًا مَعَ أَصْدِقَائِي", "بِالسَّيَّارَةِ مَعَ أَبِي", "بِالدَّرَّاجَةِ وَحْدِي", "بِالْحَافِلَةِ"]
         jawaban: 0
+
+  - id: w06-istima-03
+    maharah: istima
+    judul: "Menyimak dialog Mahmud dan Bagus"
+    halaman: "178–179"
+    media: w06_hal176_a.mp4   # di buku link-nya tertukar dengan hiwār 3
+    perintah: "اِسْتَمِعْ إِلَى الْحِوَارِ ثُمَّ اخْتَرِ الْإِجَابَةَ الصَّحِيْحَةَ"
+    perintah_id: Dengarkan dialog Mahmud dan Bagus, lalu pilih jawaban yang benar.
+    # Soal disusun dari transkrip audio (Groq Whisper, 29 Nov 2026).
+    soal:
+      - id: q1
+        tipe: pilihan_ganda
+        pertanyaan: "كَمِ السَّاعَةُ الْآنَ؟"
+        pilihan: ["السَّاعَةُ الثَّامِنَةُ", "السَّاعَةُ السَّابِعَةُ", "السَّاعَةُ الْعَاشِرَةُ", "السَّاعَةُ الثَّالِثَةُ"]
+        jawaban: 0
+        sumber: tambahan
+      - id: q2
+        tipe: pilihan_ganda
+        pertanyaan: "أَيُّ حِصَّةٍ الْآنَ؟"
+        pilihan: ["الْحِصَّةُ الثَّالِثَةُ", "الْحِصَّةُ الْأُوْلَى", "الْحِصَّةُ الثَّامِنَةُ", "الْحِصَّةُ الْخَامِسَةُ"]
+        jawaban: 0
+        sumber: tambahan
+      - id: q3
+        tipe: pilihan_ganda
+        pertanyaan: "أَيُّ دَرْسٍ فِي هٰذِهِ الْحِصَّةِ؟"
+        pilihan: ["الرِّيَاضِيَّاتُ", "اللُّغَةُ الْعَرَبِيَّةُ", "الْفِقْهُ", "التَّارِيْخُ"]
+        jawaban: 0
+        sumber: tambahan
+      - id: q4
+        tipe: benar_salah
+        pertanyaan: "مَحْمُوْدٌ وَبَاغُوْسْ قَدْ عَمِلَا الْوَاجِبَ"
+        jawaban: true
+        sumber: tambahan
 
   # ------------------------------------------------------------- KALAM
   - id: w06-kalam-01

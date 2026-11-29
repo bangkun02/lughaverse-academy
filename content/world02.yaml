@@ -146,9 +146,10 @@ latihan:
     media: w02_hal044_a.mp3
     perintah: "عَيِّنِ الصَّحِيْحَ أَوِ الْخَطَأَ حَسْبَ مَا تَسْتَمِعُ مِنَ الْجُمَلِ"
     perintah_id: Dengarkan audio, lalu tentukan apakah pernyataan berikut benar atau salah.
-    perlu_dicek: true
+    # Kunci sudah dicocokkan dengan transkrip audio (Groq Whisper, 29 Nov 2026).
     soal:
       - { id: q1, tipe: benar_salah, pertanyaan: "اَلْبَيْتُ صَغِيْرٌ وَجَمِيْلٌ", jawaban: false }
+      - { id: q4, tipe: benar_salah, pertanyaan: "أَنَا أَجْلِسُ فِي غُرْفَةِ الْمَكْتَبِ", jawaban: false }
       - { id: q2, tipe: benar_salah, pertanyaan: "أُخْتِي تَطْبُخُ الطَّعَامَ فِي الْمَطْبَخِ", jawaban: false }
       - { id: q3, tipe: benar_salah, pertanyaan: "أَقْرَأُ الدَّرْسَ فِي غُرْفَةِ الْمَكْتَبِ", jawaban: true }
 

@@ -9,12 +9,12 @@ Centang `[x]` setiap butir yang sudah diperiksa. Urutan prioritas: **A → B →
 
 | World | Latihan | Soal | A. Kunci perlu dicek | B. Soal tambahan |
 |---|---|---|---|---|
-| 01 Perkenalan | 6 | 31 | 8 soal | 2 soal |
-| 02 Keluarga | 6 | 34 | 3 soal | 2 soal |
+| 01 Perkenalan | 6 | 31 | 3 soal | 2 soal |
+| 02 Keluarga | 6 | 35 | 0 soal | 2 soal |
 | 03 Sekolah | 7 | 39 | 0 soal | 3 soal |
-| 04 Hobi | 7 | 39 | 4 soal | 1 soal |
+| 04 Hobi | 7 | 39 | 0 soal | 1 soal |
 | 05 Profesi | 6 | 41 | 0 soal | 5 soal |
-| 06 Kehidupan sehari-hari | 6 | 36 | 5 soal | 3 soal |
+| 06 Kehidupan sehari-hari | 7 | 40 | 0 soal | 7 soal |
 
 ## Cara memperbaiki
 
@@ -35,41 +35,6 @@ Hati-hati dengan **spasi di awal baris** dan tanda kutip: file YAML peka terhada
 
 Kunci di bawah **diduga** dari teks buku: untuk istimā', jawabannya hanya ada di audio; untuk susun kata, urutan lain mungkin juga benar. Dengarkan audionya (folder `assets/audio/istima/`), lalu cocokkan.
 
-### World 01 · `w01-istima-01` — Lengkapi hiwār Maimūnah dan Maisarah
-
-- Audio: `assets/audio/istima/w01_hal012_istima2.mp4` · Buku hal. 12
-
-- [ ] **Soal 1** (`q1`): مَيْمُوْنَةُ: اِسْمِي مَيْمُوْنَةُ، (......)؟
-    1. وَمَا اسْمُكِ ✅
-    2. مِنْ أَيْنَ أَنْتِ
-    3. أَهْلًا بِكِ
-    4. إِلَى اللِّقَاءِ
-    - Kunci: pilihan ke-1: **وَمَا اسْمُكِ**
-- [ ] **Soal 2** (`q2`): مَيْسَرَةُ: اِسْمِي مَيْسَرَةُ، (......) أَنْتِ؟
-    1. مِنْ أَيْنَ ✅
-    2. كَمْ
-    3. لِمَنْ
-    4. مَتَى
-    - Kunci: pilihan ke-1: **مِنْ أَيْنَ**
-- [ ] **Soal 3** (`q3`): مَيْمُوْنَةُ: أَنَا مِنْ مَالَانْجْ، (......)؟
-    1. وَأَنْتِ ✅
-    2. وَهُوَ
-    3. وَنَحْنُ
-    4. وَهُمْ
-    - Kunci: pilihan ke-1: **وَأَنْتِ**
-- [ ] **Soal 4** (`q4`): مَيْمُوْنَةُ: (......) — مَيْسَرَةُ: أَهْلًا بِكِ
-    1. أَهْلًا وَسَهْلًا ✅
-    2. مَعَ السَّلَامَةِ
-    3. صَبَاحُ النُّوْرِ
-    4. وَعَلَيْكُمُ السَّلَامُ
-    - Kunci: pilihan ke-1: **أَهْلًا وَسَهْلًا**
-- [ ] **Soal 5** (`q5`): مَيْمُوْنَةُ: (......) — مَيْسَرَةُ: مَعَ السَّلَامَةِ
-    1. إِلَى اللِّقَاءِ ✅
-    2. أَهْلًا بِكِ
-    3. اِسْمِي مَيْسَرَةُ
-    4. مَسَاءُ النُّوْرِ
-    - Kunci: pilihan ke-1: **إِلَى اللِّقَاءِ**
-
 ### World 01 · `w01-kitabah-02` — Susun kata menjadi kalimat (رَتِّبِ الْكَلِمَاتِ)
 
 - Tanpa audio — periksa apakah ada urutan/jawaban lain yang juga benar · Buku hal. 24
@@ -80,81 +45,6 @@ Kunci di bawah **diduga** dari teks buku: untuk istimā', jawabannya hanya ada d
     - Kunci: **بَيْتِي بَعِيْدٌ عَنِ الْمَدْرَسَةِ أَنَا أَسْكُنُ فِي السَّكَنِ** / **أَنَا أَسْكُنُ فِي السَّكَنِ بَيْتِي بَعِيْدٌ عَنِ الْمَدْرَسَةِ**
 - [ ] **Soal 3** (`q3`): نَحْنُ — الْمَدْرَسَةِ — مِنْهَا — مَعًا — إِلَى — نَذْهَبُ — وَنَرْجِعُ — صَبَاحًا — نَهَارًا
     - Kunci: **نَحْنُ نَذْهَبُ إِلَى الْمَدْرَسَةِ صَبَاحًا وَنَرْجِعُ مِنْهَا نَهَارًا مَعًا**
-
-### World 02 · `w02-istima-01` — Benar atau salah — rumahku
-
-- Audio: `assets/audio/istima/w02_hal044_a.mp3` · Buku hal. 44
-
-- [ ] **Soal 1** (`q1`): اَلْبَيْتُ صَغِيْرٌ وَجَمِيْلٌ
-    - Kunci: **خَطَأٌ (Salah)**
-- [ ] **Soal 2** (`q2`): أُخْتِي تَطْبُخُ الطَّعَامَ فِي الْمَطْبَخِ
-    - Kunci: **خَطَأٌ (Salah)**
-- [ ] **Soal 3** (`q3`): أَقْرَأُ الدَّرْسَ فِي غُرْفَةِ الْمَكْتَبِ
-    - Kunci: **صَحِيْحٌ (Benar)**
-
-### World 04 · `w04-istima-02` — Menyimak — hobi Saniyyah
-
-- Audio: `assets/audio/istima/w04_hal124_b.mp3` · Buku hal. 124
-
-- [ ] **Soal 1** (`q1`): مَا هِوَايَةُ سَنِيَّةَ؟
-    1. طَبْخٌ ✅
-    2. صِحَافَةٌ
-    3. فُتُوْغْرَافِيَا
-    4. رَسْمٌ
-    - Kunci: pilihan ke-1: **طَبْخٌ**
-- [ ] **Soal 2** (`q2`): فِي أَيَّةِ جَمْعِيَّةٍ تَشْتَرِكُ سَنِيَّةُ؟
-    1. جَمْعِيَّةِ الطَّبْخِ ✅
-    2. جَمْعِيَّةِ الصِّحَافَةِ
-    3. جَمْعِيَّةِ الْخَطِّ الْعَرَبِيِّ
-    4. جَمْعِيَّةِ الرِّيَاضَةِ
-    - Kunci: pilihan ke-1: **جَمْعِيَّةِ الطَّبْخِ**
-- [ ] **Soal 3** (`q3`): مَتَى تُمَارِسُ سَنِيَّةُ هِوَايَتَهَا؟
-    1. يَوْمَ الثُّلَاثَاءِ بَعْدَ الدِّرَاسَةِ ✅
-    2. يَوْمَ الْاِثْنَيْنِ وَالْخَمِيْسِ
-    3. يَوْمَ السَّبْتِ صَبَاحًا
-    4. كُلَّ يَوْمٍ
-    - Kunci: pilihan ke-1: **يَوْمَ الثُّلَاثَاءِ بَعْدَ الدِّرَاسَةِ**
-- [ ] **Soal 4** (`q4`): مَاذَا تَسْتَفِيْدُ سَنِيَّةُ مِنَ الْأَنْشِطَةِ الطَّبْخِيَّةِ؟
-    1. تَعْرِفُ أَنْوَاعَ الطَّعَامِ وَكَيْفِيَّةَ طَبْخِهَا وَتَقْدِيْمِهَا ✅
-    2. تَكْتُبُ الْأَخْبَارَ عَنِ الْمَدْرَسَةِ
-    3. تَتَعَلَّمُ كِتَابَةَ الْأَحْرُفِ الْعَرَبِيَّةِ
-    4. تَلْعَبُ مَعَ صَدِيْقَاتِهَا
-    - Kunci: pilihan ke-1: **تَعْرِفُ أَنْوَاعَ الطَّعَامِ وَكَيْفِيَّةَ طَبْخِهَا وَتَقْدِيْمِهَا**
-
-### World 06 · `w06-istima-02` — Menyimak teks — kegiatan harianku
-
-- Audio: `assets/audio/istima/w06_hal179_hiwar2.mp3` · Buku hal. 180
-
-- [ ] **Soal 1** (`q1`): فِي أَيَّةِ السَّاعَةِ أَسْتَيْقِظُ مِنَ النَّوْمِ؟
-    1. فِي السَّاعَةِ الثَّالِثَةِ وَالنِّصْفِ ✅
-    2. فِي السَّاعَةِ الْخَامِسَةِ
-    3. فِي السَّاعَةِ السَّادِسَةِ
-    4. فِي السَّاعَةِ الرَّابِعَةِ وَالنِّصْفِ
-    - Kunci: pilihan ke-1: **فِي السَّاعَةِ الثَّالِثَةِ وَالنِّصْفِ**
-- [ ] **Soal 2** (`q2`): مَعَ مَنْ أُصَلِّي الصُّبْحَ؟
-    1. جَمَاعَةً فِي الْمَسْجِدِ ✅
-    2. وَحْدِي فِي الْبَيْتِ
-    3. مَعَ أُمِّي فِي الْمَطْبَخِ
-    4. فِي الْمَدْرَسَةِ
-    - Kunci: pilihan ke-1: **جَمَاعَةً فِي الْمَسْجِدِ**
-- [ ] **Soal 3** (`q3`): مَاذَا أَفْعَلُ بَعْدَ صَلَاةِ الصُّبْحِ؟
-    1. أَرْجِعُ إِلَى الْبَيْتِ ثُمَّ أَقْرَأُ الْقُرْآنَ ✅
-    2. أَذْهَبُ إِلَى الْمَدْرَسَةِ
-    3. أَنَامُ قَلِيْلًا
-    4. أَلْعَبُ فِي الْمَلْعَبِ
-    - Kunci: pilihan ke-1: **أَرْجِعُ إِلَى الْبَيْتِ ثُمَّ أَقْرَأُ الْقُرْآنَ**
-- [ ] **Soal 4** (`q4`): مَاذَا تَفْعَلُ أُمِّي فِي الْمَطْبَخِ؟
-    1. تُعِدُّ الْفَطُوْرَ ✅
-    2. تَغْسِلُ الْمَلَابِسَ
-    3. تُذَاكِرُ الدُّرُوْسَ
-    4. تُشَاهِدُ التِّلْفَازَ
-    - Kunci: pilihan ke-1: **تُعِدُّ الْفَطُوْرَ**
-- [ ] **Soal 5** (`q5`): كَيْفَ أَذْهَبُ إِلَى الْمَدْرَسَةِ؟
-    1. مَاشِيًا مَعَ أَصْدِقَائِي ✅
-    2. بِالسَّيَّارَةِ مَعَ أَبِي
-    3. بِالدَّرَّاجَةِ وَحْدِي
-    4. بِالْحَافِلَةِ
-    - Kunci: pilihan ke-1: **مَاشِيًا مَعَ أَصْدِقَائِي**
 
 ---
 
@@ -242,6 +132,29 @@ Soal ini disusun dari teks buku agar latihan lebih seimbang. Periksa apakah soal
     4. يُرَبِّي الْمَوَاشِيَ
     - Kunci: pilihan ke-1: **يُدَافِعُ عَنْ حُقُوْقِ النَّاسِ**
 
+### World 06 · `w06-istima-03` — Menyimak dialog Mahmud dan Bagus
+
+- [ ] **Soal 1** (`q1`): كَمِ السَّاعَةُ الْآنَ؟
+    1. السَّاعَةُ الثَّامِنَةُ ✅
+    2. السَّاعَةُ السَّابِعَةُ
+    3. السَّاعَةُ الْعَاشِرَةُ
+    4. السَّاعَةُ الثَّالِثَةُ
+    - Kunci: pilihan ke-1: **السَّاعَةُ الثَّامِنَةُ**
+- [ ] **Soal 2** (`q2`): أَيُّ حِصَّةٍ الْآنَ؟
+    1. الْحِصَّةُ الثَّالِثَةُ ✅
+    2. الْحِصَّةُ الْأُوْلَى
+    3. الْحِصَّةُ الثَّامِنَةُ
+    4. الْحِصَّةُ الْخَامِسَةُ
+    - Kunci: pilihan ke-1: **الْحِصَّةُ الثَّالِثَةُ**
+- [ ] **Soal 3** (`q3`): أَيُّ دَرْسٍ فِي هٰذِهِ الْحِصَّةِ؟
+    1. الرِّيَاضِيَّاتُ ✅
+    2. اللُّغَةُ الْعَرَبِيَّةُ
+    3. الْفِقْهُ
+    4. التَّارِيْخُ
+    - Kunci: pilihan ke-1: **الرِّيَاضِيَّاتُ**
+- [ ] **Soal 4** (`q4`): مَحْمُوْدٌ وَبَاغُوْسْ قَدْ عَمِلَا الْوَاجِبَ
+    - Kunci: **صَحِيْحٌ (Benar)**
+
 ### World 06 · `w06-qiraah-01` — Bacaan — أَعْمَالِي الْيَوْمِيَّةُ
 
 - [ ] **Soal 5** (`q5`): أُسَاعِدُ أُمِّي عَلَى إِعْدَادِ الْفَطُوْرِ
@@ -285,7 +198,7 @@ Semua teks Arab disalin dari gambar halaman buku. Bandingkan dengan buku pada ha
 - [ ] Hiwār: Hiwār 2 — Rumah Mahmudah — hal. 37 (9 baris)
 - [ ] Tarākīb: الْمُذَكَّرُ وَالْمُؤَنَّثُ وَاسْمُ الْإِشَارَةِ — hal. 51–52 (7 baris tabel)
 - [ ] Tarākīb: حُرُوْفُ الْجَرِّ (kata depan) — hal. 53–54 (10 baris tabel)
-- [ ] Istimā': Benar atau salah — rumahku — hal. 44 (3 soal)
+- [ ] Istimā': Benar atau salah — rumahku — hal. 44 (4 soal)
 - [ ] Kalām: Ceritakan keluargamu — hal. 50 (1 soal)
 - [ ] Qirā'ah: Bacaan (1) — الْأُسْرَةُ السَّعِيْدَةُ — hal. 55–56 (7 soal + teks bacaan)
 - [ ] Qirā'ah: Bacaan (2) — Keluarga Hafizh — hal. 56–57 (7 soal + teks bacaan)
@@ -346,8 +259,9 @@ Semua teks Arab disalin dari gambar halaman buku. Bandingkan dengan buku pada ha
 - [ ] Hiwār: Hiwār 3 — Luthfi terlambat — hal. 176 (12 baris)
 - [ ] Tarākīb: الْعَدَدُ وَالْمَعْدُوْدُ (bilangan) — hal. 182–184 (16 baris tabel)
 - [ ] Tarākīb: السَّاعَةُ (menyebut jam) — hal. 184–185 (9 baris tabel)
-- [ ] Istimā': Menyimak hiwār 1–3 — hal. 175–176 (5 soal)
+- [ ] Istimā': Menyimak hiwār 1 dan 3 — hal. 175–176 (5 soal)
 - [ ] Istimā': Menyimak teks — kegiatan harianku — hal. 180 (5 soal)
+- [ ] Istimā': Menyimak dialog Mahmud dan Bagus — hal. 178–179 (4 soal)
 - [ ] Kalām: Ceritakan kegiatan harianmu — hal. 180–182, 192 (1 soal)
 - [ ] Qirā'ah: Bacaan — أَعْمَالِي الْيَوْمِيَّةُ — hal. 187–188 (9 soal + teks bacaan)
 - [ ] Kitābah: Bilangan dan ma'dud yang tepat — hal. 185 (8 soal)

@@ -131,7 +131,7 @@ latihan:
     media: w01_hal012_istima2.mp4
     perintah: "اِمْلَأِ الْفَرَاغَ بِكَلِمَةٍ مُنَاسِبَةٍ الَّتِي تَسْمَعُهَا"
     perintah_id: Dengarkan hiwār, lalu pilih ungkapan yang tepat untuk mengisi bagian kosong.
-    perlu_dicek: true
+    # Kunci sudah dicocokkan dengan transkrip audio (Groq Whisper, 29 Nov 2026).
     soal:
       - id: q1
         tipe: pilihan_ganda

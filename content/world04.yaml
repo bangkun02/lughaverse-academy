@@ -178,7 +178,7 @@ latihan:
     media: w04_hal124_b.mp3
     perintah: "سَتَسْتَمِعُ عِبَارَةً، أَجِبِ الْأَسْئِلَةَ"
     perintah_id: Dengarkan audio, lalu pilih jawaban yang benar.
-    perlu_dicek: true
+    # Kunci sudah dicocokkan dengan transkrip audio (Groq Whisper, 29 Nov 2026).
     soal:
       - id: q1
         tipe: pilihan_ganda
