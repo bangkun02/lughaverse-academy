@@ -6,6 +6,7 @@ import pandas as pd
 import streamlit as st
 
 from lughaverse import gamification as g
+from lughaverse import ui
 from lughaverse.auth import MIN_PASSWORD, current_profile
 from lughaverse.db import service_client, user_client
 from lughaverse.notify import notify_teacher_result
@@ -36,7 +37,7 @@ def _review(req: dict, approve: bool, note: str) -> None:
 
 
 def pengajuan_guru() -> None:
-    st.title("🧑‍🏫 Pengajuan Guru")
+    ui.page_header("Pengajuan Guru", "Setujui atau tolak pendaftaran akun guru.", icon_name="school", eyebrow="Super admin")
 
     flash = st.session_state.pop("admin_flash", None)
     if flash:
@@ -173,7 +174,7 @@ def _super_admin_tab(me: dict, profiles: list[dict]) -> None:
     admins = [p for p in profiles if p["role"] == "admin"]
     others = [p for p in profiles if p["role"] != "admin"]
 
-    st.markdown("##### Super admin saat ini")
+    ui.section("Super admin saat ini", "shield")
     st.caption("Semua super admin punya hak yang sama: menyetujui guru, mengubah peran, mengatur ulang "
                "kata sandi, dan menghapus akun. Status super admin milik akun Anda sendiri tidak bisa "
                "dicabut di sini, jadi selalu ada minimal satu super admin.")
@@ -181,7 +182,7 @@ def _super_admin_tab(me: dict, profiles: list[dict]) -> None:
         with st.container(border=True):
             left, right = st.columns([3, 2])
             you = " (Anda)" if a["id"] == me["id"] else ""
-            left.markdown(f"👑 **{a['full_name']}**{you}<br>"
+            left.markdown(f"**{a['full_name']}**{you} {ui.badge('Super admin', 'active')}<br>"
                           f"<span class='lv-muted'>{a['email'] or '-'}</span>",
                           unsafe_allow_html=True)
             if a["id"] == me["id"]:
@@ -193,7 +194,7 @@ def _super_admin_tab(me: dict, profiles: list[dict]) -> None:
                     _set_role(me, a, new_role)
                     st.rerun()
 
-    st.markdown("##### Tambah super admin")
+    ui.section("Tambah super admin", "shield")
     if not others:
         st.caption("Semua akun sudah menjadi super admin.")
         return
@@ -207,7 +208,7 @@ def _super_admin_tab(me: dict, profiles: list[dict]) -> None:
         key="new_admin")
     sure = st.checkbox("Saya yakin orang ini tepercaya untuk mengelola semua akun dan data.",
                        key="new_admin_sure")
-    if st.button("👑 Jadikan super admin", type="primary", disabled=uid is None or not sure):
+    if st.button("Jadikan super admin", icon=":material/admin_panel_settings:", type="primary", disabled=uid is None or not sure):
         _set_role(me, by_id[uid], "admin")
         st.session_state.admin_flash = (
             "success", f"{by_id[uid]['full_name']} sekarang super admin. Minta dia keluar lalu masuk lagi "
@@ -217,7 +218,7 @@ def _super_admin_tab(me: dict, profiles: list[dict]) -> None:
 
 def kelola_akun() -> None:
     me = _require_admin()
-    st.title("👥 Kelola Akun")
+    ui.page_header("Kelola Akun", "Atur peran akun, super admin, dan kelas.", icon_name="users", eyebrow="Super admin")
 
     flash = st.session_state.pop("admin_flash", None)
     if flash:
@@ -237,7 +238,7 @@ def kelola_akun() -> None:
     c3.metric("Guru", counts["guru"], help=f"{counts['guru_menunggu']} menunggu persetujuan")
     c4.metric("Super admin", counts["admin"])
 
-    tab_akun, tab_admin, tab_kelas = st.tabs(["Akun", "👑 Super admin", "Semua kelas"])
+    tab_akun, tab_admin, tab_kelas = st.tabs([":material/manage_accounts: Akun", ":material/shield_person: Super admin", ":material/school: Semua kelas"])
 
     with tab_akun:
         f1, f2 = st.columns([1, 2])

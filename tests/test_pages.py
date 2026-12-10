@@ -175,7 +175,7 @@ def test_world_page_shows_materials_and_exercises():
     assert any("Hiwār 1" in t for t in titles)
     labels = [b.label for b in at.button]
     assert labels.count("Kerjakan") == 7          # 6 latihan wajib + 1 latihan tambahan
-    assert any("latihan tambahan" in m.value for m in at.markdown)
+    assert any("latihan tambahan" in m.value.lower() for m in at.markdown)
     assert any("<b>أَحْمَدُ</b> : السَّلَامُ عَلَيْكُمْ" in m.value for m in at.markdown)   # hiwar: nama : ucapan
 
 
@@ -217,9 +217,9 @@ def test_submitting_exercise_grades_and_saves():
     assert row["xp_earned"] == 60           # 4 × 10 + bonus 20 (percobaan pertama)
     assert row["dinar_earned"] == 6
     assert rpcs[0][2]["p_xp"] == 60
-    assert any("Skor" in m.label for m in at.metric)
+    assert any("lv-stat" in m.value and "Skor" in m.value for m in at.markdown)
     labels = [b.label for b in at.button]
-    assert "← Menu latihan" in labels and "🔁 Ulangi latihan" in labels
+    assert "Menu latihan" in labels and "Ulangi latihan" in labels
     assert any(lbl.startswith("Lanjut: ") for lbl in labels)   # langsung ke latihan berikutnya
 
 

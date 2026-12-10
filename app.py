@@ -5,16 +5,16 @@ Jalankan di komputer:  streamlit run app.py
 
 import streamlit as st
 
-st.set_page_config(page_title="Lughaverse Academy", page_icon="🌙", layout="wide")
+st.set_page_config(page_title="Lughaverse Academy", page_icon=":material/auto_stories:", layout="wide")
 
 from lughaverse import auth, db, nav, ui  # noqa: E402  (set_page_config harus dipanggil paling awal)
 from views import admin, auth_page, guru, latihan, minigame, siswa, world  # noqa: E402
 
-ROLE_LABEL = {"siswa": "Siswa", "guru_menunggu": "Guru (menunggu)", "guru": "Guru", "admin": "Admin"}
+ROLE_LABEL = {"siswa": "Siswa", "guru_menunggu": "Guru (menunggu)", "guru": "Guru", "admin": "Super admin"}
 
 
 def setup_needed(missing: list[str]) -> None:
-    st.title("Lughaverse Academy")
+    ui.page_header("Lughaverse Academy", icon_name="book")
     st.warning("Aplikasi belum terhubung ke Supabase.")
     st.write("Isi nilai berikut di `.streamlit/secrets.toml` (komputer sendiri) "
              "atau di **Settings → Secrets** (Streamlit Cloud):")
@@ -56,7 +56,7 @@ def pages_for(role: str) -> list:
 
 def sidebar(profile: dict) -> None:
     with st.sidebar:
-        st.markdown(f"**{profile['full_name']}**  \n{ROLE_LABEL.get(profile['role'], profile['role'])}")
+        ui.user_card(profile, ROLE_LABEL.get(profile["role"], profile["role"]))
         if st.button("Keluar", icon=":material/logout:", width="stretch"):
             auth.sign_out()
             st.rerun()
@@ -64,6 +64,7 @@ def sidebar(profile: dict) -> None:
 
 def main() -> None:
     ui.setup()
+    st.logo(str(ui.IMG_DIR / "logo_wide.svg"), size="large", icon_image=str(ui.IMG_DIR / "logo.svg"))
 
     missing = db.missing_secrets()
     if missing:
@@ -74,7 +75,7 @@ def main() -> None:
     profile = auth.current_profile()
     auth.sync_cookie(session)               # simpan/hapus cookie login di browser
     if profile is None and st.session_state.get("profile_error"):
-        st.title("Lughaverse Academy")
+        ui.page_header("Lughaverse Academy", icon_name="book")
         st.error(st.session_state.profile_error)
         if st.button("Keluar dan coba lagi"):
             auth.sign_out()
@@ -89,4 +90,5 @@ def main() -> None:
     st.navigation(pages_for(profile["role"])).run()
 
 
-main()
+if __name__ == "__main__":   # Streamlit menjalankan file ini sebagai __main__
+    main()

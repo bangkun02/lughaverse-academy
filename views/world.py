@@ -10,14 +10,16 @@ from lughaverse.auth import current_profile
 from lughaverse.content import load_world, load_worlds, required_activity_ids
 from lughaverse.db import user_client
 
-TAB_MATERI, TAB_LATIHAN = "📚 Materi", "📝 Latihan"
+TAB_MATERI, TAB_LATIHAN = ":material/menu_book: Materi", ":material/edit_note: Latihan"
 
 MAHARAH_ORDER = [
-    ("istima", "🎧 Istimā'", "الِاسْتِمَاعُ"),
-    ("kalam", "🗣️ Kalām", "الْكَلَامُ"),
-    ("qiraah", "📖 Qirā'ah", "الْقِرَاءَةُ"),
-    ("kitabah", "✍️ Kitābah", "الْكِتَابَةُ"),
+    ("istima", "Istimā'", "الِاسْتِمَاعُ"),
+    ("kalam", "Kalām", "الْكَلَامُ"),
+    ("qiraah", "Qirā'ah", "الْقِرَاءَةُ"),
+    ("kitabah", "Kitābah", "الْكِتَابَةُ"),
 ]
+
+MATERI_ICON = {"mufradat": ":material/translate:", "hiwar": ":material/forum:", "tarakib": ":material/schema:"}
 
 
 @st.cache_data
@@ -45,7 +47,7 @@ def show_media(path: str | None) -> None:
         return
     url = _signed_media_url(path, st.session_state.get("profile", {}).get("id", ""))
     if url is None:
-        st.caption(f"🎬 Media `{path}` belum diunggah ke Supabase Storage (bucket `media-buku`).")
+        st.caption(f"Media `{path}` belum diunggah ke Supabase Storage (bucket `media-buku`).")
     elif path.endswith(".mp3"):
         st.audio(url)
     else:
@@ -72,11 +74,11 @@ def next_world_button(world_id: int, key: str) -> None:
     """Tombol "Buka World berikutnya" (dipakai setelah World lulus)."""
     nxt = next_world(world_id)
     if nxt is None:
-        st.success("🎓 Selamat! Kamu sudah menuntaskan semua World.")
-        if st.button("🗺️ Ke Peta World", key=key, type="primary", width="stretch"):
+        st.success("Selamat! Kamu sudah menuntaskan semua World.", icon=":material/school:")
+        if st.button("Ke Peta World", key=key, type="primary", icon=":material/map:", width="stretch"):
             nav.go("peta")
-    elif st.button(f"🚀 Buka World berikutnya: World {nxt['id']:02d} · {nxt['judul_id']}",
-                   key=key, type="primary", width="stretch"):
+    elif st.button(f"Buka World berikutnya: World {nxt['id']:02d} · {nxt['judul_id']}",
+                   key=key, type="primary", icon=":material/rocket_launch:", width="stretch"):
         nav.go("world", world_id=nxt["id"], world_tab=TAB_MATERI)
 
 
@@ -98,10 +100,10 @@ def next_action_button(world_id: int, activity_id: str, student_id: str, key: st
         return
     if kind == "latihan":
         act = next(a for a in acts if a["id"] == target)
-        label = f"Lanjut: {act['judul']} →"
+        label, icon = f"Lanjut: {act['judul']}", ":material/arrow_forward:"
     else:
-        label = "📝 Menu latihan"
-    if st.button(label, key=key, type="primary", width="stretch"):
+        label, icon = "Menu latihan", ":material/edit_note:"
+    if st.button(label, key=key, type="primary", icon=icon, width="stretch"):
         st.session_state.pop("latihan_state", None)
         if kind == "latihan":
             nav.go("latihan", activity_id=target, world_id=world_id)
@@ -136,7 +138,7 @@ def _render_materi(m: dict) -> None:
                 "<tr>" + "".join(f"<td>{_cell(c)}</td>" for c in row) + "</tr>"
                 for row in tabel["baris"]
             )
-            st.markdown(f"<table style='width:100%'><tr>{header}</tr>{body}</table>",
+            st.markdown(f"<table class='lv-table' style='width:100%'><tr>{header}</tr>{body}</table>",
                         unsafe_allow_html=True)
 
 
@@ -148,18 +150,20 @@ def render() -> None:
     world_meta = next((w for w in _worlds() if w["id"] == world_id), None)
     if world_meta is None:
         st.info("Pilih World dari Peta World.")
-        if st.button("Ke Peta World"):
+        if st.button("Ke Peta World", icon=":material/map:"):
             nav.go("peta")
         return
 
     statuses, best = world_status_map(profile["id"])
-    if st.button("← Peta World"):
+    if st.button("Peta World", icon=":material/arrow_back:"):
         nav.go("peta")
 
-    ui.arabic(world_meta["judul_ar"], size="2.4rem", center=True)
-    st.markdown(f"<h3 style='text-align:center;margin-top:0'>World {world_id:02d} · "
-                f"{world_meta['judul_id']}</h3>", unsafe_allow_html=True)
-    st.caption(f"🎯 Tujuan: {world_meta['kompetensi']}")
+    st.markdown(
+        f'<div class="lv-banner"><div class="lv-head-eyebrow" style="color:var(--lv-gold)">World {world_id:02d}</div>'
+        f'<div class="lv-banner-ar" lang="ar" dir="rtl">{html.escape(world_meta["judul_ar"])}</div>'
+        f'<div class="lv-banner-title">{html.escape(world_meta["judul_id"])}</div>'
+        f'<div class="lv-banner-sub">Tujuan: {html.escape(world_meta["kompetensi"])}</div></div>',
+        unsafe_allow_html=True)
 
     if statuses.get(world_id) == "terkunci":
         st.warning("World ini masih terkunci. Capai nilai World minimal "
@@ -175,21 +179,29 @@ def render() -> None:
     score = g.world_score(required, best)
     done_count = sum(1 for a in required if a in best)
     if statuses.get(world_id) == "selesai":
-        st.success(f"🏆 Nilai World {score:g} — World ini sudah lulus (minimal {g.WORLD_PASS_SCORE}).")
+        st.success(f"Nilai World {score:g} — World ini sudah lulus (minimal {g.WORLD_PASS_SCORE}).",
+                   icon=":material/emoji_events:")
         next_world_button(world_id, key="next_world_top")
     else:
-        st.info(f"📊 Nilai World saat ini **{score:g}** dari minimal **{g.WORLD_PASS_SCORE}** · "
-                f"{done_count}/{len(required)} latihan wajib sudah dikerjakan. "
-                "Nilai World = rata-rata skor terbaik semua latihan wajib (yang belum dikerjakan dihitung 0). "
-                "Ulangi latihan untuk menaikkan skor terbaikmu.")
+        with st.container(border=True):
+            st.markdown(
+                f'<div class="lv-row"><span class="lv-row-icon lv-tone-emerald">{ui.icon("chart")}</span>'
+                f'<div style="flex:1;min-width:0"><div class="lv-row-title">Nilai World {score:g} '
+                f'<span class="lv-muted">/ minimal {g.WORLD_PASS_SCORE}</span></div>'
+                f'<div class="lv-row-sub">{done_count}/{len(required)} latihan wajib sudah dikerjakan</div></div></div>',
+                unsafe_allow_html=True)
+            st.progress(min(score / 100, 1.0))
+            st.caption("Nilai World = rata-rata skor terbaik semua latihan wajib (yang belum dikerjakan "
+                       "dihitung 0). Ulangi latihan untuk menaikkan skor terbaikmu.")
 
     # Kembali dari halaman latihan langsung ke tab Latihan (lihat views/latihan.py).
+    wanted = st.session_state.get("world_tab", TAB_MATERI)
     tab_materi, tab_latihan = st.tabs([TAB_MATERI, TAB_LATIHAN],
-                                      default=st.session_state.get("world_tab", TAB_MATERI))
+                                      default=wanted if wanted in (TAB_MATERI, TAB_LATIHAN) else TAB_MATERI)
 
     with tab_materi:
         for m in world.get("materi", []):
-            with st.expander(m["judul"]):
+            with st.expander(m["judul"], icon=MATERI_ICON.get(m["jenis"])):
                 _render_materi(m)
 
     with tab_latihan:
@@ -198,20 +210,27 @@ def render() -> None:
             group = [a for a in acts if a["maharah"] == key]
             if not group:
                 continue
-            st.markdown(f"#### {label} · {ui.arabic_inline(label_ar, '1.2rem')}", unsafe_allow_html=True)
+            ui.section(label, ui.MAHARAH_ICON[key][0], label_ar)
+            icon_name, tone = ui.MAHARAH_ICON[key]
             for a in group:
                 score = best.get(a["id"])
                 with st.container(border=True):
-                    left, mid, right = st.columns([4, 2, 1.4])
-                    extra = " · ⭐ latihan tambahan (tidak wajib)" if a.get("opsional") else ""
-                    left.markdown(f"**{a['judul']}**  \n<span class='lv-muted'>{len(a['soal'])} soal{extra}</span>",
-                                  unsafe_allow_html=True)
+                    left, mid, right = st.columns([4, 2, 1.4], vertical_alignment="center")
+                    extra = " · " + ui.badge("Latihan tambahan · tidak wajib", "optional") if a.get("opsional") else ""
+                    left.markdown(
+                        f'<div class="lv-row"><span class="lv-row-icon {tone}">{ui.icon(icon_name)}</span>'
+                        f'<div style="min-width:0"><div class="lv-row-title">{html.escape(a["judul"])}</div>'
+                        f'<div class="lv-row-sub">{len(a["soal"])} soal{extra}</div></div></div>',
+                        unsafe_allow_html=True)
                     if score is None:
-                        mid.markdown("Belum dikerjakan")
+                        mid.markdown(ui.badge("Belum dikerjakan", "info"),
+                                     unsafe_allow_html=True)
                     else:
-                        icon = "✅" if score >= g.UNLOCK_MIN_SCORE else "🔁"
-                        mid.markdown(f"{icon} Skor terbaik **{score:g}**")
+                        passed = score >= g.UNLOCK_MIN_SCORE
+                        mid.markdown(ui.badge(f"Skor terbaik {score:g}", "success" if passed else "active"),
+                                     unsafe_allow_html=True)
                     if right.button("Kerjakan" if score is None else "Ulangi",
                                     key=f"go_{a['id']}", type="primary" if score is None else "secondary",
+                                    icon=":material/play_arrow:" if score is None else ":material/replay:",
                                     width="stretch"):
                         nav.go("latihan", activity_id=a["id"], world_id=world_id)

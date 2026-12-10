@@ -1,0 +1,26 @@
+# Tema Lughaverse Academy (UI Design Kit V2): emerald – ivory – gold.
+# Warna dan huruf di sini dipakai semua komponen bawaan Streamlit; gaya tambahan ada di lughaverse/ui.py.
+
+[theme]
+base = "light"
+primaryColor = "#0F4D3A"            # emerald: tombol utama, progres, tab aktif
+backgroundColor = "#F9F5EA"         # ivory
+secondaryBackgroundColor = "#F2EAD8"
+textColor = "#2E2E2E"               # charcoal
+linkColor = "#1B6848"
+borderColor = "#E4D5B3"
+showWidgetBorder = true
+baseRadius = "12px"
+buttonRadius = "12px"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Cinzel:https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap"
+greenColor = "#1B6848"
+yellowColor = "#B8892E"
+blueColor = "#2C6E7F"
+
+[theme.sidebar]
+backgroundColor = "#0F4D3A"
+secondaryBackgroundColor = "#1B6848"
+textColor = "#F9F5EA"
+primaryColor = "#D4AF37"
+borderColor = "#2E6B55"

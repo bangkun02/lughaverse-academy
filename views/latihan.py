@@ -149,16 +149,21 @@ def _show_result(activity: dict, state: dict) -> None:
     result, rewards = state["result"], state["rewards"]
     if rewards.get("level_up"):
         st.balloons()
-        st.success(f"🎉 Selamat! Kamu naik ke **level {rewards['level_up']}**!")
-    st.metric("Skor", f"{result.score:g}", help=f"{result.correct} dari {result.total} soal benar penuh")
+        st.success(f"Selamat! Kamu naik ke **level {rewards['level_up']}**!", icon=":material/celebration:")
+    passed = result.score >= g.WORLD_PASS_SCORE
+    ui.stat_grid([
+        ui.stat_card("Skor", f"{result.score:g}", f"{result.correct} dari {result.total} soal benar penuh",
+                     "target", "emerald" if passed else "gold", progress=result.score / 100),
+        ui.stat_card("Hadiah", f"+{rewards['xp']} XP", f"+{rewards['dinar']} Dinar", "coins", "gold"),
+    ])
     if rewards["xp"]:
-        st.success(f"+{rewards['xp']} XP · +{rewards['dinar']} Dinar")
+        st.success(f"+{rewards['xp']} XP · +{rewards['dinar']} Dinar", icon=":material/stars:")
     elif not rewards["first_time"]:
         st.info("Tidak ada XP tambahan karena skor belum melampaui rekor sebelumnya.")
     if activity.get("opsional"):
-        st.caption("⭐ Latihan tambahan: tidak memengaruhi nilai World.")
+        st.caption("Latihan tambahan: tidak memengaruhi nilai World.")
     elif result.score >= g.WORLD_PASS_SCORE:
-        st.caption(f"✅ Skor ≥ {g.WORLD_PASS_SCORE}. Skor terbaik latihan ini ikut dihitung dalam nilai World.")
+        st.caption(f"Skor ≥ {g.WORLD_PASS_SCORE}. Skor terbaik latihan ini ikut dihitung dalam nilai World.")
     else:
         st.caption(f"World berikutnya terbuka jika rata-rata skor semua latihan wajib di World ini ≥ "
                    f"{g.WORLD_PASS_SCORE}. Ulangi latihan ini untuk menaikkan skor terbaikmu.")
@@ -168,13 +173,15 @@ def _show_result(activity: dict, state: dict) -> None:
             if q["id"] not in result.per_question:
                 continue
             ok = result.per_question[q["id"]] == 1.0
-            st.markdown(f"{'✅' if ok else '❌'} **Soal {n}**")
+            st.markdown(ui.badge(f"Soal {n} · benar", "success") if ok else
+                        '<span class="lv-badge" style="color:#B42318;background:#FDECEA;border-color:#F4B4AE">'
+                        f'{ui.icon("target", 14)}Soal {n} · belum tepat</span>', unsafe_allow_html=True)
             if not ok:
                 st.markdown("Jawaban yang benar:")
                 ui.arabic(_correct_text(q), size="1.35rem")
 
     left, right = st.columns(2)
-    if left.button("🔁 Ulangi latihan", width="stretch"):
+    if left.button("Ulangi latihan", icon=":material/replay:", width="stretch"):
         for q in activity["soal"]:
             for prefix in ("ans_", "shuffle_", "order_"):
                 st.session_state.pop(_qkey(prefix, activity["id"], q), None)
@@ -192,15 +199,16 @@ def render() -> None:
     activity = _find_activity(world_id, activity_id) if world_id and activity_id else None
     if activity is None:
         st.info("Pilih latihan dari halaman World.")
-        if st.button("Ke Peta World"):
+        if st.button("Ke Peta World", icon=":material/map:"):
             nav.go("peta")
         return
 
-    if st.button("← Menu latihan"):
+    if st.button("Menu latihan", icon=":material/arrow_back:"):
         st.session_state.pop("latihan_state", None)
         nav.go("world", world_tab=TAB_LATIHAN)
 
-    st.title(activity["judul"])
+    ui.page_header(activity["judul"], icon_name=ui.MAHARAH_ICON[activity["maharah"]][0],
+                   eyebrow=f"World {world_id:02d} · {activity['maharah'].capitalize()}")
     if activity.get("perintah"):
         ui.arabic(activity["perintah"], size="1.5rem")
     if activity.get("perintah_id"):

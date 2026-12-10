@@ -14,15 +14,23 @@ def _show_error(message: str) -> None:
 
 
 def render() -> None:
-    _, mid, _ = st.columns([1, 2, 1])
+    art, mid = st.columns([1, 1.15], gap="large")
+    with art:
+        st.markdown(
+            '<div class="lv-login-art">'
+            f'<img src="{ui.image_uri("logo.svg")}" alt="" width="64" height="64" class="lv-login-logo">'
+            '<div class="lv-login-brand">Lughaverse<br><span>Academy</span></div>'
+            '<div class="lv-hero-ar" lang="ar" dir="rtl" style="text-align:center">اَللُّغَةُ الْعَرَبِيَّةُ</div>'
+            f'<div class="lv-login-gate" role="img" aria-label="Ilustrasi gerbang akademi" '
+            f'style="background-image:url({ui.image_uri("gerbang.webp")})"></div>'
+            '<p>Belajar bahasa Arab kelas X MA dengan cara yang seru dan menantang.</p></div>',
+            unsafe_allow_html=True)
     with mid:
         problem = db.schema_problem()
         if problem:
             st.error(problem)
-        ui.arabic("اَللُّغَةُ الْعَرَبِيَّةُ", size="2rem", center=True)
-        st.markdown("<h2 style='text-align:center;margin-top:0'>Lughaverse Academy</h2>",
-                    unsafe_allow_html=True)
-        st.caption("Belajar bahasa Arab kelas X MA dengan cara yang seru dan menantang.")
+        ui.page_header("Selamat datang", "Masuk atau buat akun untuk mulai belajar.",
+                       icon_name="book", eyebrow="Ahlan wa sahlan")
 
         masuk, daftar_siswa, daftar_guru = st.tabs(["Masuk", "Daftar sebagai siswa", "Daftar sebagai guru"])
 

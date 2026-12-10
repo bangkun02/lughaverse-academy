@@ -11,7 +11,7 @@ from lughaverse.auth import current_profile
 from lughaverse.content import all_activities, load_worlds
 from lughaverse.db import user_client
 
-STATUS_KALAM = {"diproses": "⏳ Menunggu penilaian", "dinilai": "✅ Dinilai", "gagal": "⚠️ Gagal dinilai"}
+STATUS_KALAM = {"diproses": "Menunggu penilaian", "dinilai": "Dinilai", "gagal": "Gagal dinilai"}
 
 
 @st.cache_data
@@ -58,15 +58,15 @@ def _student_detail(student: dict, attempts: list[dict], class_id: int) -> None:
     last = student.get("last_active_date")
     c4.metric("Streak", f"{g.displayed_streak(student['current_streak'], datetime.fromisoformat(last).date() if last else None, g.today_wib())} hari")
 
-    st.markdown("##### Skor terbaik per latihan")
+    ui.section("Skor terbaik per latihan", "chart")
     st.dataframe(pd.DataFrame([{
         "World": a["world_id"], "Maharah": reports.MAHARAH_LABEL[a["maharah"]], "Latihan": a["judul"],
         "Skor terbaik": best.get(a["id"]),
-        "Status": ("✅ Lulus" if best.get(a["id"], -1) >= g.UNLOCK_MIN_SCORE
-                   else "🔁 Belum lulus" if a["id"] in best else "— Belum"),
+        "Status": ("Lulus" if best.get(a["id"], -1) >= g.UNLOCK_MIN_SCORE
+                   else "Belum lulus" if a["id"] in best else "Belum dikerjakan"),
     } for a in acts]), hide_index=True, width="stretch")
 
-    st.markdown("##### Rekaman kalām")
+    ui.section("Rekaman kalām", "mic")
     subs = (user_client().table("kalam_submissions")
             .select("id, activity_id, audio_path, transcript, rubric_scores, total_score, feedback, "
                     "status, created_at")
@@ -90,7 +90,7 @@ def _student_detail(student: dict, attempts: list[dict], class_id: int) -> None:
                 st.info(r["feedback"])
                 ui.arabic(r.get("transcript") or "", size="1.25rem")
 
-    st.markdown("##### Jurnal terakhir")
+    ui.section("Jurnal terakhir", "journal")
     log = (user_client().table("activity_log").select("title, xp_delta, created_at")
            .eq("student_id", sid).order("created_at", desc=True).limit(20).execute().data)
     for item in log:
@@ -110,7 +110,7 @@ def _student_detail(student: dict, attempts: list[dict], class_id: int) -> None:
 
 def dashboard() -> None:
     profile = current_profile()
-    st.title("📊 Dashboard Guru")
+    ui.page_header("Dashboard Guru", "Pantau kemajuan siswa per kelas.", icon_name="chart", eyebrow="Guru")
 
     classes = (user_client().table("classes").select("id, name, join_code")
                .eq("teacher_id", profile["id"]).order("created_at").execute().data)
@@ -136,7 +136,7 @@ def dashboard() -> None:
     c3.metric("Rata-rata skor", "-" if summary["rata_rata"] is None else summary["rata_rata"])
     c4.metric("Rata-rata latihan selesai", f"{summary['latihan_selesai']} / {len(acts)}")
 
-    tab_siswa, tab_latihan, tab_detail = st.tabs(["👥 Siswa", "📝 Per latihan", "🔍 Detail siswa"])
+    tab_siswa, tab_latihan, tab_detail = st.tabs([":material/group: Siswa", ":material/edit_note: Per latihan", ":material/person_search: Detail siswa"])
 
     with tab_siswa:
         df = pd.DataFrame(rows).drop(columns=["id"])
@@ -152,7 +152,7 @@ def dashboard() -> None:
                    f"World berikutnya terbuka jika nilai World ≥ {g.WORLD_PASS_SCORE}. "
                    f"Latihan selesai = latihan dengan skor terbaik ≥ {g.WORLD_PASS_SCORE}. "
                    "XP dan level hanya untuk motivasi, bukan nilai akademik.")
-        st.download_button("⬇️ Unduh rekap (CSV)", df.to_csv(index=False).encode("utf-8-sig"),
+        st.download_button("Unduh rekap (CSV)", icon=":material/download:", data= df.to_csv(index=False).encode("utf-8-sig"),
                            file_name=f"rekap_{names[class_id].split(' (')[0]}.csv", mime="text/csv")
 
     with tab_latihan:
@@ -167,7 +167,7 @@ def dashboard() -> None:
 
 def menunggu() -> None:
     profile = current_profile()
-    st.title("⏳ Menunggu persetujuan")
+    ui.page_header("Menunggu persetujuan", icon_name="hourglass", eyebrow="Akun guru")
     rows = (user_client().table("teacher_requests").select("status, review_note, created_at")
             .eq("user_id", profile["id"]).order("created_at", desc=True).limit(1).execute().data)
     req = rows[0] if rows else None
@@ -180,14 +180,14 @@ def menunggu() -> None:
     else:
         st.info(f"Assalamu'alaikum, {profile['full_name']}. Pengajuan akun guru Anda sedang "
                 "ditinjau oleh admin. Anda akan menerima email setelah pengajuan disetujui.")
-        if st.button("Cek ulang status"):
+        if st.button("Cek ulang status", icon=":material/refresh:"):
             current_profile(refresh=True)
             st.rerun()
 
 
 def kelas() -> None:
     profile = current_profile()
-    st.title("🏫 Kelas Saya")
+    ui.page_header("Kelas Saya", "Buat kelas dan bagikan kodenya ke siswa.", icon_name="school", eyebrow="Guru")
 
     with st.form("buat_kelas", clear_on_submit=True):
         name = st.text_input("Nama kelas baru", placeholder="mis. X IPA 1")

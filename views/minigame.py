@@ -24,12 +24,12 @@ from views.world import world_status_map
 STATE = "minigame_state"   # Tantangan Harian (nama lama dipertahankan)
 
 GAMES = {
-    "harian": ("🎯 Tantangan Harian", "10 soal kosakata yang berganti setiap hari."),
-    "connect": ("🔗 Arabic Connect", "Klik kata Arab, lalu klik artinya yang cocok."),
-    "memori": ("🃏 Kartu Memori", "Balik dua kartu untuk menemukan pasangan kata Arab dan artinya."),
-    "susun": ("🧩 Susun Kalimat", "Klik kata-kata sesuai urutan kalimat yang benar."),
-    "ketik": ("⌨️ Ketik Arab", "Terjemahkan kata bahasa Indonesia ke bahasa Arab dengan mengetik."),
-    "dengar": ("🎧 Mendengar", "Dengarkan ungkapan bahasa Arab, lalu pilih artinya."),
+    "harian": (":material/today: Tantangan Harian", "10 soal kosakata yang berganti setiap hari."),
+    "connect": (":material/link: Arabic Connect", "Klik kata Arab, lalu klik artinya yang cocok."),
+    "memori": (":material/style: Kartu Memori", "Balik dua kartu untuk menemukan pasangan kata Arab dan artinya."),
+    "susun": (":material/extension: Susun Kalimat", "Klik kata-kata sesuai urutan kalimat yang benar."),
+    "ketik": (":material/keyboard: Ketik Arab", "Terjemahkan kata bahasa Indonesia ke bahasa Arab dengan mengetik."),
+    "dengar": (":material/headphones: Mendengar", "Dengarkan ungkapan bahasa Arab, lalu pilih artinya."),
 }
 
 
@@ -99,7 +99,7 @@ def _daily_play(profile: dict, state: dict) -> None:
     questions, i = state["questions"], state["index"]
     q = questions[i]
     st.progress(i / len(questions), text=f"Soal {i + 1} dari {len(questions)} · "
-                                         f"✅ {sum(state['results'])} benar")
+                                         f"{sum(state['results'])} benar")
     with st.container(border=True):
         if q["jenis"] == "ar_id":
             st.caption("Apa arti kata ini?")
@@ -114,17 +114,17 @@ def _daily_play(profile: dict, state: dict) -> None:
         for n, option in enumerate(q["pilihan"]):
             label = option
             if answered is not None:
-                label = f"✅ {option}" if n == q["jawaban"] else f"❌ {option}" if n == answered else option
+                label = f":material/check_circle: {option}" if n == q["jawaban"] else f":material/cancel: {option}" if n == answered else option
             if cols[n % 2].button(label, key=f"opt_{i}_{n}", width="stretch", disabled=answered is not None):
                 state["answered"] = n
                 state["results"].append(n == q["jawaban"])
                 st.rerun()
 
     if answered is not None:
-        (st.success("Benar! 🎉") if answered == q["jawaban"]
-         else st.error("Belum tepat. Jawaban yang benar ditandai ✅."))
+        (st.success("Benar!", icon=":material/celebration:") if answered == q["jawaban"]
+         else st.error("Belum tepat. Jawaban yang benar ditandai tanda centang.", icon=":material/close:"))
         last = i == len(questions) - 1
-        if st.button("Lihat hasil" if last else "Lanjut →", type="primary", key=f"next_{i}"):
+        if st.button("Lihat hasil" if last else "Lanjut", type="primary", key=f"next_{i}"):
             if last:
                 _daily_finish(profile, state)
             else:
@@ -136,7 +136,7 @@ def _game_daily(profile: dict, words: list[dict]) -> None:
     today = g.today_wib()
     todays = minigame.words_of_the_day(words, today)
     if todays:
-        st.markdown("#### 🌟 Kosakata hari ini")
+        ui.section("Kosakata hari ini", "sparkle")
         cols = st.columns(len(todays))
         for col, w in zip(cols, todays):
             with col, st.container(border=True):
@@ -150,7 +150,7 @@ def _game_daily(profile: dict, words: list[dict]) -> None:
 
     state = st.session_state.get(STATE)
     if state is None or state["day"] != today.isoformat():
-        st.markdown("#### 🎯 Tantangan hari ini")
+        ui.section("Tantangan hari ini", "target")
         st.write(f"{len(questions)} soal dari kosakata World yang sudah terbuka. Soal berganti setiap hari.")
         if st.button("Mulai", type="primary"):
             st.session_state[STATE] = {"day": today.isoformat(), "questions": questions, "index": 0,
@@ -186,7 +186,7 @@ def _game_connect(profile: dict, words: list[dict]) -> None:
         return
 
     st.progress(len(matched) / len(pairs), text=f"{len(matched)} dari {len(pairs)} pasangan · "
-                                                f"❌ {state['mistakes']} salah")
+                                                f"{state['mistakes']} salah")
     flash = state.pop("flash", None)
     if flash:
         st.error(flash)
@@ -196,13 +196,13 @@ def _game_connect(profile: dict, words: list[dict]) -> None:
         left.caption("Kata Arab")
         right.caption("Arti")
         for i, p in enumerate(pairs):
-            label = f"✅ {p['ar']}" if i in matched else p["ar"]
+            label = f":material/check_circle: {p['ar']}" if i in matched else p["ar"]
             if left.button(label, key=f"cl_{rid}_{i}", width="stretch", disabled=i in matched,
                            type="primary" if state["selected"] == i else "secondary"):
                 state["selected"] = i
                 st.rerun()
         for j in state["right"]:
-            label = f"✅ {pairs[j]['id']}" if j in matched else pairs[j]["id"]
+            label = f":material/check_circle: {pairs[j]['id']}" if j in matched else pairs[j]["id"]
             if right.button(label, key=f"cr_{rid}_{j}", width="stretch", disabled=j in matched):
                 if state["selected"] is None:
                     state["flash"] = "Pilih dulu kata Arab di kolom kiri."
@@ -249,7 +249,7 @@ def _game_memory(profile: dict, words: list[dict]) -> None:
             if i % 4 == 0:
                 cols = st.columns(4)
             face_up = i in state["matched"] or i in state["open"]
-            label = ("✅ " if i in state["matched"] else "") + c["text"] if face_up else "❓"
+            label = (":material/check_circle: " if i in state["matched"] else "") + c["text"] if face_up else "؟"
             if cols[i % 4].button(label, key=f"card_{rid}_{i}", width="stretch",
                                   disabled=i in state["matched"]):
                 if len(state["open"]) == 2:
@@ -307,10 +307,10 @@ def _game_sentences(profile: dict, sentences: list[dict]) -> None:
 
     if state["checked"] is None:
         c1, c2, c3 = st.columns(3)
-        if c1.button("↩️ Hapus terakhir", key=f"undo_{rid}", disabled=not state["chosen"]):
+        if c1.button("Hapus terakhir", icon=":material/undo:", key=f"undo_{rid}", disabled=not state["chosen"]):
             state["chosen"].pop()
             st.rerun()
-        if c2.button("🔄 Ulangi", key=f"reset_{rid}", disabled=not state["chosen"]):
+        if c2.button("Ulangi", icon=":material/restart_alt:", key=f"reset_{rid}", disabled=not state["chosen"]):
             state["chosen"] = []
             st.rerun()
         if c3.button("Periksa", key=f"check_{rid}", type="primary",
@@ -320,12 +320,12 @@ def _game_sentences(profile: dict, sentences: list[dict]) -> None:
             st.rerun()
     else:
         if state["checked"]:
-            st.success("Benar! 🎉")
+            st.success("Benar!", icon=":material/celebration:")
         else:
             st.error("Belum tepat. Kalimat yang benar:")
             ui.arabic(item["ar"], size="1.6rem")
         last = state["idx"] == len(items) - 1
-        if st.button("Lihat hasil" if last else "Lanjut →", key=f"next_susun_{rid}", type="primary"):
+        if st.button("Lihat hasil" if last else "Lanjut", key=f"next_susun_{rid}", type="primary"):
             if last:
                 state["awarded"] = _award(profile, "susun", f"susun-{rid}", sum(state["results"]), len(items))
             else:
@@ -366,7 +366,7 @@ def _game_typing(profile: dict, words: list[dict]) -> None:
 
     if state["checked"] is None:
         c1, c2 = st.columns(2)
-        if c1.button("💡 Petunjuk", key=f"hint_{rid}_{state['idx']}", disabled=state["hint"]):
+        if c1.button("Petunjuk", icon=":material/lightbulb:", key=f"hint_{rid}_{state['idx']}", disabled=state["hint"]):
             state["hint"] = True
             st.rerun()
         if c2.button("Periksa", key=f"check_ketik_{rid}", type="primary"):
@@ -378,12 +378,12 @@ def _game_typing(profile: dict, words: list[dict]) -> None:
                 st.rerun()
     else:
         if state["checked"]:
-            st.success("Benar! 🎉")
+            st.success("Benar!", icon=":material/celebration:")
         else:
             st.error("Belum tepat. Jawaban yang benar:")
         ui.arabic(" / ".join(item["diterima"]), size="1.7rem")
         last = state["idx"] == len(items) - 1
-        if st.button("Lihat hasil" if last else "Lanjut →", key=f"next_ketik_{rid}", type="primary"):
+        if st.button("Lihat hasil" if last else "Lanjut", key=f"next_ketik_{rid}", type="primary"):
             if last:
                 state["awarded"] = _award(profile, "ketik", f"ketik-{rid}", sum(state["results"]), len(items))
             else:
@@ -397,8 +397,13 @@ def _speak_button(text: str, uid: str) -> None:
     """Tombol putar suara memakai suara bahasa Arab bawaan browser/HP (gratis, tanpa server)."""
     st.html(f"""
 <div style="text-align:center;margin:.4rem 0 .8rem">
-  <button id="lvs-{uid}" style="font-size:1.25rem;padding:.6rem 1.4rem;border-radius:12px;
-          border:1px solid rgba(128,128,128,.4);cursor:pointer">🔊 Putar suara</button>
+  <button id="lvs-{uid}" style="font:600 1.1rem Inter,system-ui,sans-serif;padding:.7rem 1.5rem;min-height:48px;
+          border-radius:14px;border:1px solid #D4AF37;background:#0F4D3A;color:#fff;cursor:pointer;
+          display:inline-flex;align-items:center;gap:.5rem">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+         stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/>
+      <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+    Putar suara</button>
   <div id="lvs-msg-{uid}" style="font-size:.85rem;opacity:.75;margin-top:.4rem"></div>
 </div>
 <script>
@@ -446,13 +451,13 @@ def _game_listening(profile: dict, words: list[dict]) -> None:
         return
 
     q, rid, i = items[state["idx"]], state["rid"], state["idx"]
-    st.progress(i / len(items), text=f"Ungkapan {i + 1} dari {len(items)} · ✅ {sum(state['results'])} benar")
+    st.progress(i / len(items), text=f"Ungkapan {i + 1} dari {len(items)} · {sum(state['results'])} benar")
     with st.container(border=True):
         st.caption("Dengarkan, lalu pilih artinya.")
         _speak_button(q["soal"], f"{rid}{i}")
         if state["show_text"] or state["answered"] is not None:
             ui.arabic(q["soal"], size="2rem", center=True)
-        elif st.button("👁️ Tampilkan tulisan", key=f"show_{rid}_{i}"):
+        elif st.button("Tampilkan tulisan", icon=":material/visibility:", key=f"show_{rid}_{i}"):
             state["show_text"] = True
             st.rerun()
 
@@ -462,7 +467,7 @@ def _game_listening(profile: dict, words: list[dict]) -> None:
         for n, option in enumerate(q["pilihan"]):
             label = option
             if answered is not None:
-                label = f"✅ {option}" if n == q["jawaban"] else f"❌ {option}" if n == answered else option
+                label = f":material/check_circle: {option}" if n == q["jawaban"] else f":material/cancel: {option}" if n == answered else option
             if cols[n % 2].button(label, key=f"lopt_{rid}_{i}_{n}", width="stretch",
                                   disabled=answered is not None):
                 state["answered"] = n
@@ -470,10 +475,10 @@ def _game_listening(profile: dict, words: list[dict]) -> None:
                 st.rerun()
 
     if answered is not None:
-        (st.success("Benar! 🎉") if answered == q["jawaban"]
-         else st.error("Belum tepat. Jawaban yang benar ditandai ✅."))
+        (st.success("Benar!", icon=":material/celebration:") if answered == q["jawaban"]
+         else st.error("Belum tepat. Jawaban yang benar ditandai tanda centang.", icon=":material/close:"))
         last = i == len(items) - 1
-        if st.button("Lihat hasil" if last else "Lanjut →", key=f"next_dengar_{rid}", type="primary"):
+        if st.button("Lihat hasil" if last else "Lanjut", key=f"next_dengar_{rid}", type="primary"):
             if last:
                 state["awarded"] = _award(profile, "dengar", f"dengar-{rid}", sum(state["results"]), len(items))
             else:
@@ -485,10 +490,10 @@ def _game_listening(profile: dict, words: list[dict]) -> None:
 
 def render() -> None:
     profile = current_profile()
-    st.title("🎮 Mini-game")
     xp_today = _xp_today(profile["id"])
-    st.caption(f"Opsional. 5 XP per jawaban benar, maksimal {g.MINIGAME_DAILY_XP_CAP} XP per hari untuk "
-               f"semua mini-game (hari ini: {xp_today} XP). Bermain juga menjaga streak-mu!")
+    ui.page_header("Mini-game", "Opsional. 5 XP per jawaban benar, maksimal "
+                   f"{g.MINIGAME_DAILY_XP_CAP} XP per hari untuk semua mini-game (hari ini: {xp_today} XP). "
+                   "Bermain juga menjaga streak-mu!", icon_name="gamepad", eyebrow="Pengayaan")
 
     statuses, _ = world_status_map(profile["id"])
     open_ids = tuple(wid for wid, s in statuses.items() if s != "terkunci")

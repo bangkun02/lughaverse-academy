@@ -11,7 +11,7 @@ from lughaverse.db import service_client, user_client
 from views.world import next_action_button
 
 BUCKET = "rekaman-kalam"
-STATUS_LABEL = {"diproses": "⏳ Menunggu penilaian", "dinilai": "✅ Sudah dinilai", "gagal": "⚠️ Gagal dinilai"}
+STATUS_LABEL = {"diproses": "Menunggu penilaian", "dinilai": "Sudah dinilai", "gagal": "Gagal dinilai"}
 
 
 def _previous_best(student_id: str, activity_id: str) -> float | None:
@@ -114,7 +114,7 @@ def _show_history(question: dict, activity: dict, world_id: int, profile: dict) 
         return
 
     aspects = {a["id"]: a["nama"] for a in kalam_ai.load_rubric()["aspek"]}
-    st.markdown("#### Riwayat rekaman")
+    ui.section("Riwayat rekaman", "mic")
     for i, r in enumerate(rows):
         when = datetime.fromisoformat(r["created_at"].replace("Z", "+00:00")).astimezone(g.WIB)
         title = f"{when.strftime('%d-%m-%Y %H:%M')} · {STATUS_LABEL[r['status']]}"
@@ -135,8 +135,10 @@ def _show_history(question: dict, activity: dict, world_id: int, profile: dict) 
                 st.info(r["feedback"])
                 for k in rs.get("koreksi", []):
                     with st.container(border=True):
-                        ui.arabic(f"✗ {k['salah']}", size="1.3rem")
-                        ui.arabic(f"✓ {k['benar']}", size="1.3rem")
+                        st.markdown(ui.badge("Ucapanmu", "locked"), unsafe_allow_html=True)
+                        ui.arabic(k["salah"], size="1.3rem")
+                        st.markdown(ui.badge("Seharusnya", "success"), unsafe_allow_html=True)
+                        ui.arabic(k["benar"], size="1.3rem")
                         st.caption(k["penjelasan"])
                 with st.expander("Transkrip (hasil suara → teks)"):
                     st.caption("Transkrip dibuat otomatis tanpa harakat. Harakat tidak ikut dinilai.")
@@ -162,7 +164,7 @@ def render(activity: dict, world_id: int) -> None:
         getattr(st, flash[0])(flash[1])
 
     if not kalam_ai.groq_ready():
-        st.info("ℹ️ Penilaian AI belum aktif. Kamu tetap bisa merekam; rekaman akan dinilai "
+        st.info("Penilaian AI belum aktif. Kamu tetap bisa merekam; rekaman akan dinilai "
                 "setelah admin mengaktifkannya.")
 
     for q in activity["soal"]:
