@@ -3,8 +3,8 @@
 from streamlit.testing.v1 import AppTest
 
 
-def _app(role: str = "admin"):
-    def script(role):
+def _app(role: str = "admin", second_admin: bool = False):
+    def script(role, second_admin):
         from types import SimpleNamespace
 
         import streamlit as st
@@ -18,6 +18,8 @@ def _app(role: str = "admin"):
             {"id": "g3", "full_name": "Bu Aminah", "role": "guru_menunggu", "xp": 0, "current_streak": 0,
              "last_active_date": None, "created_at": "2026-11-25T00:00:00+00:00"},
         ]
+        if second_admin:
+            profiles[1] = dict(profiles[1], role="admin")
         data = {"profiles": profiles, "classes": [
             {"name": "X-1", "join_code": "ABC123", "created_at": "2026-11-02T00:00:00+00:00",
              "teacher_id": "g3", "class_members": [{"count": 3}]}]}
@@ -67,14 +69,14 @@ def _app(role: str = "admin"):
         admin.service_client = lambda: client
         admin.kelola_akun()
 
-    return AppTest.from_function(script, args=(role,), default_timeout=30)
+    return AppTest.from_function(script, args=(role, second_admin), default_timeout=30)
 
 
 def test_lists_accounts_with_emails_and_counts():
     at = _app().run()
     assert not at.exception
     metrics = {m.label: m.value for m in at.metric}
-    assert metrics["Total akun"] == "3" and metrics["Siswa"] == "1" and metrics["Admin"] == "1"
+    assert metrics["Total akun"] == "3" and metrics["Siswa"] == "1" and metrics["Super admin"] == "1"
     table = at.dataframe[0].value
     assert "budi@contoh.id" in list(table["Email"])
     assert "Guru (menunggu)" in list(table["Peran"])
@@ -124,3 +126,26 @@ def test_non_admin_is_blocked():
     at = _app(role="guru").run()
     assert any("hanya untuk admin" in e.value for e in at.error)
     assert not at.dataframe
+
+
+def test_super_admin_tab_promotes_account_after_confirmation():
+    at = _app().run()
+    assert any("Pak Admin" in m.value and "(Anda)" in m.value for m in at.markdown)
+    add = next(b for b in at.button if "Jadikan super admin" in b.label)
+    assert add.disabled                                        # belum memilih akun dan belum yakin
+    at.selectbox(key="new_admin").set_value("s2")
+    at.checkbox(key="new_admin_sure").check()
+    at.run()
+    next(b for b in at.button if "Jadikan super admin" in b.label).click().run()
+    assert not at.exception
+    assert ("update", "profiles", {"role": "admin"}) in at.session_state["log"]
+    assert any("sekarang super admin" in s.value for s in at.success)
+
+
+def test_super_admin_can_demote_another_admin_but_not_self():
+    at = _app(second_admin=True).run()
+    assert not at.exception
+    assert [b.key for b in at.button if b.key and b.key.startswith("demote_")] == ["demote_s2"]
+    at.selectbox(key="demote_role_s2").set_value("siswa")
+    at.button(key="demote_s2").click().run()
+    assert ("update", "profiles", {"role": "siswa"}) in at.session_state["log"]

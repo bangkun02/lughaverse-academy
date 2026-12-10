@@ -10,7 +10,7 @@ from lughaverse.auth import MIN_PASSWORD, current_profile
 from lughaverse.db import service_client, user_client
 from lughaverse.notify import notify_teacher_result
 
-ROLE_LABEL = {"siswa": "Siswa", "guru_menunggu": "Guru (menunggu)", "guru": "Guru", "admin": "Admin"}
+ROLE_LABEL = {"siswa": "Siswa", "guru_menunggu": "Guru (menunggu)", "guru": "Guru", "admin": "Super admin"}
 ASSIGNABLE_ROLES = ["siswa", "guru", "admin"]
 
 _REQUEST_COLUMNS = ("id, email, school_name, note, status, review_note, created_at, reviewed_at, "
@@ -168,6 +168,53 @@ def _account_actions(me: dict, user: dict) -> None:
             st.rerun()
 
 
+def _super_admin_tab(me: dict, profiles: list[dict]) -> None:
+    """Daftar super admin, menambah super admin baru, dan mencabut status super admin lain."""
+    admins = [p for p in profiles if p["role"] == "admin"]
+    others = [p for p in profiles if p["role"] != "admin"]
+
+    st.markdown("##### Super admin saat ini")
+    st.caption("Semua super admin punya hak yang sama: menyetujui guru, mengubah peran, mengatur ulang "
+               "kata sandi, dan menghapus akun. Status super admin milik akun Anda sendiri tidak bisa "
+               "dicabut di sini, jadi selalu ada minimal satu super admin.")
+    for a in admins:
+        with st.container(border=True):
+            left, right = st.columns([3, 2])
+            you = " (Anda)" if a["id"] == me["id"] else ""
+            left.markdown(f"👑 **{a['full_name']}**{you}<br>"
+                          f"<span class='lv-muted'>{a['email'] or '-'}</span>",
+                          unsafe_allow_html=True)
+            if a["id"] == me["id"]:
+                continue
+            with right.popover("Cabut status super admin", width="stretch"):
+                new_role = st.selectbox("Jadikan", ["guru", "siswa"], format_func=ROLE_LABEL.get,
+                                        key=f"demote_role_{a['id']}")
+                if st.button(f"Cabut dari {a['full_name']}", key=f"demote_{a['id']}", type="primary"):
+                    _set_role(me, a, new_role)
+                    st.rerun()
+
+    st.markdown("##### Tambah super admin")
+    if not others:
+        st.caption("Semua akun sudah menjadi super admin.")
+        return
+    st.caption("Akun harus sudah terdaftar di aplikasi. Minta orangnya mendaftar dulu (sebagai siswa), "
+               "lalu pilih akunnya di sini.")
+    by_id = {p["id"]: p for p in others}
+    uid = st.selectbox(
+        "Pilih akun", list(by_id), index=None, placeholder="Cari nama atau email...",
+        format_func=lambda i: f"{by_id[i]['full_name']} — {by_id[i]['email'] or '-'} "
+                              f"({ROLE_LABEL.get(by_id[i]['role'], by_id[i]['role'])})",
+        key="new_admin")
+    sure = st.checkbox("Saya yakin orang ini tepercaya untuk mengelola semua akun dan data.",
+                       key="new_admin_sure")
+    if st.button("👑 Jadikan super admin", type="primary", disabled=uid is None or not sure):
+        _set_role(me, by_id[uid], "admin")
+        st.session_state.admin_flash = (
+            "success", f"{by_id[uid]['full_name']} sekarang super admin. Minta dia keluar lalu masuk lagi "
+                       "agar menu admin muncul.")
+        st.rerun()
+
+
 def kelola_akun() -> None:
     me = _require_admin()
     st.title("👥 Kelola Akun")
@@ -188,9 +235,9 @@ def kelola_akun() -> None:
     c1.metric("Total akun", len(profiles))
     c2.metric("Siswa", counts["siswa"])
     c3.metric("Guru", counts["guru"], help=f"{counts['guru_menunggu']} menunggu persetujuan")
-    c4.metric("Admin", counts["admin"])
+    c4.metric("Super admin", counts["admin"])
 
-    tab_akun, tab_kelas = st.tabs(["Akun", "Semua kelas"])
+    tab_akun, tab_admin, tab_kelas = st.tabs(["Akun", "👑 Super admin", "Semua kelas"])
 
     with tab_akun:
         f1, f2 = st.columns([1, 2])
@@ -215,6 +262,9 @@ def kelola_akun() -> None:
                 _account_actions(me, by_id[uid])
         else:
             st.caption("Tidak ada akun yang cocok.")
+
+    with tab_admin:
+        _super_admin_tab(me, profiles)
 
     with tab_kelas:
         try:
