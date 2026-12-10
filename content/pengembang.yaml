@@ -1,0 +1,12 @@
+# Profil pengembang yang tampil di halaman masuk.
+# Kosongkan "nama" untuk menyembunyikan kartu profil. Kolom lain yang kosong tidak ditampilkan.
+
+nama: ""
+peran: "Pengembang Lughaverse Academy"
+profil: ""
+# Nama file foto di folder lughaverse/img (jpg, png, atau webp; disarankan persegi).
+foto: ""
+# Nomor WhatsApp: boleh 08xx atau 628xx; spasi dan tanda "-" diabaikan.
+whatsapp: ""
+# Nama akun Instagram tanpa "@" (boleh juga dengan "@").
+instagram: ""

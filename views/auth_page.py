@@ -2,7 +2,9 @@
 
 import streamlit as st
 
-from lughaverse import auth, db, ui
+import html
+
+from lughaverse import auth, db, pengembang, ui
 
 
 def _show_error(message: str) -> None:
@@ -11,6 +13,34 @@ def _show_error(message: str) -> None:
     if detail:
         with st.expander("Detail teknis (untuk admin)"):
             st.code(detail)
+
+
+def _developer_card() -> None:
+    """Kartu profil pengembang: foto, profil singkat, dan kontak (WhatsApp, Instagram)."""
+    dev = pengembang.load()
+    if dev is None:
+        return
+    foto = dev.get("foto", "")
+    if foto and (ui.IMG_DIR / foto).is_file():
+        photo = (f'<div class="lv-dev-photo" role="img" aria-label="Foto {html.escape(dev["nama"])}" '
+                 f'style="background-image:url({ui.image_uri(foto)})"></div>')
+    else:
+        photo = ui.avatar(None, 84, dev["nama"])
+    role = f'<div class="lv-dev-role">{html.escape(dev["peran"])}</div>' if dev.get("peran") else ""
+    bio = f'<div class="lv-dev-bio">{html.escape(dev["profil"])}</div>' if dev.get("profil") else ""
+
+    with st.container(border=True, key="lv-dev"):
+        st.markdown('<div class="lv-head-eyebrow">Profil pengembang</div>', unsafe_allow_html=True)
+        st.markdown(f'<div class="lv-dev">{photo}<div><div class="lv-dev-name">{html.escape(dev["nama"])}</div>'
+                    f'{role}{bio}</div></div>', unsafe_allow_html=True)
+        wa = pengembang.whatsapp_link(dev.get("whatsapp", ""))
+        ig = pengembang.instagram_link(dev.get("instagram", ""))
+        links = [x for x in (("WhatsApp", wa, ":material/chat:"),
+                             (f"Instagram @{pengembang.instagram_handle(dev.get('instagram', ''))}", ig,
+                              ":material/photo_camera:")) if x[1]]
+        if links:
+            for col, (label, url, icon) in zip(st.columns(len(links)), links):
+                col.link_button(label, url, icon=icon, width="stretch")
 
 
 def render() -> None:
@@ -81,3 +111,5 @@ def render() -> None:
                             _show_error(error)
                         else:
                             st.rerun()
+
+    _developer_card()

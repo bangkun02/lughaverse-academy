@@ -138,6 +138,12 @@ _CSS = """
   color: var(--lv-emerald);
 }
 [data-testid="stMain"] button:active:not(:disabled) { transform: translateY(1px); }
+[data-testid="stMain"] a[data-testid^="stBaseLinkButton"] {
+  min-height: 44px; font-weight: 600; background: var(--lv-surface); color: var(--lv-emerald);
+  border: 1px solid rgba(15, 77, 58, 0.35);
+  transition: background-color .18s var(--lv-ease), border-color .18s var(--lv-ease);
+}
+[data-testid="stMain"] a[data-testid^="stBaseLinkButton"]:hover { border-color: var(--lv-gold); background: #FFF8E6; color: var(--lv-emerald); }
 [data-testid="stMain"] button:disabled { opacity: .55; cursor: not-allowed; }
 button:focus-visible, a:focus-visible, [role="tab"]:focus-visible,
 input:focus-visible, textarea:focus-visible, summary:focus-visible {
@@ -296,6 +302,20 @@ input:focus-visible, textarea:focus-visible, summary:focus-visible {
 @media (max-width: 640px) { .lv-login-gate { display: none; } .lv-login-art { padding: 1.1rem; } }
 
 @media (max-width: 640px) { .st-key-lv-hero .lv-portrait { width: min(170px, 55%); } }
+
+/* ------------------------------------------------------------ profil pengembang (halaman masuk) */
+.st-key-lv-dev { margin-top: 1.2rem; }
+.lv-dev { display: flex; align-items: center; gap: 1rem; }
+.lv-dev-photo {
+  flex: 0 0 auto; width: 84px; height: 84px; border-radius: 50%;
+  background-size: cover; background-position: center; background-color: var(--lv-sand);
+  border: 3px solid var(--lv-gold); box-shadow: 0 0 0 5px rgba(212, 175, 55, .15);
+}
+.lv-dev .lv-avatar-initial { border: 3px solid var(--lv-gold); }
+.lv-dev-name { font-family: var(--lv-font-title); font-weight: 700; color: var(--lv-emerald); font-size: 1.2rem; line-height: 1.25; }
+.lv-dev-role { color: var(--lv-gold-deep); font-weight: 600; font-size: .88rem; margin-top: .1rem; }
+.lv-dev-bio { color: var(--lv-charcoal); font-size: .95rem; margin-top: .35rem; }
+@media (max-width: 480px) { .lv-dev { flex-direction: column; text-align: center; } }
 
 /* ------------------------------------------------------------ kartu World di peta */
 .lv-world-head { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
@@ -460,7 +480,8 @@ def setup() -> None:
 def image_uri(name: str) -> str:
     """Data URI untuk gambar di lughaverse/img (disematkan langsung di HTML)."""
     path = IMG_DIR / name
-    mime = {"svg": "image/svg+xml", "webp": "image/webp", "png": "image/png"}[path.suffix[1:]]
+    mime = {"svg": "image/svg+xml", "webp": "image/webp", "png": "image/png",
+            "jpg": "image/jpeg", "jpeg": "image/jpeg"}[path.suffix[1:].lower()]
     return f"data:{mime};base64,{base64.b64encode(path.read_bytes()).decode()}"
 
 
