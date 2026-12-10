@@ -8,6 +8,7 @@ from lughaverse import gamification as g
 from lughaverse import kalam_ai, ui
 from lughaverse.auth import current_profile
 from lughaverse.db import service_client, user_client
+from views.world import next_action_button
 
 BUCKET = "rekaman-kalam"
 STATUS_LABEL = {"diproses": "⏳ Menunggu penilaian", "dinilai": "✅ Sudah dinilai", "gagal": "⚠️ Gagal dinilai"}
@@ -138,6 +139,7 @@ def _show_history(question: dict, activity: dict, world_id: int, profile: dict) 
                         ui.arabic(f"✓ {k['benar']}", size="1.3rem")
                         st.caption(k["penjelasan"])
                 with st.expander("Transkrip (hasil suara → teks)"):
+                    st.caption("Transkrip dibuat otomatis tanpa harakat. Harakat tidak ikut dinilai.")
                     ui.arabic(r.get("transcript") or "", size="1.3rem")
             else:
                 if r["status"] == "gagal" and r.get("error_message"):
@@ -182,3 +184,6 @@ def render(activity: dict, world_id: int) -> None:
                 _submit_recording(recording, q, activity, world_id, profile)
 
         _show_history(q, activity, world_id, profile)
+
+    if _previous_best(profile["id"], activity["id"]) is not None:   # sudah ada rekaman yang dinilai
+        next_action_button(world_id, activity["id"], profile["id"], key="next_after_kalam")

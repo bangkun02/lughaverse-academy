@@ -133,3 +133,33 @@ def world_statuses(
             statuses[wid] = "selesai" if done else "terbuka"
         previous_done = previous_done and done
     return statuses
+
+
+def next_step(
+    activities: list[dict],
+    current_id: str,
+    best_scores: dict[str, float],
+    world_passed: bool,
+) -> tuple[str, str | None]:
+    """Tujuan tombol "lanjut" setelah satu latihan selesai.
+
+    `activities`: latihan World ini sesuai urutan di file materi ({id, opsional?}).
+    Hasil:
+      ("world", None)    — semua latihan wajib sudah dikerjakan dan nilai World lulus → buka World berikutnya
+      ("latihan", id)    — latihan berikutnya: latihan wajib sesudah latihan ini yang belum dikerjakan,
+                           lalu (dari awal) yang belum dikerjakan, lalu yang skornya < 75 (terendah dulu)
+      ("menu", None)     — tidak ada saran lain (mis. tinggal latihan ini yang perlu diulang)
+    """
+    required = [a["id"] for a in activities if not a.get("opsional")]
+    if world_passed and all(aid in best_scores for aid in required):
+        return "world", None
+    pos = next((i for i, aid in enumerate(required) if aid == current_id), -1)
+    ordered = required[pos + 1:] + required[:pos + 1] if pos >= 0 else required
+    for aid in ordered:
+        if aid != current_id and aid not in best_scores:
+            return "latihan", aid
+    weak = sorted((best_scores[aid], i) for i, aid in enumerate(ordered)
+                  if aid != current_id and best_scores[aid] < UNLOCK_MIN_SCORE)
+    if weak:
+        return "latihan", ordered[weak[0][1]]
+    return "menu", None

@@ -78,3 +78,22 @@ def test_world_score():
 
 def test_world_without_activities_never_completes():
     assert g.world_statuses([1, 2], {}, {}) == {1: "terbuka", 2: "terkunci"}
+
+
+def test_next_step_goes_to_next_unattempted_activity():
+    acts = [{"id": "a"}, {"id": "x", "opsional": True}, {"id": "b"}, {"id": "c"}]
+    assert g.next_step(acts, "a", {"a": 90}, False) == ("latihan", "b")
+    assert g.next_step(acts, "c", {"c": 90}, False) == ("latihan", "a")       # berputar ke awal
+    assert g.next_step(acts, "x", {}, False) == ("latihan", "a")              # dari latihan tambahan
+
+
+def test_next_step_suggests_weakest_activity_then_menu():
+    acts = [{"id": "a"}, {"id": "b"}, {"id": "c"}]
+    assert g.next_step(acts, "a", {"a": 50, "b": 70, "c": 60}, False) == ("latihan", "c")
+    assert g.next_step(acts, "a", {"a": 40, "b": 80, "c": 90}, False) == ("menu", None)
+
+
+def test_next_step_opens_next_world_only_when_all_done_and_passed():
+    acts = [{"id": "a"}, {"id": "b"}]
+    assert g.next_step(acts, "b", {"a": 100, "b": 80}, True) == ("world", None)
+    assert g.next_step(acts, "a", {"a": 100}, True) == ("latihan", "b")       # lulus tapi b belum dikerjakan

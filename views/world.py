@@ -10,6 +10,8 @@ from lughaverse.auth import current_profile
 from lughaverse.content import load_world, load_worlds, required_activity_ids
 from lughaverse.db import user_client
 
+TAB_MATERI, TAB_LATIHAN = "📚 Materi", "📝 Latihan"
+
 MAHARAH_ORDER = [
     ("istima", "🎧 Istimā'", "الِاسْتِمَاعُ"),
     ("kalam", "🗣️ Kalām", "الْكَلَامُ"),
@@ -59,11 +61,51 @@ def best_scores(student_id: str) -> dict[str, float]:
     return best
 
 
+def next_world(world_id: int) -> dict | None:
+    """World sesudah `world_id` di peta, atau None jika ini World terakhir."""
+    ids = [w["id"] for w in _worlds()]
+    i = ids.index(world_id) if world_id in ids else -1
+    return _worlds()[i + 1] if 0 <= i < len(ids) - 1 else None
+
+
+def next_world_button(world_id: int, key: str) -> None:
+    """Tombol "Buka World berikutnya" (dipakai setelah World lulus)."""
+    nxt = next_world(world_id)
+    if nxt is None:
+        st.success("🎓 Selamat! Kamu sudah menuntaskan semua World.")
+        if st.button("🗺️ Ke Peta World", key=key, type="primary", width="stretch"):
+            nav.go("peta")
+    elif st.button(f"🚀 Buka World berikutnya: World {nxt['id']:02d} · {nxt['judul_id']}",
+                   key=key, type="primary", width="stretch"):
+        nav.go("world", world_id=nxt["id"], world_tab=TAB_MATERI)
+
+
 def world_status_map(student_id: str) -> tuple[dict[int, str], dict[str, float]]:
     worlds = _worlds()
     activities = {w["id"]: required_activity_ids(_world(w["id"])) for w in worlds}
     best = best_scores(student_id)
     return g.world_statuses([w["id"] for w in worlds], activities, best), best
+
+
+def next_action_button(world_id: int, activity_id: str, student_id: str, key: str) -> None:
+    """Tombol sesudah latihan selesai: lanjut ke latihan berikutnya, atau buka World berikutnya
+    jika semua latihan wajib sudah dikerjakan dan nilai World sudah lulus."""
+    statuses, best = world_status_map(student_id)
+    acts = (_world(world_id) or {}).get("latihan", [])
+    kind, target = g.next_step(acts, activity_id, best, statuses.get(world_id) == "selesai")
+    if kind == "world":
+        next_world_button(world_id, key=key)
+        return
+    if kind == "latihan":
+        act = next(a for a in acts if a["id"] == target)
+        label = f"Lanjut: {act['judul']} →"
+    else:
+        label = "📝 Menu latihan"
+    if st.button(label, key=key, type="primary", width="stretch"):
+        st.session_state.pop("latihan_state", None)
+        if kind == "latihan":
+            nav.go("latihan", activity_id=target, world_id=world_id)
+        nav.go("world", world_id=world_id, world_tab=TAB_LATIHAN)
 
 
 # ---------------------------------------------------------------- materi
@@ -83,11 +125,7 @@ def _render_materi(m: dict) -> None:
                 ui.arabic(k["ar"], size="1.5rem")
     elif m["jenis"] == "hiwar":
         for b in m["baris"]:
-            left, right = st.columns([4, 1])
-            with left:
-                ui.arabic(b["teks"], size="1.45rem")
-            with right:
-                ui.arabic(b["nama"], size="1.2rem")
+            ui.hiwar_line(b["nama"], b["teks"])
     elif m["jenis"] == "tarakib":
         if m.get("penjelasan"):
             st.write(m["penjelasan"])
@@ -138,13 +176,16 @@ def render() -> None:
     done_count = sum(1 for a in required if a in best)
     if statuses.get(world_id) == "selesai":
         st.success(f"🏆 Nilai World {score:g} — World ini sudah lulus (minimal {g.WORLD_PASS_SCORE}).")
+        next_world_button(world_id, key="next_world_top")
     else:
         st.info(f"📊 Nilai World saat ini **{score:g}** dari minimal **{g.WORLD_PASS_SCORE}** · "
                 f"{done_count}/{len(required)} latihan wajib sudah dikerjakan. "
                 "Nilai World = rata-rata skor terbaik semua latihan wajib (yang belum dikerjakan dihitung 0). "
                 "Ulangi latihan untuk menaikkan skor terbaikmu.")
 
-    tab_materi, tab_latihan = st.tabs(["📚 Materi", "📝 Latihan"])
+    # Kembali dari halaman latihan langsung ke tab Latihan (lihat views/latihan.py).
+    tab_materi, tab_latihan = st.tabs([TAB_MATERI, TAB_LATIHAN],
+                                      default=st.session_state.get("world_tab", TAB_MATERI))
 
     with tab_materi:
         for m in world.get("materi", []):

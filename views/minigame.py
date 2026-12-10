@@ -244,9 +244,10 @@ def _game_memory(profile: dict, words: list[dict]) -> None:
     if len(state["open"]) == 2:
         st.warning("Belum cocok. Klik kartu lain untuk menutup kedua kartu ini.")
     rid = state["rid"]
-    with st.container(key="lv-game"):
-        cols = st.columns(4)
+    with st.container(key="lv-memori"):   # kartu persegi, 4 per baris juga di HP (CSS di lughaverse/ui.py)
         for i, c in enumerate(cards):
+            if i % 4 == 0:
+                cols = st.columns(4)
             face_up = i in state["matched"] or i in state["open"]
             label = ("✅ " if i in state["matched"] else "") + c["text"] if face_up else "❓"
             if cols[i % 4].button(label, key=f"card_{rid}_{i}", width="stretch",

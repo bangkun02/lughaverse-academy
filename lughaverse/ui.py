@@ -35,6 +35,44 @@ _CSS = """
   font-family: 'Amiri', 'Noto Naskh Arabic', serif;
   font-size: 1.3rem;
 }
+/* Susun kata: kata yang dipilih tersusun dari kanan ke kiri dan rata kanan */
+[class*="st-key-lv-susun"] [data-testid="stMultiSelectTagsContainer"] {
+  direction: rtl;
+  flex: 1 1 auto;
+}
+[class*="st-key-lv-susun"] [data-testid="stMultiSelectTagsContainer"] span {
+  font-family: 'Amiri', 'Noto Naskh Arabic', serif;
+  font-size: 1.3rem;
+  line-height: 2;
+}
+[class*="st-key-lv-susun"] [data-testid="stMultiSelectTagsContainer"] > span > * {
+  height: auto;
+  gap: 0.3rem;
+  padding-inline: 0.5rem;
+}
+/* Hiwar: nama pembicara sedikit berwarna */
+.lv-hiwar b { color: #0f766e; }
+/* Kartu memori: persegi, 4 kartu per baris di semua ukuran layar */
+.st-key-lv-memori [data-testid="stHorizontalBlock"] {
+  flex-wrap: nowrap !important;
+  gap: 0.5rem;
+}
+.st-key-lv-memori [data-testid="stColumn"] {
+  min-width: 0 !important;
+  width: auto !important;
+  flex: 1 1 0 !important;
+}
+.st-key-lv-memori button {
+  aspect-ratio: 1 / 1;
+  height: auto;
+  padding: 0.25rem;
+}
+.st-key-lv-memori button p {
+  font-family: 'Amiri', 'Noto Naskh Arabic', serif;
+  font-size: clamp(1rem, 5vw, 1.6rem);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
 </style>
 """
 
@@ -54,6 +92,15 @@ def arabic(text: str, size: str = "1.6rem", center: bool = False) -> None:
     cls = "arab arab-center" if center else "arab"
     st.markdown(
         f'<div class="{cls}" style="font-size:{size}">{html.escape(text)}</div>',
+        unsafe_allow_html=True,
+    )
+
+
+def hiwar_line(nama: str, teks: str, size: str = "1.45rem") -> None:
+    """Satu baris percakapan: nama pembicara, titik dua, lalu ucapannya (kanan ke kiri)."""
+    st.markdown(
+        f'<div class="arab lv-hiwar" style="font-size:{size}">'
+        f'<b>{html.escape(nama)}</b> : {html.escape(teks)}</div>',
         unsafe_allow_html=True,
     )
 

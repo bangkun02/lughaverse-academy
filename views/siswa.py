@@ -86,8 +86,10 @@ def peta_world() -> None:
     worlds = _worlds()
     statuses, best = world_status_map(profile["id"])
 
-    cols = st.columns(3)
     for i, w in enumerate(worlds):
+        # satu baris kolom untuk setiap 3 World: di HP kolom ditumpuk per baris, jadi urutan tetap 1–6
+        if i % 3 == 0:
+            cols = st.columns(3)
         status = statuses[w["id"]]
         icon, label = STATUS_LABEL[status]
         acts = required_activity_ids(_world(w["id"]))   # nilai World hanya dari latihan wajib
@@ -104,7 +106,7 @@ def peta_world() -> None:
                             text=f"Nilai World {score:g} · lulus jika ≥ {g.WORLD_PASS_SCORE}")
                 if st.button("Masuk", key=f"world_{w['id']}", disabled=status == "terkunci",
                              type="primary", width="stretch"):
-                    nav.go("world", world_id=w["id"])
+                    nav.go("world", world_id=w["id"], world_tab="📚 Materi")
 
 
 # ---------------------------------------------------------------- Jurnal

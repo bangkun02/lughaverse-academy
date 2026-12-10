@@ -11,7 +11,7 @@ from lughaverse.content import load_world
 from lughaverse.db import service_client, user_client
 from lughaverse.grading import grade_activity
 from views import kalam
-from views.world import show_media
+from views.world import TAB_LATIHAN, next_action_button, show_media
 
 BENAR_SALAH = ["صَحِيْحٌ (Benar)", "خَطَأٌ (Salah)"]
 
@@ -73,8 +73,10 @@ def _question_input(q: dict, n: int, activity_id: str):
             words = list(q["kata"])
             random.shuffle(words)
             st.session_state[shuffle_key] = words
-        return st.multiselect(f"Soal {n} — klik kata sesuai urutan yang benar",
-                              st.session_state[shuffle_key], key=key)
+        # wadah "lv-susun": kata yang dipilih tersusun dari kanan (lihat CSS di lughaverse/ui.py)
+        with st.container(key=_qkey("lv-susun-", activity_id, q)):
+            return st.multiselect(f"Soal {n} — klik kata sesuai urutan yang benar (mulai dari kanan)",
+                                  st.session_state[shuffle_key], key=key)
 
     if qtype == "jodohkan":
         right_options = sorted(q["jawaban"].values())
@@ -172,15 +174,15 @@ def _show_result(activity: dict, state: dict) -> None:
                 ui.arabic(_correct_text(q), size="1.35rem")
 
     left, right = st.columns(2)
-    if left.button("Ulangi latihan", width="stretch"):
+    if left.button("🔁 Ulangi latihan", width="stretch"):
         for q in activity["soal"]:
             for prefix in ("ans_", "shuffle_", "order_"):
                 st.session_state.pop(_qkey(prefix, activity["id"], q), None)
         st.session_state.pop("latihan_state", None)
         st.rerun()
-    if right.button("Kembali ke World", type="primary", width="stretch"):
-        st.session_state.pop("latihan_state", None)
-        nav.go("world")
+    with right:
+        next_action_button(st.session_state["world_id"], activity["id"], current_profile()["id"],
+                           key="next_after_result")
 
 
 def render() -> None:
@@ -194,9 +196,9 @@ def render() -> None:
             nav.go("peta")
         return
 
-    if st.button("← Kembali ke World"):
+    if st.button("← Menu latihan"):
         st.session_state.pop("latihan_state", None)
-        nav.go("world")
+        nav.go("world", world_tab=TAB_LATIHAN)
 
     st.title(activity["judul"])
     if activity.get("perintah"):

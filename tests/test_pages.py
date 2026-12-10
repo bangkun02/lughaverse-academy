@@ -176,6 +176,7 @@ def test_world_page_shows_materials_and_exercises():
     labels = [b.label for b in at.button]
     assert labels.count("Kerjakan") == 7          # 6 latihan wajib + 1 latihan tambahan
     assert any("latihan tambahan" in m.value for m in at.markdown)
+    assert any("<b>أَحْمَدُ</b> : السَّلَامُ عَلَيْكُمْ" in m.value for m in at.markdown)   # hiwar: nama : ucapan
 
 
 def test_world02_locked_until_world01_done():
@@ -217,6 +218,9 @@ def test_submitting_exercise_grades_and_saves():
     assert row["dinar_earned"] == 6
     assert rpcs[0][2]["p_xp"] == 60
     assert any("Skor" in m.label for m in at.metric)
+    labels = [b.label for b in at.button]
+    assert "← Menu latihan" in labels and "🔁 Ulangi latihan" in labels
+    assert any(lbl.startswith("Lanjut: ") for lbl in labels)   # langsung ke latihan berikutnya
 
 
 def test_choices_are_shuffled_and_scoped_per_activity():

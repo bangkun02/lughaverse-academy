@@ -57,7 +57,10 @@ GOOD_GRADING = {
     "skor": {"isi": 4, "kosakata": 3, "tarakib": 3, "kelengkapan": 4},
     "jumlah_kalimat": 6,
     "umpan_balik": "Bagus sekali!",
-    "koreksi": [{"salah": "انا من باندونج", "benar": "أَنَا مِنْ بَانْدُوْنْج", "penjelasan": "ok"}],
+    "koreksi": [
+        {"salah": "انا من باندونج", "benar": "أَنَا مِنْ بَانْدُوْنْج", "penjelasan": "harakat saja"},
+        {"salah": "هو طالبة", "benar": "هِيَ طَالِبَةٌ", "penjelasan": "dhamir untuk perempuan"},
+    ],
 }
 
 
@@ -109,11 +112,19 @@ def test_assess_full_flow(monkeypatch):
     assert result.total == 87.5
     assert result.scores["isi"] == 4
     assert result.feedback == "Bagus sekali!"
+    # koreksi yang hanya menambah harakat dibuang: transkrip Whisper memang tanpa harakat
+    assert [k["salah"] for k in result.corrections] == ["هو طالبة"]
     stt = fake.calls[0][1]
     assert stt["model"] == "whisper-large-v3" and stt["language"] == "ar"
+    assert "اِسْمِي" in stt["prompt"]                      # kosakata target membantu pengenalan kata
     chat = fake.calls[1][1]
     assert chat["model"] == "openai/gpt-oss-120b"
     assert chat["response_format"]["json_schema"]["strict"] is True
+
+
+def test_prompt_forbids_grading_harakat():
+    assert "TANPA HARAKAT" in kalam_ai.SYSTEM_PROMPT
+    assert "JANGAN PERNAH menilai harakat" in kalam_ai.SYSTEM_PROMPT
 
 
 def test_assess_rejects_too_short_transcript(monkeypatch):
@@ -136,3 +147,31 @@ def test_rate_limit_message():
     resp = httpx.Response(429, request=httpx.Request("POST", "https://api.groq.com"))
     err = groq.RateLimitError("limit", response=resp, body=None)
     assert "sibuk" in str(kalam_ai._friendly(err))
+
+
+def test_grader_retries_when_groq_fails_to_build_json(monkeypatch):
+    import groq
+    import httpx
+    fake = FakeGroq("x", GOOD_GRADING)
+    real_create = fake.chat.completions.create
+    fails = []
+
+    def flaky(**kw):
+        if not fails:
+            fails.append(1)
+            resp = httpx.Response(400, request=httpx.Request("POST", "https://api.groq.com"))
+            raise groq.BadRequestError("json_validate_failed", response=resp, body=None)
+        return real_create(**kw)
+
+    fake.chat.completions.create = flaky
+    monkeypatch.setattr(kalam_ai, "_client", lambda: fake)
+    assert kalam_ai.grade("اسمي أحمد أنا من", QUESTION).total == 87.5
+
+
+def test_writing_only_corrections_are_dropped():
+    keep = kalam_ai.meaningful_corrections([
+        {"salah": "اسكن", "benar": "أَسْكُنُ", "penjelasan": "beri harakat"},
+        {"salah": "سوديرمان", "benar": "سُدِيْرْمَان", "penjelasan": "Ejaan nama kota"},
+        {"salah": "هو طالبة", "benar": "هِيَ طَالِبَةٌ", "penjelasan": "dhamir perempuan"},
+    ])
+    assert [k["salah"] for k in keep] == ["هو طالبة"]
