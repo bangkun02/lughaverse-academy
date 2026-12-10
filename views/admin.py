@@ -217,9 +217,17 @@ def kelola_akun() -> None:
             st.caption("Tidak ada akun yang cocok.")
 
     with tab_kelas:
-        classes = (user_client().table("classes")
-                   .select("name, join_code, created_at, teacher_id, class_members(count)")
-                   .order("created_at").execute().data)
+        try:
+            classes = (user_client().table("classes")
+                       .select("name, join_code, created_at, teacher_id, class_members(count)")
+                       .order("created_at").execute().data)
+        except Exception as exc:
+            st.error("Daftar kelas tidak bisa dibaca. Jika detail di bawah menyebut "
+                     "\"infinite recursion\", jalankan file supabase/003_perbaikan_kelas.sql "
+                     "di Supabase → SQL Editor.")
+            with st.expander("Detail teknis"):
+                st.code(f"{type(exc).__name__}: {exc}")
+            return
         names = {p["id"]: p["full_name"] for p in profiles}
         if not classes:
             st.caption("Belum ada kelas.")
